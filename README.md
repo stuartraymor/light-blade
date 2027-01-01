@@ -67,6 +67,7 @@ If Unreal is somewhere unusual, set `LIGHTBLADE_UE` to its folder.
 | `Source/LightBlade/Core` | Combat rules, testable without Unreal |
 | `tools`, `build-*.bat` | Import models and make materials |
 | `Tests` | Scripted walks, fights and pictures |
+| `installer` | The Windows setup file and its tests |
 
 [Developer guide](DEVELOPING.md) · [World](FRONTIER.md) · [Forest](FOREST_HANDOFF.md) · [Graphics](GRAPHICS.md) · [Bestiary](BESTIARY.md) · [Sound](SOUND.md) · [Contributing](CONTRIBUTING.md)
 

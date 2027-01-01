@@ -1,0 +1,26 @@
+name: Something went wrong
+description: A crash, a bug, or a problem with installing
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, and where in the world were you? Pictures help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      placeholder: 0.2.0
+  - type: input
+    id: pc
+    attributes:
+      label: Your graphics card and memory
+      placeholder: GeForce RTX 3060, 16 GB
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: The game's log is in the LightBlade\Saved\Logs folder where the game is installed. It can contain your Windows user name, so look through it first.
+      render: text
