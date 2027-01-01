@@ -4,7 +4,7 @@ Everything was made for this game or comes from public domain (CC0) recordings a
 
 * `SourceAssets/sound` holds the .ogg files. `import-sound.bat` brings them into `/Game/LightBlade/Sound`.
 * `Source/LightBlade/Soundscape/DBSoundscape.cpp` chooses what is heard: beds of air, the score, footsteps, creatures, frights, town life, thunder. It only watches the game.
-* `DBAssets::Play` still takes the older cue names. `ADBSoundscape::Translate` turns them into the new sounds. Without the imported files the older sounds play.
+* `DBAssets::Play` still takes the older cue names. `ADBSoundscape::Translate` turns them into the new sounds. The older sounds in `SourceAssets/audio` are no longer heard, and the packed game leaves them out.
 * `DBSoundList.h` lists every sound and its number of takes. A new take is a file with the next number plus a new line there.
 * Loudness: console `db.Sound.Music`, `db.Sound.World`, `db.Sound.Effects`, each 0 to 1.
 * `-SoundLog` writes every choice to the log as `DBSound`. It works with `-NoSound`. `test-sound.bat` uses it.
@@ -18,5 +18,5 @@ Public domain recordings, through the npm package game-sound-effects 0.2.6 (all 
 * OpenGameArt authors: bird-1, bird-2, bird-3, bird-4, bird-5, breath-1, campfire-1, chain-1, chain-2, chain-4, clang-1, clang-2, clang-3, cow-1, crickets-1, crickets-2, crickets-4, crow-1, crowd-1, dog-1, dog-2, dog-3, dog-4, dog-5, electric-1, forest-1, forest-2, forest-3, forest-4, forest-5, ground_slam-1, ground_slam-2, ground_slam-3, ground_slam-4, hiss-1, hiss-2, hiss-3, horse-1, ice-1, ice-2, laugh-1, laugh-2, leaves-1, leaves-2, leaves-3, leaves-4, leaves-5, magic-1, magic-2, pour-1, rain-1, rain-2, rain-3, roar-1, roar-2, roar-3, roar-4, roar-5, sheep-1, splash-1, splash-2, splash-3, splash-4, splash-5, squish-1, squish-2, squish-3, squish-4, squish-5, thunder-1, twig_snap-1, twig_snap-2, water_flow-2, water_flow-3, wind-1
 * Freesound authors, from FSD50K clips marked CC0: bee-1, bee-2, chicken-1, chicken-2, chicken-3, chicken-4, gasp-1, gasp-2, owl-1, owl-2, owl-3, pig-1, pig-3, rooster-1, rooster-4
 
-Instruments: MuseScore General soundfont. Copyright 2018-2021 S. Christian Collins, 2014-2017 Michael Cowgill, 2000-2008 Frank Wen, and others, MIT licence, with parts in the public domain (Versilian Studios Chamber Orchestra, CC0).
+Instruments: MuseScore General soundfont. Copyright 2018-2021 S. Christian Collins, 2014-2017 Michael Cowgill, 2000-2008 Frank Wen, and others, MIT licence, with parts in the public domain (Versilian Studios Chamber Orchestra, CC0). The full text is in `SourceAssets/sound/MuseScore_General_License.md` and goes into the packed game.
 The melodies, creature voices, wind, thunder, magic and the rest were written or synthesised for Light Blade.

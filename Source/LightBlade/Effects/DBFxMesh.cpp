@@ -1,6 +1,7 @@
 #include "Effects/DBFxMesh.h"
 #include "DBAssets.h"
 #include "Encounters/DBGameMode.h"
+#include "World/DBWorld.h"
 #include "Camera/PlayerCameraManager.h"
 #include "Engine/World.h"
 #include "GameFramework/PlayerController.h"
@@ -10,7 +11,7 @@
 
 // Emissive strength of the painted sheets. The night exposure is several
 // stops higher, so the same light needs far less there.
-static TAutoConsoleVariable<float> CVarFxDay(TEXT("db.FxDay"),4.f,TEXT("Brightness of magic and sword effects by day."));
+static TAutoConsoleVariable<float> CVarFxDay(TEXT("db.FxDay"),1.1f,TEXT("Brightness of magic and sword effects by day. Above 2 their colours burn out to white."));
 static TAutoConsoleVariable<float> CVarFxNight(TEXT("db.FxNight"),.75f,TEXT("Brightness of magic and sword effects by night."));
 
 void DBFx::Prepare(UProceduralMeshComponent* Mesh)
@@ -40,6 +41,8 @@ void DBFx::Begin(FDBFxCanvas& Canvas,const UProceduralMeshComponent* Mesh)
 	const UWorld* World=Mesh->GetWorld();
 	const ADBGameMode* Mode=World->GetAuthGameMode<ADBGameMode>();
 	Canvas.Exposure=Mode && Mode->bNight ? CVarFxNight.GetValueOnGameThread() : CVarFxDay.GetValueOnGameThread();
+	// Under storm clouds, in the wood and at dusk the eye is wider open than at noon, and the same magic would burn out white.
+	if(Mode && !Mode->bNight && Mode->World) Canvas.Exposure*=FMath::Pow(2.f,-FMath::Min(2.2f,Mode->World->EyeOpening()));
 	const FTransform& Space=Mesh->GetComponentTransform();
 	FVector Eye=Space.GetLocation()-FVector::ForwardVector*400.;
 	FRotator Look=FRotator::ZeroRotator;

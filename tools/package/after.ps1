@@ -16,6 +16,15 @@ foreach ($File in $Loose) {
   Copy-Item -LiteralPath (Join-Path $Root $File) -Destination $To -Force
 }
 
+# Fonts and the instruments in the music ask that their licences travel with the game.
+$Licences = Join-Path $Staged 'Licences'
+New-Item -ItemType Directory -Force $Licences | Out-Null
+foreach ($File in 'SourceAssets\UI\Barlow-OFL.txt', 'SourceAssets\fonts\Cinzel-OFL.txt', 'SourceAssets\fonts\AlegreyaSans-OFL.txt', 'SourceAssets\sound\MuseScore_General_License.md') {
+  Copy-Item -LiteralPath (Join-Path $Root $File) -Destination $Licences -Force
+}
+$Notice = "Light Blade uses Unreal$([char]0xAE) Engine. Unreal$([char]0xAE) is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.`r`n`r`nUnreal$([char]0xAE) Engine, Copyright 1998 - 2027, Epic Games, Inc. All rights reserved.`r`n"
+[IO.File]::WriteAllText((Join-Path $Licences 'Unreal Engine.txt'), $Notice, (New-Object Text.UTF8Encoding $true))
+
 # The launchers take their picture settings from the project's own, so both look the same.
 function Read-Setting($File, $Name) {
   $Line = Select-String -LiteralPath (Join-Path $Root $File) -Pattern ('^set "' + $Name + '=(.+)"') | Select-Object -First 1

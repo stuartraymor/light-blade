@@ -578,7 +578,7 @@ bool ADBSoundscape::Translate(const FString& Old, const FVector& At, float Volum
 	{
 		if (Old == TEXT("hurt2") && FMath::IsNearlyEqual(Volume, 1.f)) { Shot(TEXT("stagger"), At, Loud); return true; }
 		const ADBMonster* Speaker = Nearest(At, 130.);
-		if (!Speaker) return false;
+		if (!Speaker) { Shot(TEXT("beast_alert"), At, .7f * Loud); return true; }
 		const FString Kind = Family(Speaker->Rules.Kind);
 		if (!Speaker->Alive()) { Shot(*(Kind + TEXT("_death")), At, Loud, Throat(Speaker)); return true; }
 		if (Volume < 1.f) { Shot(*(Kind + TEXT("_attack")), At, Loud, Throat(Speaker)); return true; } // the glint: the last warning
@@ -599,6 +599,7 @@ bool ADBSoundscape::Translate(const FString& Old, const FVector& At, float Volum
 		}
 		return true;
 	}
+	if (Old == TEXT("creak")) { Shot(TEXT("creak"), At, Volume * Loud, Pitch); return true; } // a house door
 	if (Old == TEXT("wind") && Volume > .18f && Volume < .3f) { Shot(TEXT("prowl"), At, .8f * WorldVolume.GetValueOnGameThread()); return true; } // a shape crosses the moonlight
 	if (Old == TEXT("wind") && Volume >= .3f) { Shot(TEXT("gust"), At, WorldVolume.GetValueOnGameThread(), 1.f, true); return true; } // the lamps go out
 	// The forest's older growls: the frights above have taken their place.

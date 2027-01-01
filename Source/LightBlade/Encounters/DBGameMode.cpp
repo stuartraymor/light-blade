@@ -44,14 +44,6 @@ namespace
 			TEXT("light1"),TEXT("light2"),TEXT("light3"),TEXT("heavy"),TEXT("palm"),TEXT("kick"),
 			TEXT("crescent"),TEXT("cast"),TEXT("surge"),TEXT("ward"),TEXT("roll"),TEXT("hit"),TEXT("death")})
 			Add(TEXT("Hero"),FString(TEXT("A_"))+Clip);
-		for(const TCHAR* Cue:{TEXT("fire"),TEXT("electric"),TEXT("heal"),TEXT("growl2"),TEXT("anvil"),
-			TEXT("hurt1"),TEXT("hurt2"),TEXT("hurt3"),TEXT("hiss"),TEXT("bug1"),TEXT("bug2")})
-			Add(TEXT("Audio"),Cue);
-		for(int I=1;I<=6;++I)
-		{
-			Add(TEXT("Audio"),FString::Printf(TEXT("swing%d"),I));
-			Add(TEXT("Audio"),FString::Printf(TEXT("clash%d"),I));
-		}
 		return UAssetManager::GetStreamableManager().RequestAsyncLoad(MoveTemp(Paths));
 	}
 }

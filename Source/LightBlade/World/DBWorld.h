@@ -31,6 +31,8 @@ class ADBWorld : public AActor
 	GENERATED_BODY()
 
 public:
+	/** How far the eye has opened beyond a clear noon, in stops. */
+	float EyeOpening() const { return FMath::Max(0.f, Exposure + .38f); }
 	ADBWorld();
 	void Build();
 	bool bFrontier = false;

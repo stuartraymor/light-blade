@@ -12,7 +12,7 @@ namespace
 	TAutoConsoleVariable<float> BouncePower(TEXT("db.Bounce"),1.f,TEXT("Sunlight thrown back up by the ground, 0 is off"));
 	TAutoConsoleVariable<float> WindowPower(TEXT("db.Windows"),1.f,TEXT("Light that lit windows throw on the street at night, 0 is off"));
 	TAutoConsoleVariable<float> GlarePower(TEXT("db.Glare"),1.f,TEXT("Glare around a low sun, 0 is off"));
-	TAutoConsoleVariable<float> TownSun(TEXT("db.TownSun"),1.f,TEXT("Hard sun and deep clear shade in towns by day, 0 is the softer look"));
+	TAutoConsoleVariable<float> TownSun(TEXT("db.TownSun"),.35f,TEXT("Hard sun and deep clear shade in towns by day. 0 is the softer look, 1 is too dark beside the art"));
 	constexpr int32 WindowPool=18;
 	constexpr double WindowReach=5200.;
 }
