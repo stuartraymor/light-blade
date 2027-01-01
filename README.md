@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://stuartraymor.github.io/light-blade/"><b>Visit the website</b></a><br><br>
   <b>The first playable version is being packed.</b> It will appear on the <a href="https://github.com/stuartraymor/light-blade/releases">releases page</a>.
 </p>
 
