@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-live="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Light Blade: a dark fantasy adventure for Windows</title>
+<meta name="description" content="Walk an open world of lit towns and black forests with an elemental sword. A dark fantasy adventure for Windows.">
+<meta name="theme-color" content="#0a0f12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Light Blade">
+<meta property="og:description" content="Walk an open world of lit towns and black forests with an elemental sword. For Windows.">
+<meta property="og:url" content="https://stuartraymor.github.io/light-blade/">
+<meta property="og:image" content="https://stuartraymor.github.io/light-blade/img/share.jpg">
+<meta property="og:image:alt" content="Concept art: two swordsmen clash in a forest in an arc of blue, violet and orange light">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://stuartraymor.github.io/light-blade/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cinzel-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#world">Skip to content</a>
+<nav id="nav" aria-label="Main"><a class="home" href="#top">Light Blade</a><a href="#world">World</a><a href="#blades">Combat</a><a href="#monsters">Monsters</a><a href="#game">In the game</a><a class="last" href="#download">Download</a></nav>
+
+<header class="hero" id="top">
+<div class="pic"><img src="img/duel-1920.webp" srcset="img/duel-900.webp 900w, img/duel-1920.webp 1920w, img/duel-2688.webp 2688w" sizes="100vw" width="1920" height="1080" alt="Two swordsmen clash in a dark forest. One blade leaves an arc of blue, violet and orange light." fetchpriority="high"></div>
+<canvas id="sparks" aria-hidden="true"></canvas>
+<div class="in">
+<h1>Light Blade</h1>
+<p>A dark fantasy adventure for Windows. Leave the lamplit towns, walk into the black forest, and fight what lives there with fire, water, lightning and light.</p>
+<div class="go"><span class="get" data-get data-wait><b>Coming soon</b><span>The first release is on its way</span></span></div>
+<p class="tag">Picture: concept art</p>
+</div>
+</header>
+
+<main>
+<section class="world" id="world">
+<div class="in">
+<div class="head"><h2>One open world, from wheat fields to frozen peaks</h2><p>Every road goes somewhere. Cross the river into a walled city, climb to a fortress in the snow, step inside the houses along the way, or hunt deer in the long grass. <span class="tag">The pictures in this part are concept art.</span></p></div>
+<div class="land">
+<figure class="a"><button class="zoom" aria-label="Enlarge: Rivers Bend"><img src="img/river-1920.webp" srcset="img/river-900.webp 900w, img/river-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A walled medieval city on both banks of a winding river, seen from above" loading="lazy" decoding="async"></button>
+<figcaption><h3>Rivers Bend</h3><p>The great walled city, built on both banks of the river and busy with markets.</p></figcaption></figure>
+<figure class="b"><button class="zoom" aria-label="Enlarge: Ironridge"><img src="img/ironridge-1920.webp" srcset="img/ironridge-900.webp 900w, img/ironridge-1920.webp 1920w" sizes="(max-width:820px) 100vw, 58vw" width="1920" height="1080" alt="A fortress city stepping up a snowy mountainside" loading="lazy" decoding="async"></button>
+<figcaption><h3>Ironridge</h3><p>Terraces of stone and timber climb the mountain to the keep.</p></figcaption></figure>
+<figure class="c"><button class="zoom" aria-label="Enlarge: Whisperfang Forest"><img src="img/forest-1920.webp" srcset="img/forest-900.webp 900w, img/forest-1920.webp 1920w" sizes="(max-width:820px) 100vw, 42vw" width="1920" height="1080" alt="Sunbeams falling through enormous mossy trees" loading="lazy" decoding="async"></button>
+<figcaption><h3>Whisperfang Forest</h3><p>Old trees and green light by day. Go home before evening.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Sunfield Meadows"><img src="img/sunfield-1920.webp" srcset="img/sunfield-900.webp 900w, img/sunfield-1920.webp 1920w" sizes="(max-width:820px) 100vw, 33vw" width="1920" height="1080" alt="A boy walks a dirt road between wheat fields toward a dark wood" loading="lazy" decoding="async"></button>
+<figcaption><h3>Sunfield Meadows</h3><p>A quiet road through the wheat, and the first hunts of your journey.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Hearthhaven"><img src="img/hearth-1920.webp" srcset="img/hearth-900.webp 900w, img/hearth-1920.webp 1920w" sizes="(max-width:820px) 100vw, 33vw" width="1920" height="1080" alt="A timbered town square with a smithy and sword practice in a fenced yard" loading="lazy" decoding="async"></button>
+<figcaption><h3>Hearthhaven</h3><p>Home. Rest by the fire, have your blade sharpened, watch the training yard.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Frostmere"><img src="img/frostmere-1920.webp" srcset="img/frostmere-900.webp 900w, img/frostmere-1920.webp 1920w" sizes="(max-width:820px) 100vw, 33vw" width="1920" height="1080" alt="Rope bridges lead over a gorge to a snowbound fortress" loading="lazy" decoding="async"></button>
+<figcaption><h3>Frostmere</h3><p>Rope bridges, deep gorges and a torchlit gate at the end of the climb.</p></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="turn" id="night">
+<div class="in">
+<div class="head"><h2>Then the sun goes down</h2><p>Night changes every place. Lamps come on in the towns, and out on the roads, more and worse things start to move. Drag across the picture to bring the dark. <span class="tag">These pictures were taken in the game.</span></p></div>
+<div class="wipe" id="wipe">
+<img class="d" src="img/game-haven-day.webp" width="1280" height="720" alt="Hearthhaven by day" loading="lazy"><img class="n" src="img/game-haven-night.webp" width="1280" height="720" alt="Hearthhaven at night" loading="lazy"><i></i>
+<input id="time" type="range" min="0" max="100" value="52" aria-label="Divide the picture between day and night">
+</div>
+<div class="pick" id="places"></div>
+<p class="say" id="placeText" aria-live="polite">The training square, before and after the braziers are lit.</p>
+</div>
+</section>
+
+<section class="blades" id="blades">
+<div class="stage" id="stage"><img src="img/fire-1920.webp" srcset="img/fire-900.webp 900w, img/fire-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A swordsman swings a burning blade in a great arc at a wolf demon" loading="lazy" decoding="async" class="on"></div>
+<div class="in">
+<h2>A blade that takes any element</h2>
+<div class="pick" id="elements"></div>
+<div class="row"><p id="elementText" aria-live="polite"></p><p class="tag">Concept art</p></div>
+</div>
+</section>
+
+<section class="dark" id="monsters">
+<div class="lead">
+<img src="img/antler-1920.webp" srcset="img/antler-900.webp 900w, img/antler-1920.webp 1920w" sizes="(max-width:820px) 100vw, 50vw" width="1920" height="1080" alt="A skeletal creature with huge antlers stoops between dead trees" loading="lazy" decoding="async">
+<div><h2>The forest is not empty</h2><p>Spiders wait above the path. Wolves and worse hunt in packs. The deeper you walk and the darker it gets, the stronger they are, and the pool of light from your lantern is small.</p><p class="tag">Monster pictures are concept art.</p></div>
+</div>
+<div class="in"><div class="hunt">
+<figure><button class="zoom" aria-label="Enlarge: Veiled Ruin Wraith"><img src="img/wraith-1920.webp" srcset="img/wraith-900.webp 900w, img/wraith-1920.webp 1920w" sizes="(max-width:820px) 90vw, 46vw" width="1920" height="1080" alt="A veiled, screaming wraith in a ruined cloister" loading="lazy" decoding="async"></button>
+<figcaption><h3>Veiled Ruin Wraith</h3><p>Haunts the fallen ruins by day and strikes from a distance.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Scythe Revenant"><img src="img/reaper-1920.webp" srcset="img/reaper-900.webp 900w, img/reaper-1920.webp 1920w" sizes="(max-width:820px) 90vw, 46vw" width="1920" height="1080" alt="A hooded skeleton carrying a curved scythe" loading="lazy" decoding="async"></button>
+<figcaption><h3>Scythe Revenant</h3><p>Waits at Reaper’s Crossing. Watch for the hooking cut.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Corrupted Knight"><img src="img/knight-1920.webp" srcset="img/knight-900.webp 900w, img/knight-1920.webp 1920w" sizes="(max-width:820px) 90vw, 46vw" width="1920" height="1080" alt="A knight in black armour with violet light in the cracks" loading="lazy" decoding="async"></button>
+<figcaption><h3>Corrupted Knight</h3><p>Holds the Blighted Court with a slow, terrible downward blow.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Graveyard Revenant"><img src="img/grave-1920.webp" srcset="img/grave-900.webp 900w, img/grave-1920.webp 1920w" sizes="(max-width:820px) 90vw, 46vw" width="1920" height="1080" alt="A rotting revenant claws its way along the ground" loading="lazy" decoding="async"></button>
+<figcaption><h3>Graveyard Revenant</h3><p>Comes up out of Bonewood after nightfall.</p></figcaption></figure>
+</div></div>
+</section>
+
+<section class="boss" id="bosses">
+<div class="over"><button class="zoom" aria-label="Enlarge: the Drowned Dragon"><img src="img/dragon-1920.webp" srcset="img/dragon-900.webp 900w, img/dragon-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Fighters with glowing blades face a dragon breathing violet fire in a flooded cathedral" loading="lazy" decoding="async"></button>
+<div class="in"><h2>Three great beasts sleep in the ruins</h2><p>The Drowned Dragon coils in a flooded cathedral. Come close enough and it wakes. <span class="tag">Boss pictures are concept art.</span></p></div></div>
+<div class="in two">
+<figure><button class="zoom" aria-label="Enlarge: Stormwing Demon"><img src="img/stormwing-1920.webp" srcset="img/stormwing-900.webp 900w, img/stormwing-1920.webp 1920w" sizes="(max-width:560px) 100vw, 50vw" width="1920" height="1080" alt="A winged demon throws crimson lightning on the steps of a temple" loading="lazy" decoding="async"></button>
+<figcaption><h3>Stormwing Demon</h3><p>Lightning over a temple in the snow.</p></figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Horned Demon"><img src="img/horned-1920.webp" srcset="img/horned-900.webp 900w, img/horned-1920.webp 1920w" sizes="(max-width:560px) 100vw, 50vw" width="1920" height="1080" alt="A swordsman meets a horned demon with a blade of water on a ruined terrace" loading="lazy" decoding="async"></button>
+<figcaption><h3>Horned Demon</h3><p>Rain, rubble and nowhere to run on the ruined terrace.</p></figcaption></figure>
+</div>
+</section>
+
+<section class="seen" id="game">
+<div class="in">
+<div class="head"><h2>What it looks like when you play</h2><p>No concept art here. These four were taken in the game, on an ordinary PC with built-in graphics.</p></div>
+<div class="shots">
+<figure><button class="zoom" aria-label="Enlarge: Market street, Rivers Bend"><img src="img/game-street.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The hero walks a cobbled street with flags and market stalls"></button><figcaption>Market street, Rivers Bend</figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Sunset in Golden Vale"><img src="img/game-vale.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The hero on a path through tall grass at sunset"></button><figcaption>Sunset in Golden Vale</figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Something on the lantern road"><img src="img/game-road.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Monsters stand under lanterns on a dark forest road"></button><figcaption>Something on the lantern road</figcaption></figure>
+<figure><button class="zoom" aria-label="Enlarge: Morning in Golden Vale"><img src="img/game-valeday.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The hero looks across a meadow toward a ruined tower"></button><figcaption>Morning in Golden Vale</figcaption></figure>
+</div>
+<ul class="keys">
+<li><b>Move</b><kbd>Arrow keys</kbd> to walk, <kbd>Shift</kbd> to sprint, mouse to look</li>
+<li><b>Fight</b>Left click to attack, right click to defend, <kbd>Space</kbd> for the shield</li>
+<li><b>Use your skills</b><kbd>1</kbd> to <kbd>4</kbd> sword, <kbd>5</kbd> to <kbd>8</kbd> magic, <kbd>9</kbd> next element</li>
+<li><b>Explore</b><kbd>M</kbd> map, <kbd>G</kbd> talk, <kbd>H</kbd> go home, <kbd>F5</kbd> settings</li>
+</ul>
+</div>
+</section>
+
+<section class="end" id="download">
+<div class="back"><img src="img/citadel-1920.webp" srcset="img/citadel-900.webp 900w, img/citadel-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="A traveller with a staff crosses a lamplit bridge toward a mountain citadel under the moon" loading="lazy" decoding="async"></div>
+<div class="in box">
+<div><h2>Take the road</h2>
+<div class="go"><span class="get" data-get data-wait><b>Coming soon</b><span>The first release is on its way</span></span><a class="more" href="https://github.com/stuartraymor/light-blade">See the project on GitHub</a></div>
+<p class="tag">For 64-bit Windows 10 and 11. This is an early version: the world, the hunts and the bosses are here, and the story is still to come.</p></div>
+<ol>
+<li>Download <strong>LightBlade-Setup.exe</strong> and open it.</li>
+<li>Windows may say “Windows protected your PC”, because the installer isn’t signed yet. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+<li>The setup downloads the game for you. Then press play.</li>
+</ol>
+</div>
+</section>
+</main>
+
+<footer><div class="in">
+<p>Pictures marked as concept art were made with Google Gemini and show the look the game is aiming for. Pictures marked as taken in the game are unedited.</p>
+<p>Light Blade uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2027, Epic Games, Inc. All rights reserved.</p>
+</div></footer>
+
+<dialog id="view" aria-label="Enlarged picture"><img alt=""><p></p><button>Close</button></dialog>
+<script src="site.js"></script>
+</body>
+</html>
