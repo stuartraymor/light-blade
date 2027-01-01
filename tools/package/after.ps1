@@ -77,6 +77,12 @@ if ($Code.Length -ne $Length) { throw 'The program changed its length.' }
 [IO.File]::WriteAllBytes($Exe, $Latin.GetBytes($Code))
 $Code = $null
 
+# Files that only developers need. The game does not ask for them, and the first one is not meant to be passed on.
+foreach ($File in 'LightBlade\Binaries\Win64\D3D12\x64\d3d12SDKLayers.dll', 'Engine\Binaries\ThirdParty\Vulkan') {
+  $Path = Join-Path $Staged $File
+  if (Test-Path -LiteralPath $Path) { Remove-Item -LiteralPath $Path -Recurse -Force }
+}
+
 # Go on with the journey: the saves that were played last, of the copy before this one or of the project.
 $Done = Join-Path $Pack 'Playable'
 $Saves = Join-Path $Game 'Saved\SaveGames'
