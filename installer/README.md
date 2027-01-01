@@ -20,4 +20,6 @@
 
 `test\test.ps1` tries everything with a small stand-in game on a clean Windows machine, and saves a picture of each page. GitHub runs it for every change in this folder.
 
+`test\release.ps1` downloads and installs the public release on a clean Windows machine. GitHub runs it when a release is published.
+
 The pictures come from the game. `art\make_art.py` draws them and the icon; the lettering is Cinzel (SIL Open Font License 1.1).
