@@ -1,0 +1,60 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.1 weather -0.6 0 0
+0.1 hour 23
+0.2 travel 21
+4 viewpoint 129900 262200 ground 12 435
+15 gpupass
+5 fps 6
+7 shot SpeedBaseline
+1 cvar foliage.MinLOD 1
+5 fps 6
+7 shot SpeedNoFullDetail
+1 cvar foliage.MinLOD -1
+1 cvar foliage.LODDistanceScale 0.7
+5 fps 6
+7 shot SpeedSwitch07
+1 cvar foliage.LODDistanceScale 1
+1 cvar db.Wood.Reach 0
+5 fps 6
+7 shot SpeedReachOff
+1 cvar db.Wood.Reach 190
+1 cvar db.Wood.Reach 120
+5 fps 6
+7 shot SpeedReach120
+1 cvar db.Wood.Reach 190
+1 cvar db.Wood.Roots 1
+5 fps 6
+7 shot SpeedRootsFull
+1 cvar db.Wood.Roots 0.65
+1 cvar r.SSR.Quality 1
+5 fps 6
+7 shot SpeedReflections1
+1 cvar r.SSR.Quality 3
+1 cvar r.SSR.Quality 0
+5 fps 6
+7 shot SpeedReflectionsOff
+1 cvar r.SSR.Quality 3
+1 cvar r.VolumetricFog.GridPixelSize 16
+5 fps 6
+7 shot SpeedMist16
+1 cvar r.VolumetricFog.GridPixelSize 12
+1 cvar r.MaxAnisotropy 4
+5 fps 6
+7 shot SpeedAniso4
+1 cvar r.MaxAnisotropy 8
+1 cvar r.Shadow.MaxCSMResolution 1024
+5 fps 6
+7 shot SpeedShadow1024
+1 cvar r.Shadow.MaxCSMResolution 2048
+1 cvar r.Shadow.DistanceScale 1
+5 fps 6
+7 shot SpeedShadowRange1
+1 cvar r.Shadow.DistanceScale 1.6
+1 cvar db.Wood.Shadows 0
+5 fps 6
+7 shot SpeedLampShadowsOff
+1 cvar db.Wood.Shadows 1
+5 fps 6
+7 shot SpeedBaselineAgain
+2 quit

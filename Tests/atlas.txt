@@ -1,0 +1,63 @@
+0 location
+2 location
+3 travel 22
+1 key T
+0.15 release T
+2 shot MapBadge
+0.3 key F4
+0.1 release F4
+0.5 shot RealmAtlas
+0.1 hud
+0.2 key M
+0.1 release M
+0.1 hud
+0.2 click 1760 162
+0.5 hud
+0.2 click 1159 812
+0.3 shot AtlasChoice
+0.2 click 916 900
+0.6 hud
+0.2 travel 22
+0.1 orbit
+1 motion30
+1 location
+0.1 key Up
+2 location
+2 location
+0 release Up
+0.1 location
+1 location
+1 travel 22
+1 location
+0.1 key Up
+0 key LeftShift
+4 location
+0 release Up
+0.1 location
+1 location
+0 release LeftShift
+1 travel 22
+0.1 key Up
+2 location
+0 key RightShift
+1 location
+0 release RightShift
+0.4 location
+1 location
+0 release Up
+0 key LeftShift
+0.5 location
+0 key Right
+1 location
+0 release Right
+0 release LeftShift
+0.1 key Down
+1 release Down
+0.1 location
+0.2 travel 22
+0.2 key F4
+0.1 release F4
+0.3 click 1127 633
+0.4 click 884 721
+0.3 hud
+0.5 quit

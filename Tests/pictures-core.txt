@@ -1,0 +1,10 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 travel 21
+3 hour 23
+0.2 weather 0 0 0
+0.2 viewpoint 129900 262200 ground 12 435
+8 shot PicCore205
+0.5 cvar db.Wood.Exposure 1.4
+5 shot PicCore140
+1 quit

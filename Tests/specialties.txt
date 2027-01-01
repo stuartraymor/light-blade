@@ -1,0 +1,124 @@
+6 travel 22
+0.2 orbit
+0.4 key T
+0.1 release T
+2 shot KitVale
+0.1 key V
+0.1 release V
+0.1 key MouseScrollUp
+0.05 release MouseScrollUp
+0.1 key MouseScrollUp
+0.05 release MouseScrollUp
+0.1 key MouseScrollUp
+0.05 release MouseScrollUp
+0.1 key MouseScrollUp
+0.05 release MouseScrollUp
+0.1 key MouseScrollUp
+0.05 release MouseScrollUp
+0.1 look 180 15
+0.75 shot HoodFront
+0.1 look -90 0
+0.6 shot HoodSide
+0.1 look -90 -15
+0.1 key C
+0.1 release C
+0.1 key V
+0.1 release V
+0.9 shot HoodBack
+0.1 look 0 32
+0.6 shot ValeClouds
+0.1 look 0 -32
+0.1 key One
+0.1 release One
+0.1 shot KitSlash
+0.5 key Two
+0.1 release Two
+0.25 shot KitHeavy
+0.8 key Three
+0.1 release Three
+0.07 shot KitKick
+0.5 key Four
+0.1 release Four
+0.05 shot KitPalm
+0.85 set 30 100
+0.1 key Five
+0.1 release Five
+0.36 shot KitCrescent
+0.6 key Six
+0.1 release Six
+0.35 shot KitLance
+1.1 key Seven
+0.1 release Seven
+0.08 shot KitMendRelease
+0.46 shot KitMend
+2.3 set 30 100
+0.1 key Eight
+0.1 release Eight
+0.87 shot KitSurge
+1.4 hud
+0.4 travel 0
+0.1 key T
+0.1 release T
+0.1 resident 0
+1 shot KitSmith
+0.5 shot KitSmithB
+0.3 travel 0
+0.5 key B
+0.1 release B
+1.3 travel 26
+0.5 key Tab
+0.1 release Tab
+0.3 set 30 100
+0.2 key Eight
+0.1 release Eight
+0.95 shot NightSurge
+1.5 shot NightFade
+0.1 viewpoint 240075 260715 5878 -40 145
+0.1 look 0 22
+1.1 shot NightFixture
+0.42 shot NightWick
+0.1 look 0 -22
+0.1 key C
+0.1 release C
+0.1 key T
+0.1 release T
+0.1 travel 26
+0.2 hud
+0.6 key F2
+0.1 release F2
+0.3 shot NightSkills
+0.1 key F2
+0.1 release F2
+0.3 key One
+0.07 release One
+0.13 shot NightWater
+0.65 key Two
+0.08 release Two
+0.29 shot NightFire
+0.8 shot NightClear
+0.2 set 100 100
+0.1 key SpaceBar
+0.1 release SpaceBar
+0.55 shot NightShield
+0.1 say
+0.2 fps 3
+0.2 key F2
+0.1 release F2
+0.3 click 1620 186
+0.2 click 1620 243
+0.2 click 1620 458
+0.2 click 1620 515
+0.3 shot SkillsSwapped
+0.2 key F2
+0.1 release F2
+0.2 set 100 100
+0.1 key One
+0.1 release One
+1.1 key Two
+0.1 release Two
+0.7 key Five
+0.1 release Five
+1.5 key Six
+0.1 release Six
+0.9 hud
+0.3 quit

@@ -1,0 +1,187 @@
+4 location
+0.1 key V
+0.1 release V
+0.2 shot Reload
+0.2 key B
+0.15 release B
+3 shot Dawn
+0.1 look 180 4
+1 shot Vista
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+1 shot Detail
+0.1 key C
+0.1 release C
+0.1 look -180 -4
+1 fps 4
+0.4 travel 1
+1.8 shot Site1
+0.1 location
+0.4 travel 2
+1.8 shot Site2
+0.1 fps 4
+0.1 location
+0.4 travel 3
+1.8 shot Site3
+0.1 location
+0.4 travel 4
+1.8 shot Site4
+0.1 location
+0.4 travel 5
+1.8 shot Site5
+0.1 location
+0.4 travel 6
+1.8 shot Site6
+0.1 location
+0.4 travel 7
+1.8 shot Site7
+0.1 location
+0.4 travel 8
+1.8 shot Site8
+0.1 location
+0.4 travel 9
+1.8 shot Site9
+0.1 location
+0.4 travel 10
+1.8 shot Site10
+0.1 location
+0.4 travel 11
+1.8 shot Site11
+0.1 location
+0.4 travel 12
+1.8 shot Site12
+0.1 location
+0.4 travel 13
+1.8 shot Site13
+0.1 location
+0.4 travel 14
+1.8 shot Site14
+0.1 location
+0.4 travel 15
+1.8 shot Site15
+0.1 location
+0.4 travel 16
+1.8 shot Site16
+0.3 travel 23
+2.2 shot Site23
+0.3 travel 24
+2.2 shot Site24
+0.3 travel 25
+2.2 shot Site25
+0.3 travel 26
+2.2 shot Site26
+0.3 travel 27
+2.2 shot Site27
+0.1 location
+0.4 travel 22
+1.4 key T
+0.15 release T
+1.1 shot Site22
+0.1 key V
+0.15 release V
+1.4 shot Kaelen
+0.15 key Tab
+0.15 release Tab
+0.3 shot Magic
+0.15 key Tab
+0.15 release Tab
+0.15 key F5
+0.15 release F5
+0.3 shot Settings
+0.15 key F5
+0.15 release F5
+0.1 key V
+0.15 release V
+0.1 key T
+0.15 release T
+0.4 travel 20
+1.1 shot Site20
+0.1 approach 20
+0.75 shot Knight
+0.1 key C
+0.1 release C
+0.1 travel 21
+1.1 shot Site21
+0.1 approach 21
+0.75 shot Sorcerer
+0.1 key C
+0.1 release C
+0.1 travel 17
+2.5 shot Site17
+0.1 key G
+0.14 release G
+0.1 look -20 6
+0.2 key Up
+0.61 release Up
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.9 shot Rowan
+0.2 key C
+0.15 release C
+0.1 look 0 -6
+0.4 travel 18
+2.5 shot Site18
+0.4 travel 19
+2.5 shot Site19
+0.1 key G
+0.14 release G
+0.1 look 16 6
+0.2 key Up
+0.61 release Up
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.1 key MouseScrollUp
+0.1 release MouseScrollUp
+0.9 shot Tide
+0.2 key C
+0.15 release C
+0.1 look 0 -6
+0.4 travel 0
+0.3 key B
+0.15 release B
+3 shot Lamps
+0.1 fps 4
+0.3 travel 2
+2.2 shot LampTrail
+0.3 travel 17
+2.4 shot NightHollow
+0.1 approach 17
+2 shot NightGate
+0.3 travel 18
+2.4 shot NightFrost
+0.3 travel 19
+2.4 shot NightQuay
+0.3 key B
+0.15 release B
+0.5 travel 3
+2 defend 1
+0.1 key V
+0.1 release V
+0.1 look 0 9
+0.2 clickfoe
+0 facefoe
+0.02 key Up
+0.1 waitnear 360
+0 release Up
+0.3 shot BoarCombat
+0.3 fight 48
+1 location
+0.5 quit

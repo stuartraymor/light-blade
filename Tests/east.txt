@@ -1,0 +1,21 @@
+6 travel 9
+0.4 key T
+0.15 release T
+2 location
+0.1 shot EastArrival
+0.2 key Up
+4 release Up
+0.2 location
+0.5 shot EastGallery
+0.2 key Up
+4 release Up
+0.3 location
+0.3 look 180 0
+1 shot EastReturn
+0.2 key Up
+8 release Up
+0.4 location
+0.15 look 0 17
+0.7 shot EastTowers
+0.3 checkcover
+0.4 quit

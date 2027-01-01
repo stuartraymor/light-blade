@@ -1,0 +1,46 @@
+6 travel 21
+0.3 viewpoint 103500 265700 ground 0 700
+4 shot PerfOutside
+0.2 viewpoint 115500 288000 ground 65 700
+4 shot PerfFromRoad
+0.3 viewpoint 119300 265100 ground -31 435
+3 shot PerfTrail
+0.2 look 0 24
+0.6 shot PerfArms
+0.3 look 0 -24
+0.3 viewpoint 138350 258150 ground -36 435
+4 shot PerfLairDay
+0.3 travel 0
+0.8 key B
+0.15 release B
+1.6 nightcheck
+0.3 travel 21
+0.3 viewpoint 138350 258150 ground -36 435
+1.5 shot PerfLairNight
+0.3 travel 0
+0.8 key B
+0.15 release B
+0.3 travel 0
+0.8 key B
+0.15 release B
+0.3 travel 0
+0.8 key B
+0.15 release B
+0.3 travel 0
+0.8 key B
+0.15 release B
+0.3 travel 0
+0.8 key B
+0.15 release B
+0.3 travel 0
+0.8 key B
+0.15 release B
+1.5 travel 21
+0.3 viewpoint 139700 257100 ground -36 435
+1.2 facefoe
+0.3 defend 1
+0.2 clickfoe
+0.1 fight 14
+0.5 shot PerfLairFight
+0.5 target
+1 quit

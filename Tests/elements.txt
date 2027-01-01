@@ -1,0 +1,52 @@
+6 travel 22
+0.2 orbit
+0.4 key T
+0.1 release T
+2.9 motion30
+0.1 set 100 100
+0.2 key One
+0.1 release One
+1.3 set 100 100
+0.1 key One
+0.1 release One
+0.1 shot ArcaneSlash
+0.6 key Six
+0.1 release Six
+0.35 shot ArcaneLance
+1.25 key Nine
+0.1 release Nine
+0.2 set 100 100
+0.1 key One
+0.1 release One
+0.1 shot LightningSlash
+0.6 key Six
+0.1 release Six
+0.35 shot LightningLance
+1.25 key Nine
+0.1 release Nine
+0.2 set 100 100
+0.1 key One
+0.1 release One
+0.1 shot FireSlash
+0.6 key Six
+0.1 release Six
+0.35 shot FireLance
+1.25 key Nine
+0.1 release Nine
+0.2 set 100 100
+0.1 key One
+0.1 release One
+0.1 shot WaterSlash
+0.6 key Six
+0.1 release Six
+0.35 shot WaterLance
+1.25 key Nine
+0.1 release Nine
+0.2 set 100 100
+0.1 key One
+0.1 release One
+0.1 shot IceSlash
+0.6 key Six
+0.1 release Six
+0.35 shot IceLance
+1.25 quit

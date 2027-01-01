@@ -1,0 +1,62 @@
+6 travel 22
+1.6 caravan hail
+0.3 key G
+0.12 release G
+0.55 shot PerfOffer
+0.12 pacecart
+7.5 pacecart
+0.05 checktrade
+0.05 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+0.48 shot PerfWalk
+0.6 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+1.08 pacecart
+0.06 key Up
+0.42 release Up
+0.65 pacecart
+0.25 shot PerfEscort
+0.1 checktrade
+0.25 travel 6
+0.55 recipient
+0.55 shot PerfDue
+0.2 key G
+0.1 release G
+0.45 shot PerfPaid
+0.15 checktrade
+0.2 key G
+0.1 release G
+0.4 checktrade
+0.2 travel 22
+0.6 caravan hail
+0.3 key G
+0.1 release G
+0.4 pacecart
+0.15 checktrade
+0.35 quit

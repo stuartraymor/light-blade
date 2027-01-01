@@ -1,0 +1,16 @@
+6 travel 22
+0.4 key T
+0.2 release T
+3 gpupass
+2 key Up
+4 gpupass
+0.5 release Up
+1 travel 0
+0.3 key B
+0.1 release B
+1.4 travel 26
+3 gpupass
+1.5 defend 1
+0.2 clickfoe
+0.6 gpupass
+2 quit

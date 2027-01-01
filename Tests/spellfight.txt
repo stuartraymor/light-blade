@@ -1,0 +1,40 @@
+4 location
+0.2 travel 0
+1 key B
+0.2 release B
+1.2 travel 26
+1.5 pack 26
+0.1 set 100 100
+0.1 key SpaceBar
+0.1 release SpaceBar
+0.55 shot PackShield
+0.2 clickfoe
+0 facefoe
+0.02 key Up
+0.1 waitnear 1280
+0 release Up
+0 say
+0 key Six
+0.1 release Six
+0.37 shot PackLance
+0.55 say
+0 facefoe
+0.02 key Up
+0.55 waitnear 930
+0 release Up
+0 say
+0 key Five
+0.1 release Five
+0.32 shot PackCrescent
+0.4 say
+0 hud
+0 key W
+0.07 release W
+0 say
+0 hud
+0 key Seven
+0.1 release Seven
+0.55 shot PackMend
+0.55 say
+0 pack 26
+0.3 quit

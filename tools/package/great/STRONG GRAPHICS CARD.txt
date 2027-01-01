@@ -1,0 +1,10 @@
+FOR A PC WITH A STRONG GRAPHICS CARD
+
+Start with "Play on a strong graphics card". Light is traced there: sunlight
+bounces off walls and ground, and shadows are finer.
+  If it stutters or the card has 8 GB, use "Play with traced light on 8 GB".
+  If it runs easily, try "Play at the highest detail".
+  If the picture looks wrong, "Play Light Blade" is the version that was tested.
+
+The card needs its newest driver. LightBlade\Saved\Logs\LightBlade.log has a
+line "Great card:" that says whether traced light is on and which card was found.

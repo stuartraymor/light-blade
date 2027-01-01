@@ -1,0 +1,21 @@
+6 travel 0
+0.35 key T
+0.15 release T
+1 key B
+0.2 release B
+1.2 travel 26
+1.8 nightcheck
+1.6 viewpoint 243290 260690 ground 0 475
+0.25 defend 1
+0.2 facefoe
+0.1 clickfoe
+0.2 key R
+0.08 release R
+0.25 shot PackWindup
+0.3 shot PackClash
+0.15 fps 3
+0.1 pack 26
+0.1 fight 42
+0.3 pack 26
+0.65 shot PackAfter
+0.3 quit

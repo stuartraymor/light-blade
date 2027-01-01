@@ -1,0 +1,49 @@
+4 location
+0.2 travel 0
+1 key B
+0.2 release B
+1.2 travel 26
+1.5 key MouseScrollDown
+0.08 release MouseScrollDown
+0.1 key MouseScrollDown
+0.08 release MouseScrollDown
+0.5 pack 26
+0.1 key Nine
+0.08 release Nine
+0.1 key Nine
+0.08 release Nine
+0.1 key Nine
+0.08 release Nine
+0 motion30
+0.1 defend 1
+0.2 clickfoe
+1 key R
+0.1 release R
+0 facefoe
+0.02 key Up
+0.1 waitnear 380
+0 release Up
+0 facefoe
+0 look -68 0
+0 pack 26
+0 facefoe
+0.02 key Up
+0 waitnear 305
+0 release Up
+0 key One
+0.032 shot FirstHit1
+0.032 shot FirstHit2
+0.032 shot FirstHit3
+0 release One
+0.032 shot FirstHit4
+0.032 shot FirstHit5
+0.032 shot FirstHit6
+0.032 shot FirstHit7
+0.032 shot FirstHit8
+0.032 shot FirstHit9
+0.032 shot FirstHit10
+0.032 shot FirstHit11
+0.032 shot FirstHit12
+0.032 shot FirstHit13
+0 say
+0.4 quit

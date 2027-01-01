@@ -1,0 +1,54 @@
+5 travel 6
+0.75 speaker Cobb
+0.45 key G
+0.14 release G
+0.25 checkbounty
+0.7 speaker Wren
+0.4 key G
+0.14 release G
+0.7 shot PerfWren
+0.15 checksurvey
+0.3 key G
+0.14 release G
+0.15 checksurvey
+0.2 travel 22
+0.01 look 180 0
+1.35 checksurvey
+0.2 key F1
+0.12 release F1
+0.1 look -160 3
+1.5 shot PerfJournal
+0.1 checksurvey
+0.1 key F1
+0.12 release F1
+1 shot PerfMeadow
+0.7 look -38 3
+2.1 shot PerfDeer
+0.7 look 18 -6
+1.3 look 8 0
+1.6 look 12 0
+1.3 look -20 0
+1.5 look 9 0
+1.3 checksurvey
+0.15 key M
+0.12 release M
+0.55 shot PerfReport
+0.2 key M
+0.12 release M
+0.3 travel 6
+0.75 speaker Wren
+0.45 key G
+0.14 release G
+0.45 shot PerfPaid
+0.15 checksurvey
+0.15 checkbounty
+0.2 key G
+0.14 release G
+0.2 checksurvey
+0.45 travel 0
+0.8 key B
+0.14 release B
+1.25 nightcheck
+0.3 checksurvey
+0.15 checkbounty
+0.6 quit

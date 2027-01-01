@@ -1,0 +1,22 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 9.5
+0.1 weather -0.3 0 0.1
+0.2 viewpoint 222500 23600 6870 0 300
+10 camera 222814 23258 7696 225374 23888 7041 80
+8 shot PicHavenArt0930
+0.2 camera 225274 25418 7336 226574 26368 7196 72
+8 shot PicHavenStair
+0.2 viewpoint 225500 25600 7030 60 420
+8 shot PicHavenTerrace
+0.2 hour 22
+0.1 weather 0 0 0.2
+0.2 camera 222814 23258 7696 225374 23888 7041 80
+8 shot PicHavenArtNight
+0.2 playercam
+0.2 viewpoint 225989 26050 7030 46 420
+2 key Up
+6 release Up
+0.5 location
+0.5 shot PicHavenLanding
+2 quit

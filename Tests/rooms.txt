@@ -1,0 +1,115 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 10.5
+0.1 weather -0.6 0 0
+0.2 travel 3
+9 room inn 260
+5 roomwalk
+0.5 shot RoomRiverDayDoor
+0.5 room inn 190 420
+3 shot RoomRiverDayIn
+0.3 room inn 190 520 165
+2 shot RoomRiverDayBack
+0.3 room inn 240
+1 key W
+1.6 release W
+1 shot RoomRiverWalkedIn
+0.3 fps 8
+0.5 room shop 260
+5 roomwalk
+0.5 shot RoomRiverShopDayDoor
+0.5 room shop 190 420
+3 shot RoomRiverShopDayIn
+0.3 room shop 190 520 165
+2 shot RoomRiverShopDayBack
+0.2 travel 17
+9 room apothecary 260
+5 roomwalk
+0.5 shot RoomAlderDayDoor
+0.5 room apothecary 190 420
+3 shot RoomAlderDayIn
+0.3 room apothecary 190 520 165
+2 shot RoomAlderDayBack
+0.2 travel 18
+9 room any 260
+5 roomwalk
+0.5 shot RoomFrostDayDoor
+0.5 room any 190 420
+3 shot RoomFrostDayIn
+0.3 room any 190 520 165
+2 shot RoomFrostDayBack
+0.2 travel 19
+9 room fisher 260
+5 roomwalk
+0.5 shot RoomQuayDayDoor
+0.5 room fisher 190 420
+3 shot RoomQuayDayIn
+0.3 room fisher 190 520 165
+2 shot RoomQuayDayBack
+0.2 travel 22
+9 room smithy 260
+5 roomwalk
+0.5 shot RoomValeDayDoor
+0.5 room smithy 190 420
+3 shot RoomValeDayIn
+0.3 room smithy 190 520 165
+2 shot RoomValeDayBack
+0.2 travel 0
+9 room any 260
+5 roomwalk
+0.5 shot RoomHavenDayDoor
+0.5 room any 190 420
+3 shot RoomHavenDayIn
+0.3 room any 190 520 165
+2 shot RoomHavenDayBack
+0.2 hour 22.5
+0.2 travel 3
+9 room inn 260
+5 shot RoomRiverNightDoor
+0.5 room inn 190 420
+3 shot RoomRiverNightIn
+0.3 room inn 190 520 165
+2 shot RoomRiverNightBack
+0.5 room shop 260
+5 shot RoomRiverShopNightDoor
+0.5 room shop 190 420
+3 shot RoomRiverShopNightIn
+0.3 room shop 190 520 165
+2 shot RoomRiverShopNightBack
+0.2 travel 17
+9 room apothecary 260
+5 shot RoomAlderNightDoor
+0.5 room apothecary 190 420
+3 shot RoomAlderNightIn
+0.3 room apothecary 190 520 165
+2 shot RoomAlderNightBack
+0.2 travel 18
+9 room any 260
+5 shot RoomFrostNightDoor
+0.5 room any 190 420
+3 shot RoomFrostNightIn
+0.3 room any 190 520 165
+2 shot RoomFrostNightBack
+0.2 travel 19
+9 room fisher 260
+5 shot RoomQuayNightDoor
+0.5 room fisher 190 420
+3 shot RoomQuayNightIn
+0.3 room fisher 190 520 165
+2 shot RoomQuayNightBack
+0.2 travel 22
+9 room smithy 260
+5 shot RoomValeNightDoor
+0.5 room smithy 190 420
+3 shot RoomValeNightIn
+0.3 room smithy 190 520 165
+2 shot RoomValeNightBack
+0.2 travel 0
+9 room any 260
+5 shot RoomHavenNightDoor
+0.5 room any 190 420
+3 shot RoomHavenNightIn
+0.3 room any 190 520 165
+2 shot RoomHavenNightBack
+10 room any 260
+3 quit

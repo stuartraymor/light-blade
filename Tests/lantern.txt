@@ -1,0 +1,29 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 10.5
+0.1 weather 0.35 0 0.1
+0.2 travel 29
+14 shot PicLanternArrive
+0.2 viewpoint 255928 100716 ground 86 480
+8 shot PicLanternGateDay
+0.2 viewpoint 256698 105273 ground 70 480
+8 shot PicLanternYard
+0.2 viewpoint 241310 48220 ground 40 480
+10 shot PicLanternCheckpoint
+0.2 hour 0.5
+0.1 weather 0.25 0 0.3
+0.2 viewpoint 255928 100716 ground 86 480
+12 shot PicLanternGateNight
+0.2 viewpoint 256698 105273 ground 70 480
+8 shot PicLanternYardNight
+0.2 viewpoint -20600 -66200 ground 87 480
+14 shot PicFarRiversBend
+0.2 viewpoint -269084 -172259 ground 31 480
+14 shot PicFarIronridge
+0.2 viewpoint -247600 -145900 ground -14 480
+12 shot PicIronridgeViaducts
+0.2 hour 11
+4 shot PicIronridgeViaductsDay
+0.2 viewpoint -269084 -172259 ground 31 480
+12 shot PicFarIronridgeDay
+2 quit

@@ -1,0 +1,19 @@
+6 travel 22
+0.35 key T
+0.15 release T
+1 motion30
+2 location
+0.1 key Up
+2 shot ValeOut1
+2 shot ValeOut2
+2 shot ValeOut3
+1.5 release Up
+0.1 location
+0.2 key Down
+1.5 shot ValeBack3
+2 shot ValeBack2
+2 shot ValeBack1
+2 release Down
+0.1 location
+0.5 shot ValeRest
+0.3 quit

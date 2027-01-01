@@ -1,0 +1,45 @@
+6 travel 22
+0.4 key T
+0.1 release T
+2 shot FieldCompass
+0.5 location
+0.5 travel 22
+1 location
+0.1 fps 8
+0.1 key Up
+0 fps 8 42
+0 release Up
+0.3 location
+0.5 fps 8
+0.5 travel 22
+1 key Up
+4.2 release Up
+0.5 location
+0.5 fps 8
+0.5 travel 22
+1 location
+0.1 fps 8
+0.1 key Up
+0 fps 8 42
+0 release Up
+0.3 location
+0.5 fps 8
+0.5 travel 22
+1 key Up
+4.2 release Up
+0.5 location
+0.5 fps 8
+0.5 travel 22
+1 location
+0.1 fps 8
+0.1 key Up
+0 fps 8 42
+0 release Up
+0.3 location
+0.5 fps 8
+0.5 travel 22
+1 key Up
+4.2 release Up
+0.5 location
+0.5 fps 8
+0.3 quit

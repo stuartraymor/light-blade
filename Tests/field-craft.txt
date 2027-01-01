@@ -1,0 +1,32 @@
+6 travel 6
+0.8 resident 16
+0.8 shot PerfWren
+0.1 key F3
+0.1 release F3
+0.3 click 1770 732
+0.45 shot PerfNoSilk
+0.1 checktrade
+1.9 craftkit
+0.25 shot PerfGear
+0.15 click 1770 732
+0.48 click 1500 732
+0.48 click 1770 732
+0.45 checktrade
+0.1 hud
+0.1 key F3
+0.1 release F3
+0.4 travel 0
+0.9 resident 4
+0.8 shot PerfHerbalist
+0.1 key F3
+0.12 release F3
+0.4 shot PerfRemedies
+0.2 click 1500 732
+0.48 click 1500 732
+0.48 click 1500 732
+0.48 click 1770 732
+0.45 shot PerfBrewed
+0.1 click 1770 732
+0.45 hud
+0.1 checktrade
+0.1 quit

@@ -1,0 +1,68 @@
+4 location
+0.1 key T
+0.1 release T
+0.2 travel 20
+1.6 defend 1
+0.2 clickfoe
+0 facefoe
+0.02 key Up
+0.1 waitnear 360
+0 release Up
+0 look -54 4
+0 key Two
+0.08 release Two
+0.24 shot KnightClash
+0.28 key One
+0.07 release One
+0.63 key R
+0.2 release R
+0 look 54 -4
+0.1 fight 65
+4 location
+0.1 travel 0
+1 key B
+0.2 release B
+1.2 travel 26
+2 shot RoadPack
+0.2 portrait 16 735 178 172 antler
+0.6 shot AntlerStand
+0.2 portrait -22 305 240 231 antler
+0.5 shot AntlerFace
+0.2 portrait 14 216 92 68 spider
+0.6 shot SpiderEyes
+0.2 playercam
+0.3 pack 26
+0.2 clickfoe
+1 key R
+0.1 release R
+0 facefoe
+0.02 key Up
+0.1 waitnear 360
+0 release Up
+0 key Two
+0.08 release Two
+0.35 pack 26
+0.17 key One
+0.07 release One
+0 facefoe
+0.02 key Up
+0.05 waitnear 260
+0 release Up
+0 look -54 4
+0 key Two
+0.08 release Two
+0.45 key Two
+0.08 release Two
+0.42 shot WolfClash
+0.06 key Two
+0.08 release Two
+0.4 look 54 -4
+0.1 fight 32
+0.1 pack 26
+0.15 facefoe
+0.08 shot SpiderApproach
+0.02 clickfoe
+0.15 fight 36
+0.3 pack 26
+0.4 shot SpiderFall
+0.5 quit

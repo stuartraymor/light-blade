@@ -1,0 +1,76 @@
+6 travel 22
+0.35 key T
+0.15 release T
+1 motion30
+2 shot CapeStand
+0.2 key Up
+1.6 shot CapeJog1
+0.1 shot CapeJog2
+0.1 shot CapeJog3
+0.2 key LeftShift
+2 location
+0.4 shot CapeRun01
+0.032 shot CapeRun02
+0.032 shot CapeRun03
+0.032 shot CapeRun04
+0.032 shot CapeRun05
+0.032 shot CapeRun06
+0.032 shot CapeRun07
+0.032 shot CapeRun08
+0.032 shot CapeRun09
+0.032 shot CapeRun10
+0.032 shot CapeRun11
+0.032 shot CapeRun12
+0.032 shot CapeRun13
+0.032 shot CapeRun14
+0.032 shot CapeRun15
+0.032 shot CapeRun16
+0.032 shot CapeRun17
+0.032 shot CapeRun18
+0.032 shot CapeRun19
+0.032 shot CapeRun20
+0.032 shot CapeRun21
+0.032 shot CapeRun22
+0.032 shot CapeRun23
+0.032 shot CapeRun24
+0.1 key Left
+0.12 shot CapeTurn1
+0.12 shot CapeTurn2
+0.1 release Up
+0.6 shot CapeSide1
+0.12 shot CapeSide2
+0.12 shot CapeSide3
+0.12 shot CapeSide4
+0.1 release LeftShift
+0 release Left
+0.12 shot CapeStop1
+0.2 shot CapeStop2
+0.3 shot CapeStop3
+1.5 shot CapeRest
+0.2 look 0 -8
+0.2 look 150 0
+1 shot CapeFront
+0.2 look -150 8
+0.2 viewpoint 125500 261500 ground 0 300
+4 shot CapeForest
+0.2 viewpoint 136500 262000 ground 60 300
+4 shot CapeDark
+0.3 travel 0
+1 key B
+0.15 release B
+2 nightcheck
+0.2 travel 26
+4 shot CapeNight
+0.2 key Up
+1.5 shot CapeNightJog1
+0.12 shot CapeNightJog2
+0.1 release Up
+0.2 travel 22
+2 shot CapeTravel
+0.2 key T
+0.15 release T
+1 shot CapeArmour
+0.2 key T
+0.15 release T
+1 shot CapeAgain
+0.5 quit

@@ -1,0 +1,75 @@
+6 travel 22
+2.5 shot PerfVale
+0.2 caravan watch
+0.8 shot PerfCompany
+0.1 fps 3
+0.1 caravan
+0.1 caravan hail
+0.3 key G
+0.1 release G
+0.35 shot PerfParcel
+0.1 checktrade
+0.2 key F3
+0.1 release F3
+0.3 click 1830 732
+0.4 shot PerfEmptyPurse
+0.2 key F3
+0.1 release F3
+0.2 caravan
+0.2 key G
+0.1 release G
+0.6 caravan
+0.3 key M
+0.15 release M
+0.4 shot PerfMap
+0.2 key M
+0.1 release M
+0.35 travel 6
+0.35 checkcamera
+0.05 shot PerfRecipient
+0.7 resident 14
+0.5 key G
+0.15 release G
+0.3 shot PerfReceipt
+0.2 key G
+0.15 release G
+0.2 key G
+0.1 release G
+0.2 caravan
+0.3 key F3
+0.1 release F3
+0.3 shot PerfMarket
+0.3 click 1440 732
+0.45 click 1440 732
+0.45 click 1440 732
+0.45 click 1810 732
+0.45 click 1560 732
+0.5 hud
+0.1 checktrade
+0.3 shot PerfBought
+0.2 key F3
+0.1 release F3
+0.25 resident 16
+0.8 shot PerfShepherd
+0.15 key G
+0.1 release G
+0.5 shot PerfGreeting
+0.2 travel 2
+5.3 shot PerfForest
+0.2 travel 17
+1.7 shot PerfAlder
+0.2 travel 0
+0.6 key B
+0.12 release B
+1.4 travel 26
+2.0 shot PerfRoad
+0.2 nightcheck
+0.2 fps 4
+0.3 travel 27
+1.8 shot PerfMoor
+0.3 travel 17
+1.6 shot PerfAlderNight
+0.2 travel 2
+1.1 caravan watch
+0.8 shot PerfLantern
+0.5 quit

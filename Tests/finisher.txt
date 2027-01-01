@@ -1,0 +1,16 @@
+4 motion30
+0.2 travel 20
+1.6 defend 1
+0.2 clickfoe
+0.1 waitnear 360
+0 key Two
+0.08 release Two
+1.22 key R
+0.2 release R
+0.1 waitbreak 48
+0 finishfoe
+0 waitimpact 1.5
+0 shot FinisherImpact
+0.42 shot FinisherFollow
+0.4 say
+0.25 quit

@@ -1,0 +1,12 @@
+Character,CastGLB,CastSections,CastTriangles,CastSkeletons,CastJoints,CastMorphTargets,CloseGLB,CloseSections,CloseTriangles,CloseSkeletons,CloseJoints,CloseMorphTargets,DeltaSections,DeltaTriangles,DeltaSkeletons,DeltaJoints,DeltaMorphTargets
+Elder,Characters/Cast/ElderMasterTailored.glb,12,106670,1,53,8,Characters/Close/ElderMasterClose.glb,12,106670,1,53,8,0,0,0,0,0
+Farmer,Characters/Cast/FarmerMasterTailored.glb,14,123882,1,53,8,Characters/Close/FarmerMasterClose.glb,14,123882,1,53,8,0,0,0,0,0
+Guard,Characters/Cast/GuardMasterTailored.glb,17,137832,1,53,8,Characters/Close/GuardMasterClose.glb,17,137832,1,53,8,0,0,0,0,0
+Healer,Characters/Cast/HealerMasterTailored.glb,13,99400,1,53,8,Characters/Close/HealerMasterClose.glb,13,99400,1,53,8,0,0,0,0,0
+Hunter,Characters/Cast/HunterMasterTailored.glb,12,105914,1,53,8,Characters/Close/HunterMasterClose.glb,12,105914,1,53,8,0,0,0,0,0
+Innkeeper,Characters/Cast/InnkeeperMasterTailored.glb,13,96336,1,53,8,Characters/Close/InnkeeperMasterClose.glb,13,96336,1,53,8,0,0,0,0,0
+Kaelen,Characters/Cast/KaelenTrailTailored.glb,16,222642,1,53,8,Characters/Close/KaelenTrailClose.glb,16,222642,1,53,8,0,0,0,0,0
+Merchant,Characters/Cast/MerchantMasterTailored.glb,13,105166,1,53,8,Characters/Close/MerchantMasterClose.glb,13,105166,1,53,8,0,0,0,0,0
+Smith,Characters/Cast/SmithMasterTailored.glb,14,124404,1,53,8,Characters/Close/SmithMasterClose.glb,14,124404,1,53,8,0,0,0,0,0
+Stablehand,Characters/Cast/StablehandMasterTailored.glb,15,112678,1,53,8,Characters/Close/StablehandMasterClose.glb,15,112678,1,53,8,0,0,0,0,0
+Wayfarer,Characters/Cast/WayfarerMasterTailored.glb,15,131954,1,53,8,Characters/Close/WayfarerMasterClose.glb,15,131954,1,53,8,0,0,0,0,0

@@ -1,0 +1,73 @@
+6 travel 21
+3 shot PerfEdge
+0.3 viewpoint 116200 265700 ground 0 435
+1.5 fps 4 0 45
+0.2 viewpoint 116200 265700 ground 0 435
+0.2 look 0 11
+0.8 shot PerfEdgeTrees
+0.3 look 0 -11
+0.2 viewpoint 125500 261500 ground 0 435
+4 shot PerfMiddle
+0.2 viewpoint 125500 261500 ground 0 435
+0.2 look 0 13
+0.4 shot PerfMiddleTrees
+0.3 look 0 -13
+0.2 viewpoint 125500 261500 ground 0 435
+0.2 viewpoint 136500 262000 ground 60 435
+5 shot PerfCore
+0.5 fps 5 0 72
+0.2 viewpoint 136500 262000 ground 60 435
+0.2 look 0 13
+0.5 shot PerfCoreTrees1
+0.3 look 0 -13
+0.2 viewpoint 130000 304000 ground 90 435
+4 shot PerfNorthMiddle
+0.2 viewpoint 130000 304000 ground 90 435
+0.2 look 0 13
+0.4 shot PerfNorthMiddleTrees
+0.3 look 0 -13
+0.2 viewpoint 130000 304000 ground 90 435
+0.3 key Up
+0 key LeftShift
+0.2 fps 5
+0 release LeftShift
+0 release Up
+0.2 viewpoint 128000 325000 ground 90 435
+5 shot PerfNorthCore
+0.5 fps 5 0 72
+0.2 viewpoint 128000 325000 ground 90 435
+0.2 look 0 13
+0.5 shot PerfCoreTrees2
+0.3 look 0 -13
+0.2 viewpoint 128000 325000 ground 90 435
+0.2 look 0 28
+1 shot PerfCanopy
+0.3 look 0 -28
+0.3 travel 0
+1 key B
+0.15 release B
+2 nightcheck
+0.2 travel 21
+4 shot PerfEdgeNight
+0.2 viewpoint 125500 261500 ground 0 435
+4 shot PerfMiddleNight
+0.2 viewpoint 125500 261500 ground 0 435
+0.2 look 0 13
+0.4 shot PerfMiddleNightTrees
+0.3 look 0 -13
+0.2 viewpoint 125500 261500 ground 0 435
+0.2 viewpoint 136500 262000 ground 60 435
+5 shot PerfCoreNight
+0.5 fps 5 0 72
+0.2 viewpoint 136500 262000 ground 60 435
+0.2 look 0 13
+0.5 shot PerfCoreTrees3
+0.3 look 0 -13
+0.2 viewpoint 128000 325000 ground 90 435
+5 shot PerfNorthCoreNight
+0.3 key Up
+0 key LeftShift
+0.2 fps 5
+0 release LeftShift
+0 release Up
+0.5 quit

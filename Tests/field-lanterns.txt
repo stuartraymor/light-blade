@@ -1,0 +1,23 @@
+5 travel 26
+2 shot PerfDay
+0.2 travel 0
+0.8 key B
+0.16 release B
+1.3 nightcheck
+0.1 travel 26
+2 shot PerfNight
+0.45 shot PerfFlicker
+0.2 travel 0
+0.8 key B
+0.16 release B
+1.3 travel 26
+2 shot PerfMorning
+0.3 travel 22
+1.7 shot PerfMantle
+0.2 key T
+0.15 release T
+1.3 shot PerfArmour
+0.2 key T
+0.15 release T
+1.3 shot PerfReequip
+0.2 quit

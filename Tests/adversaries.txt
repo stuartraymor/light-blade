@@ -1,0 +1,33 @@
+4 location
+0.2 travel 20
+1.6 portrait 24 240 190 178
+2 shot KnightPortrait
+0.2 portrait -52 178 195 193
+1 shot KnightProfile
+0.1 playercam
+0.6 defend 1
+0.2 clickfoe
+0.1 waitnear 360
+0 key Two
+0.08 release Two
+1.22 key R
+0.2 release R
+1 shot KnightStrike
+1.3 shot KnightClose
+0.1 fight 65
+4 location
+0.1 travel 0
+1 key B
+0.2 release B
+1.2 travel 21
+1.6 clickfoe
+0.1 waitnear 360
+0 key Two
+0.08 release Two
+1.22 key R
+0.2 release R
+1 shot SorcererStrike
+1.8 shot SorcererClose
+0.2 fight 65
+4 location
+0.5 quit

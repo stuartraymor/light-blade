@@ -1,0 +1,32 @@
+6 travel 0
+0.35 key T
+0.15 release T
+1 key B
+0.2 release B
+1.2 travel 26
+1.8 nightcheck
+0.1 portrait 28 465 119 83 spine
+0.7 shot SpineVIStand
+0.1 portrait -26 398 97 71 skull
+0.7 shot SkullVIStand
+0.1 portrait 16 735 178 172 antler
+0.7 shot AntlerStand
+0.2 portrait -22 305 240 231 antler
+0.5 shot AntlerFace
+0.2 playercam
+0.1 travel 12
+0.6 look 0 0
+0.25 defend 1
+0.2 facefoe
+0.1 clickfoe
+0.2 key R
+0.08 release R
+0.25 shot HorrorRush
+0.3 shot HorrorStrike
+0.1 waitnear 320
+0.2 frameantlers
+0.05 shot AntlerSwordRange
+0.15 fps 3
+0.1 fight 88
+0.65 shot HorrorAfter
+0.3 quit

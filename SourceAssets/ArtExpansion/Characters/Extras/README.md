@@ -1,0 +1,7 @@
+# Occupational actions
+
+These ten animation-only GLBs carry the 53-joint hierarchy from the corresponding villager, with a six-second action at 24 samples per second. No mesh, skin, materials or prop tracks are embedded. Keep them out of mesh batch imports. Select the matching male or female rig when importing animation curves in a DCC. Map nodes by name and bake onto the existing character armature before exporting to Unreal if the importer requires a skinned mesh. The filename prefix matches the GLB one directory above.
+
+Run `python Extras/actions.py` from the character directory with NumPy installed. The plans table gives the action name, repetition count, right wrist waypoints, left wrist anchor and head pitch. Positions are meters relative to each shoulder in torso space. The two-link arm solver accounts for the source limb lengths. It preserves the underlying villager idle's balance and breathing. These motions derive from the same CC0 source idle documented in CHARACTERS.md. The new poses and solver were created for Light Blade.
+
+The generator checks normalized rotations, loop seams and finite track output after writing. These are editable movement studies. They have no engine preview, finger contacts, attached tools or collision checks. Adjust trajectories, grips and foot anchoring against each final workstation. Use blending when transitioning from the ordinary idle into the action.

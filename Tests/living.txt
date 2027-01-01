@@ -1,0 +1,175 @@
+6 travel 0
+1 resident 0
+1 shot SmithA
+1 shot SmithB
+0 residentpose Smith
+0.45 shot SmithC
+0.45 shot SmithD
+0.45 shot SmithE
+0.45 shot SmithF
+0 residentpose Smith
+0.45 shot SmithG
+0.45 shot SmithH
+0.45 shot SmithI
+0.45 shot SmithJ
+0 residentpose Smith
+0.45 shot SmithK
+0.45 shot SmithL
+0.45 shot SmithM
+0.45 shot SmithN
+0.45 shot SmithO
+0.45 shot SmithP
+0 residentpose Smith
+0.2 resident 3
+1.25 shot CaptainA
+0 residentpose Guard
+1.45 shot CaptainB
+0 residentpose Guard
+1.45 shot CaptainC
+0 residentpose Guard
+1.45 shot CaptainD
+0 residentpose Guard
+0.2 resident 4
+1.25 shot HerbalistA
+0 residentpose Healer
+1.45 shot HerbalistB
+0 residentpose Healer
+1.45 shot HerbalistC
+0 residentpose Healer
+1.45 shot HerbalistD
+0 residentpose Healer
+0.2 resident 0
+0.2 door 6 -560 0 180
+0.2 door 3 600 -1060 -90
+0.2 door 4 600 -860 -90
+0.2 door 7 600 -860 -90
+0.2 door 8 600 -860 -90
+0.2 door 18 -3100 460 90
+0.2 travel 6
+0.4 look 180 0
+1 shot Farm
+0.1 key Up
+2.03 release Up
+0.3 location
+0.6 shot Inside
+0.1 key Down
+2.03 release Down
+0.3 location
+0.1 key BackSpace
+0.15 release BackSpace
+0.4 location
+0.1 viewpoint 309622 -185603 5294 0 420
+0.85 checkcamera
+0.1 shot WallCamera
+0.1 checkcover
+0.1 look -38 0
+0.65 checkcamera
+0.1 look 0 32
+0.6 checkcamera
+0.1 shot WallTilt
+0.1 look 0 53.5
+0.6 checkcamera
+0.1 shot WallSky
+0.1 look 0 -85.5
+0.2 viewpoint 308130 -185425 5305 112 315
+1.6 shot Flock
+0.1 travel 22
+0.1 key C
+0.1 release C
+1.4 shot Golden
+0.1 viewpoint 177100 61478 6676 -48 154
+0.85 shot Squirrel
+0.1 viewpoint 177275 61331 6676 -39 226
+0.9 shot Coyote
+0.1 viewpoint 177655 60200 6560 -61 350
+1.6 shot Herd
+0.1 travel 2
+0.1 key C
+0.1 release C
+2 shot RunningWood
+0.1 key V
+0.1 release V
+0.1 travel 6
+0.6 animal Sheep 325 112 54 60
+0.55 shot Ewe
+0.1 travel 18
+0.65 animal Ram 318 105 -52 65
+0.6 shot Ram
+0.1 travel 22
+0.65 animal Stag 492 160 57 100
+0.7 shot Stag
+0.1 animal Hind 397 132 -52 78
+0.6 shot Hind
+0.1 animal Coyote 266 114 48 48
+0.65 shot BrushCoyote
+0.1 animal Hare 131 96 52 23
+0.6 shot Hare
+0.1 animal Squirrel 108 69 -56 17
+0.6 shot RedSquirrel
+0.1 playercam
+0.1 key V
+0.1 release V
+0.1 travel 0
+0.8 key B
+0.1 release B
+1.2 key V
+0.1 release V
+0.5 viewpoint 224390 22824 6872 -90 217
+1 shot CookA
+0.5 shot CookB
+0.2 playercam
+0.3 travel 6
+0.4 look 180 0
+1 key Up
+2.03 release Up
+0.3 location
+0 nightcheck
+0.3 shot InsideNight
+0.35 shot InsideNightB
+0.13 shot InsideNightC
+0.18 shot InsideNightD
+0.21 shot InsideNightE
+0.15 shot InsideNightF
+0.2 travel 26
+2 shot FirNight
+0.1 halltest
+0.1 look 0 180
+0.6 pitchtest 75
+0.2 shot FirSky
+0.1 look 0 -180
+0.6 pitchtest -72
+0.2 shot FirGround
+0.1 look 0 61.5
+0.6 pitchtest -10.5
+0.2 travel 0
+0.3 orbit
+0.4 pointer 0
+0.1 delta 100 100
+0.4 pitchtest 4.5
+0.1 key LeftAlt
+0.3 pointer 1
+0.1 delta 100 100
+0.3 pitchtest 4.5
+0.1 release LeftAlt
+0.3 pointer 0
+0.1 key F1
+0.1 release F1
+0.2 pointer 1
+0.1 key F1
+0.1 release F1
+0.3 pointer 0
+0.1 down left
+0.4 pointer 1
+0.1 up left
+0.4 pointer 0
+0.1 delta -100 -100
+0.4 pitchtest -10.5
+0.3 travel 26
+2 facefoe
+0.4 centrefoe
+0.25 centrefoe
+0.25 shot ReticleAim
+0.1 down left
+0.06 up left
+0.1 requiretarget
+0.6 quit

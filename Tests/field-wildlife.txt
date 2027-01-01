@@ -1,0 +1,38 @@
+3 travel 22
+2.2 shot PerfVale
+0.1 animal Stag 486 157 55 97
+0.8 shot PerfStag
+0.1 animal Hind 410 133 -54 84
+0.7 shot PerfHind
+0.1 animal Coyote 297 119 52 50
+0.7 shot PerfCoyote
+0.1 animal Hare 157 104 46 23
+0.7 shot PerfHare
+0.1 animal Squirrel 120 76 -47 17
+0.7 shot PerfSquirrel
+0.1 playercam
+0.3 key Up
+0.1 key LeftShift
+2.5 release LeftShift
+0 release Up
+0.35 shot PerfGrass
+2.1 travel 6
+1.1 animal Sheep 322 123 52 53
+0.6 shot PerfEwe
+0.1 playercam
+0.3 travel 18
+1.0 animal Ram 327 114 -54 58
+0.6 shot PerfRam
+0.1 playercam
+0.3 travel 0
+0.5 key B
+0.1 release B
+1.2 travel 27
+1.2 nightcheck
+0.3 shot PerfNight
+0.3 animal Coyote 395 130 59 52
+1.2 shot PerfPack
+0.1 playercam
+0.3 travel 22
+1.6 shot PerfLanterns
+1.6 quit

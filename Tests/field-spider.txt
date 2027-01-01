@@ -1,0 +1,19 @@
+6 travel 26
+1.6 shot PerfWatch
+0.2 portrait 14 216 92 68 spider
+0.7 shot PerfDay
+0.2 playercam
+0.3 travel 0
+0.7 key B
+0.12 release B
+1.4 travel 26
+1.6 nightcheck
+0.2 shot PerfHorde
+0.2 portrait -17 365 122 75 spider
+0.7 shot PerfShell
+0.2 portrait 14 216 92 68 spider
+0.7 shot PerfNight
+0.2 playercam
+0.3 travel 27
+1.6 shot PerfMoor
+0.3 quit

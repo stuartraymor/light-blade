@@ -1,0 +1,18 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 10.5
+0.1 weather -0.5 0 0
+0.2 viewpoint 248739 57641 ground -33.7 480
+16 shot PicCampTrack
+0.2 viewpoint 249904 56864 ground -33.7 480
+8 shot PicCampGate
+0.2 viewpoint 251651 55699 ground -33.7 520
+8 shot PicCampYard
+0.2 cvar db.Camp.Storm 0
+8 shot PicCampYardNoStorm
+0.2 cvar db.Camp.Storm 1
+0.2 hour 0.5
+0.1 weather 0.2 0 0.3
+0.2 viewpoint 249904 56864 ground -33.7 480
+14 shot PicCampGateNight
+2 quit

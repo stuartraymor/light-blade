@@ -1,0 +1,27 @@
+LIGHT BLADE
+
+1. Copy this whole folder from the USB drive to the other PC, for example to the
+   Desktop. The game also starts from the USB drive, but it loads much slower.
+
+2. Double-click "Play Light Blade". The game opens over the whole screen in
+   Beautiful mode.
+   "Play in a window" shows the same picture in a small window.
+   "Play faster" has fewer details, if the game does not run smoothly.
+   Do not start LightBlade.exe itself. It opens an old test path, not the world.
+
+3. The first start takes a few minutes, and the first walk through each place
+   can stutter while the graphics card prepares itself. That gets better.
+
+What the PC needs: Windows 10 or 11 (64-bit), a graphics card with DirectX 12
+and its newest driver, and 16 GB of memory. Unreal is not needed.
+
+If Windows says "Windows protected your PC": the game has no paid signature.
+Choose "More info", then "Run anyway".
+If it asks to install missing components, say yes. The installer is also in
+Engine\Extras\Redist\en-us.
+
+Leave the game with Alt+F4.
+
+Your saved journey is in LightBlade\Saved\SaveGames in this folder. Copy that
+folder too if you replace the game later.
+If something goes wrong, LightBlade\Saved\Logs\LightBlade.log says what happened.

@@ -1,0 +1,15 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Packaged/
+.vs/
+*.sln
+*.vcxproj*
+*.tmp
+__pycache__/
+/*.obj
+/*.exe
+/*.log
+/*.pdb

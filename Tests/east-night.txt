@@ -1,0 +1,15 @@
+6 travel 0
+0.4 key T
+0.15 release T
+1 key B
+0.2 release B
+1.5 travel 9
+2 shot EastNight
+0.2 key Up
+4 release Up
+0.4 shot EastFlame
+0.2 location
+0.15 look 0 17
+0.7 shot EastTorches
+0.3 checkcover
+0.4 quit

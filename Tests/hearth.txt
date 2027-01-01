@@ -1,0 +1,22 @@
+5 travel 17
+1 viewpoint 223400 69060 4980 0 420
+1.6 location
+0.1 checkcamera
+0.2 shot HearthDay
+0.5 key B
+0.2 release B
+3.2 checkcamera
+0.1 shot HearthNight
+0.47 shot HearthPulse
+0.4 approach 17
+1.5 location
+0.1 shot HearthDistant
+0.4 viewpoint 223400 69060 4980 0 420
+1.7 location
+0.1 checkcamera
+0.1 shot HearthReturn
+0.5 key B
+0.2 release B
+3.2 checkcamera
+0.1 shot HearthMorning
+0.6 quit

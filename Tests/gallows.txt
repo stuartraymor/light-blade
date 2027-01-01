@@ -1,0 +1,29 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 10.5
+0.1 weather 0.85 0 0.25
+0.2 travel 28
+14 shot PicGallowsArrive
+0.2 viewpoint -189500 -41200 ground 187 480
+6 shot PicGallowsRoad
+0.2 viewpoint -191700 -42300 ground -137 480
+8 shot PicGallowsCamp
+0.2 viewpoint -194400 -50800 ground 144 520
+8 shot PicGallowsTree
+0.2 viewpoint -194200 -47500 ground 75 420
+6 shot PicGallowsLedge
+0.3 key Up
+5 release Up
+0.6 location
+0.6 shot PicGallowsEdgeHeld
+0.2 viewpoint -174900 -18600 ground 150 480
+8 shot PicGallowsTrack
+0.2 hour 0.5
+0.1 weather 0.2 0 0.3
+0.2 viewpoint -189500 -41200 ground 187 480
+10 shot PicGallowsRoadNight
+0.2 viewpoint -191700 -42300 ground -137 480
+8 shot PicGallowsCampNight
+0.2 viewpoint -194400 -50800 ground 144 520
+8 shot PicGallowsTreeNight
+2 quit

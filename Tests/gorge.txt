@@ -1,0 +1,65 @@
+14 viewpoint -28368 -27671 5232 -20 6000
+0.2 look 0 -16
+12 shot GorgeBendHigh
+0.2 look 0 16
+0.6 viewpoint -28368 -27671 5232 0 620
+12 shot GorgeMarketBridge
+0.3 key Up
+9 release Up
+0.6 location
+0.6 shot GorgeMarketMiddle
+0.6 viewpoint -15768 -49171 5232 62 620
+12 shot GorgeNorthBridge
+0.3 key Up
+6 release Up
+0.6 location
+0.6 shot GorgeNorthMiddle
+0.6 viewpoint -251084 -139259 19130 -25 1200
+16 shot GorgeRidgeWest
+0.6 viewpoint -246984 -146259 19163 20 7000
+0.2 look 0 -16
+12 shot GorgeRidgeHigh
+0.2 look 0 16
+0.6 viewpoint -246984 -146259 19163 0 620
+12 shot GorgeRidgeBridge
+0.3 key Up
+10 release Up
+0.6 location
+0.6 shot GorgeRidgeMiddle
+0.6 viewpoint -241284 -143259 19166 165 520
+12 shot GorgeEdge
+0.3 key Up
+5 release Up
+0.6 location
+0.6 shot GorgeEdgeHeld
+0.6 viewpoint -229084 -152859 19542 -77 620
+12 shot GorgeFalls
+0.6 viewpoint -229914 -134059 19161 -101 560
+12 shot GorgeSouthRope
+0.3 key Up
+10 release Up
+0.6 location
+0.6 shot GorgeSouthMiddle
+0.6 viewpoint -243884 -132659 19478 51 560
+12 shot GorgeCanyonRope
+0.3 key Up
+10 release Up
+0.6 location
+0.6 shot GorgeCanyonMiddle
+0.6 viewpoint -324200 -215000 42020 -90 560
+16 shot GorgeFrostRope
+0.3 key Up
+5 release Up
+0.6 location
+0.6 shot GorgeFrostMiddle
+0.6 viewpoint 204650 69250 4499 0 560
+16 shot GorgeAlderWest
+0.3 key Up
+6 release Up
+0.6 location
+0.6 shot GorgeAlderMiddle
+0.6 viewpoint 224450 84250 4942 -90 560
+12 shot GorgeAlderSouth
+0.6 viewpoint 251500 79000 4502 29 700
+12 shot GorgeAlderRoad
+0.5 quit

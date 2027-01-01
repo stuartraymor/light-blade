@@ -1,0 +1,25 @@
+6 travel 26
+2.5 hour 23
+2.5 shot PerfDreadRoad
+0.3 gust
+3 shot PerfDreadGustFar
+1.2 shot PerfDreadGustHere
+1.5 shot PerfDreadGustDark
+9 shot PerfDreadRelit
+0.3 weather 1 0.9 0.5
+2 flash 1
+0.4 shot PerfDreadLightning
+0.2 flash 0
+0.5 shot PerfDreadStorm
+0.5 fps 4
+0.3 travel 27
+2.5 weather 0.3 0 0.7
+2 shot PerfDreadMoor
+0.3 flash 1
+0.4 shot PerfDreadMoorLightning
+0.2 flash 0
+0.3 travel 21
+2.5 weather 0 0 0.3
+2.5 shot PerfDreadForestEdge
+0.5 fps 4
+0.3 quit

@@ -1,0 +1,46 @@
+12 location
+0.1 key V
+0.1 release V
+0.1 travel 13
+0.35 approach 13
+0.1 look 0 12
+0.72 shot Wendigo
+0.1 look -8 -5
+0.32 shot WendigoJaw
+0.1 look 8 5
+0.1 look 0 -12
+0.1 travel 23
+0.35 approach 23
+0.72 shot Spineback
+0.1 look -9 3
+0.32 shot SpinebackJaw
+0.1 look 9 -3
+0.1 travel 24
+0.8 approach 24
+0.1 look 0 5
+1.4 shot Reaper
+0.1 travel 25
+0.8 approach 25
+1.4 shot Wraith
+0.1 travel 0
+1 key B
+0.15 release B
+1.5 travel 23
+0.1 look 0 -5
+0.9 approach 23
+1.4 shot Graveyard
+0.1 travel 25
+0.9 approach 25
+1.4 shot Ghoul
+0.1 travel 24
+0.9 approach 24
+0.1 look 0 5
+1.4 shot NightReaper
+0.1 key V
+0.1 release V
+0.1 defend 1
+0.2 clickfoe
+1.4 shot ReaperCombat
+0.1 fight 70
+1 location
+0.5 quit

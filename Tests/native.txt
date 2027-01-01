@@ -1,0 +1,36 @@
+6 travel 22
+0.35 key T
+0.15 release T
+3 shot ValeNative
+0.5 fps 6 0 60
+0.5 travel 22
+1 key Up
+0 key LeftShift
+0 fps 8 42
+0 release LeftShift
+0 release Up
+0.5 travel 6
+0.4 look 180 0
+1 key Up
+0 fps 2 8
+0 release Up
+0.4 shot NativeInside
+0.3 travel 0
+1 key B
+0.15 release B
+1.4 travel 26
+3 shot WoodNative
+0.2 defend 1
+0.2 clickfoe
+1 key R
+0.1 release R
+0 facefoe
+0.02 key Up
+0.1 waitnear 900
+0 release Up
+1 pack 26
+0.1 fps 3
+0.1 shot NativeFight
+0.1 fight 34
+0.2 pack 26
+0.5 quit

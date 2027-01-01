@@ -1,0 +1,43 @@
+5 location
+0.2 shot Start
+0.2 look 180 9
+1 shot Portrait
+0.2 look -180 -9
+1 key T
+0.15 release T
+0.6 shot Hunter
+0.1 key T
+0.15 release T
+0.5 key Up
+1.1 release Up
+0.2 location
+0.2 key M
+0.15 release M
+0.8 shot Routes
+0.3 key M
+0.15 release M
+0.2 key J
+0.2 release J
+1.2 location
+2 shot Hunt
+0.3 defend 1
+0.1 clickfoe
+0 facefoe
+0.02 key Up
+0.1 waitnear 360
+0 release Up
+0.2 say
+0.3 shot Battle
+0.2 fight 48
+1 location
+1.5 key H
+0.15 release H
+1.5 location
+0.2 key F
+0.15 release F
+0.6 shot Forge
+0.2 key B
+0.15 release B
+3 shot Night
+1 fps 6
+0.3 quit

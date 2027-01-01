@@ -1,0 +1,52 @@
+4 location
+0.2 travel 0
+1 key B
+0.2 release B
+1.2 travel 26
+1.5 key MouseScrollDown
+0.08 release MouseScrollDown
+0.1 key MouseScrollDown
+0.08 release MouseScrollDown
+0.5 pack 26
+0.1 key Nine
+0.08 release Nine
+0.1 key Nine
+0.08 release Nine
+0.1 key Nine
+0.08 release Nine
+0.1 defend 1
+0.2 clickfoe
+1 key R
+0.1 release R
+0.1 waitnear 380
+0 facefoe
+0 look -68 0
+0 pack 26
+0 waitnear 305
+0 key One
+0.08 release One
+0.12 waitnear 245
+0.06 key Nine
+0.06 release Nine
+0.06 key Nine
+0.06 release Nine
+0.06 key Nine
+0.06 release Nine
+0.06 key Nine
+0.06 release Nine
+0 facefoe
+0 look -68 0
+0 key Two
+0.08 release Two
+0.43 look 0 0
+0 key Two
+0.08 release Two
+0.52 look 0 0
+0 key One
+0.08 release One
+0.42 look 0 0
+0 key Two
+0.08 release Two
+0.58 look 0 0
+0.45 say
+0.2 quit

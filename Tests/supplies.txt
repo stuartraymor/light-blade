@@ -1,0 +1,219 @@
+4 location
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 key W
+0.16 supplyresult
+0 release W
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 key E
+0.16 supplyresult
+0 release E
+0 shot StaminaUsed
+0.50 supplycase 0 2 0
+0 set 30 30 10
+0 key X
+0.16 supplyresult
+0 release X
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 key Z
+0.16 supplyresult
+0 release Z
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 0 2 0
+0 set 999 100 100
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 0 2 0
+0 set 999 100 100
+0 key W
+0.16 supplyresult
+0 release W
+0.07 supplycase 0 2 0
+0 set 999 100 100
+0 key E
+0.16 supplyresult
+0 release E
+0 shot StaminaFull
+0.50 supplycase 0 0 0
+0 set 30 30 10
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 0 0 0
+0 set 30 30 10
+0 key W
+0.16 supplyresult
+0 release W
+0.07 supplycase 0 0 0
+0 set 30 30 10
+0 key E
+0.16 supplyresult
+0 release E
+0.07 supplycase 0 0 0
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 0 2 0
+0 set 115 80 65
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 0 2 0
+0 set 115 80 65
+0 key W
+0.16 supplyresult
+0 release W
+0.07 supplycase 0 2 0
+0 set 115 80 65
+0 key E
+0.16 supplyresult
+0 release E
+0.07 supplycase 0 2 300
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key W
+0.16 supplyresult
+0 release W
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key E
+0.16 supplyresult
+0 release E
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key X
+0.16 supplyresult
+0 release X
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key Z
+0.16 supplyresult
+0 release Z
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 1 2 0
+0 set 999 100 100
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 1 2 0
+0 set 999 100 100
+0 key Z
+0.16 supplyresult
+0 release Z
+0.07 supplycase 1 2 0
+0 set 999 100 100
+0 key X
+0.16 supplyresult
+0 release X
+0.07 supplycase 1 0 0
+0 set 30 30 10
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 1 0 0
+0 set 30 30 10
+0 key Z
+0.16 supplyresult
+0 release Z
+0.07 supplycase 1 0 0
+0 set 30 30 10
+0 key X
+0.16 supplyresult
+0 release X
+0.07 supplycase 1 0 0
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 1 2 0
+0 set 115 80 65
+0 key Q
+0.16 supplyresult
+0 release Q
+0.07 supplycase 1 2 0
+0 set 115 80 65
+0 key Z
+0.16 supplyresult
+0 release Z
+0.07 supplycase 1 2 0
+0 set 115 80 65
+0 key X
+0.16 supplyresult
+0 release X
+0.07 supplycase 1 2 300
+0 set 30 30 10
+0 key R
+0.16 supplyresult
+0 release R
+0.07 supplycase 1 2 0
+0 set 999 100 100
+0 key E
+0.16 supplyresult
+0 release E
+0.07 supplycase 1 2 0
+0 set 30 30 10
+0 key E
+0 key X
+0.16 supplyresult
+0 release E
+0 release X
+0.15 key F3
+0.1 release F3
+0.15 hud
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 click 1628 201
+0.16 supplyresult
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 click 1628 284
+0.16 supplyresult
+0.07 supplycase 0 2 0
+0 set 30 30 10
+0 click 1628 367
+0.16 supplyresult
+0 hud
+0 shot InventoryStamina
+0.50 supplycase 0 2 0
+0 set 30 30 10
+0 click 1628 450
+0.16 supplyresult
+0.07 supplycase 1 2 0
+0 set 999 100 100
+0 click 1628 367
+0.16 supplyresult
+0.07 supplycase 1 0 0
+0 set 30 30 10
+0 click 1628 367
+0.16 supplyresult
+0 hud
+0.15 key F3
+0.1 release F3
+0.15 hud
+0.2 quit

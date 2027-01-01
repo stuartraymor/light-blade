@@ -1,0 +1,38 @@
+5 travel 0
+0.7 speaker Mina
+0.25 look 22 0
+0.8 shot PerfBakery
+0.25 speaker Orren
+0.25 look -25 0
+0.8 shot PerfClerk
+0.3 travel 26
+1.6 shot PerfTrail
+0.2 portrait 26 345 128 110
+0.65 shot PerfWolf
+0.2 portrait 9 150 128 124
+0.65 shot PerfWolfTeeth
+0.2 playercam
+0.3 travel 0
+0.8 key B
+0.14 release B
+1.3 nightcheck
+0.3 speaker Mina
+0.25 look 22 0
+0.8 shot PerfBakeryNight
+0.3 travel 26
+1.6 shot PerfHorde
+0.2 portrait 26 345 128 110
+0.65 shot PerfWolfNight
+0.2 portrait 9 150 128 124
+0.65 shot PerfFangsNight
+0.2 playercam
+0.3 travel 0
+0.5 resident 3
+0.7 shot PerfWatchPrompt
+0.1 key G
+0.15 release G
+0.5 speaker Cal
+0.9 shot PerfOutrider
+0.1 key G
+0.15 release G
+0.3 quit

@@ -1,0 +1,22 @@
+6 travel 0
+0.6 key B
+0.12 release B
+1.4 travel 26
+2 nightcheck
+0.2 shot PerfRoad
+0.3 portrait 9 200 248 247 antler
+0.55 shot PerfFace
+0.3 portrait 15 392 253 269 antler
+0.55 shot PerfCrown
+0.2 playercam
+0.3 viewpoint 243290 260690 ground 0 475
+0.25 defend 1
+0.2 facefoe
+0.1 clickfoe
+0.2 key R
+0.08 release R
+0.25 shot PerfWindup
+0.4 pack 26
+0.2 fps 3
+0.1 pack 26
+0.5 quit

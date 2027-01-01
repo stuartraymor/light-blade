@@ -1,0 +1,74 @@
+8 cvar DisableAllScreenMessages
+0.1 cvar ShowHUD
+0.2 hour 10.5
+0.1 weather -0.6 0 0
+0.1 hour 12
+0.2 travel 0
+12 shot PicHavenDay
+0.2 viewpoint 224774 22918 6880 262 560
+5 shot PicHavenSquare
+0.1 hour 10.5
+0.2 travel 1
+7 shot PicSunfieldRoad
+0.2 travel 22
+7 shot PicValeDay
+0.2 travel 10
+7 shot PicWatchtowerDay
+0.1 hour 12
+0.2 travel 3
+12 shot PicRiverStreet
+0.2 viewpoint -30568 -27671 ground 0 9000
+0.2 look 0 -12
+8 shot PicRiverAbove
+0.2 look 0 12
+0.1 key C
+0.1 release C
+0.2 travel 4
+12 shot PicRidgeStreet
+0.2 viewpoint -250000 -146259 ground 0 9000
+0.2 look 0 -12
+8 shot PicRidgeAbove
+0.2 look 0 12
+0.1 key C
+0.1 release C
+0.2 travel 17
+10 shot PicAlderDay
+0.2 viewpoint 210000 64500 ground 0 9000
+0.2 look 0 -12
+8 shot PicAlderAbove
+0.2 look 0 12
+0.1 key C
+0.1 release C
+0.2 travel 18
+12 shot PicFrostDay
+0.2 travel 19
+10 shot PicQuayDay
+0.1 hour 10.5
+0.2 viewpoint 125500 261500 ground 0 420
+10 shot PicWoodEdgeDay
+0.2 viewpoint 129900 262200 ground 12 435
+6 shot PicWoodHeartDay
+0.2 travel 22
+4 hour 18.75
+3 shot PicValeSunset
+0.2 travel 27
+6 shot PicMoorSunset
+0.2 hour 19.4
+3 shot PicMoorDusk
+0.2 hour 23
+4 shot PicMoorNight
+0.2 travel 26
+7 shot PicRoadNight
+0.2 travel 2
+7 shot PicLanternNight
+0.2 viewpoint 125500 261500 ground 0 420
+7 shot PicWoodEdgeNight
+0.2 viewpoint 129900 262200 ground 12 435
+7 shot PicWoodHeartNight
+0.2 travel 0
+9 shot PicHavenNight
+0.2 travel 19
+9 shot PicQuayNight
+0.2 travel 18
+9 shot PicFrostNight
+1 quit

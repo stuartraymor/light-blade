@@ -1,0 +1,82 @@
+5 travel 0
+0.7 speaker Edric
+0.9 shot PerfCaptain
+0.12 key G
+0.14 release G
+0.35 shot PerfNotice
+0.15 key G
+0.14 release G
+0.1 checkbounty
+0.3 key F1
+0.14 release F1
+0.5 shot PerfJournal
+0.1 hud
+0.2 key F1
+0.14 release F1
+0.5 travel 12
+0.8 approach 12
+0.3 defend 1
+0.2 facefoe
+0.25 clickfoe
+0.25 key R
+0.12 release R
+0.14 key Up
+0.1 waitnear 220
+0 release Up
+0.1 key Two
+0.11 release Two
+0.58 shot PerfBattle
+0.4 key Seven
+0.12 release Seven
+1.4 key Six
+0.12 release Six
+0.55 shot PerfSlam
+0.1 fight 90
+0.75 location
+0.5 key M
+0.13 release M
+0.42 shot PerfHuntMap
+0.2 key M
+0.13 release M
+0.2 travel 0
+0.65 checkbounty
+0.3 speaker Edric
+0.8 shot PerfClaim
+0.15 key G
+0.14 release G
+0.55 shot PerfReward
+0.12 key G
+0.14 release G
+0.32 checkbounty
+0.4 speaker Mina
+0.6 key F3
+0.14 release F3
+0.5 shot PerfDiscount
+0.2 click 1440 732
+0.45 shot PerfDiscountPaid
+0.2 key F3
+0.14 release F3
+0.3 travel 6
+0.8 speaker Cobb
+0.6 key G
+0.14 release G
+0.5 shot PerfFarmer
+0.15 checkbounty
+0.25 travel 0
+0.6 key B
+0.16 release B
+1.25 nightcheck
+0.1 checkbounty
+0.65 speaker Edric
+0.4 key G
+0.14 release G
+0.4 checkbounty
+0.3 speaker Mina
+0.6 key F3
+0.14 release F3
+0.5 shot PerfRegular
+0.2 click 1440 732
+0.45 shot PerfRegularPaid
+0.2 key F3
+0.14 release F3
+0.3 quit

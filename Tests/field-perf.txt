@@ -1,0 +1,34 @@
+6 travel 22
+0.35 key T
+0.15 release T
+3 shot PerfVale
+0.8 fps 5 0 60
+0.5 travel 22
+1 key Up
+0 key LeftShift
+0 fps 8 42
+0 release LeftShift
+0 release Up
+0.5 travel 6
+0.4 look 180 0
+1 key Up
+0 fps 2 8
+0 release Up
+0.4 shot PerfInside
+0.3 travel 0
+1 key B
+0.15 release B
+1.4 travel 26
+3 shot PerfRoad
+0.8 fps 4
+0.1 viewpoint 243290 260690 ground 0 475
+0.25 defend 1
+0.2 facefoe
+0.1 clickfoe
+0.2 key R
+0.08 release R
+0.25 shot PerfWindup
+0.4 pack 26
+0.2 fps 3
+0.1 pack 26
+0.5 quit

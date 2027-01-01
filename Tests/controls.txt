@@ -1,0 +1,58 @@
+5 location
+0.2 travel 22
+1 key T
+0.15 release T
+3 shot FieldControls
+0.1 hud
+0.2 click 695 84
+0.5 shot StatsClick
+0.1 hud
+0.15 key F1
+0.2 release F1
+0.2 key F2
+0.2 release F2
+0.5 shot SkillKeys
+0.1 hud
+0.2 key F2
+0.15 release F2
+0.2 key Tab
+0.1 release Tab
+0.5 shot SpellFocus
+0.1 hud
+0.2 key Tab
+0.2 release Tab
+0.2 set 52 12
+0.2 click 61 1009
+0.3 key W
+0.15 release W
+0.3 key R
+0.15 release R
+0.2 key Two
+0.1 release Two
+0.1 shot Recovery
+0.1 hud
+0.4 set 90 60 10
+0.1 key E
+0.15 release E
+0.2 key F3
+0.15 release F3
+0.4 shot Stock
+0.1 hud
+0.2 key F3
+0.2 release F3
+0.2 key F4
+0.15 release F4
+0.4 shot AtlasMap
+0.1 hud
+0.2 key F4
+0.2 release F4
+0.3 click 1851 1042
+0.45 click 1550 191
+0.4 shot Layout
+0.1 hud
+0.2 key F5
+0.2 release F5
+0.3 travel 2
+2 shot WoodlandHud
+0.1 hud
+0.5 quit

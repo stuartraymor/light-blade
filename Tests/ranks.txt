@@ -1,0 +1,56 @@
+6 travel 22
+0.2 orbit
+0.4 key T
+0.1 release T
+2 location
+0.3 practice 0 0
+0.2 set 24 100
+0.2 key Seven
+0.1 release Seven
+0.67 shot MendRank1
+1.65 key SpaceBar
+0.1 release SpaceBar
+0.56 shot WardRank1
+0.2 practice 0 0
+0.1 set 24 100
+0.15 key Eight
+0.1 release Eight
+0.89 shot SurgeRank1
+1.35 say
+0.3 practice 4 4
+0.2 set 24 100
+0.2 key Seven
+0.1 release Seven
+0.67 shot MendRank2
+0.85 shot MendFading
+0.80 key SpaceBar
+0.1 release SpaceBar
+0.56 shot WardRank2
+0.2 practice 4 4
+0.1 set 24 100
+0.15 key Eight
+0.1 release Eight
+0.89 shot SurgeRank2
+1.35 say
+0.3 practice 12 12
+0.2 set 24 100
+0.2 key Seven
+0.1 release Seven
+0.67 shot MendRank3
+1.65 key SpaceBar
+0.1 release SpaceBar
+0.56 shot WardRank3
+0.2 practice 12 12
+0.1 set 24 100
+0.15 key Eight
+0.1 release Eight
+0.89 shot SurgeRank3
+1.35 say
+0.5 key F2
+0.1 release F2
+0.4 shot RankMenu
+0.3 click 1724 822
+0.3 key F2
+0.1 release F2
+0.4 click 960 937
+0.5 quit

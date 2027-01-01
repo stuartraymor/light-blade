@@ -1,0 +1,39 @@
+6 travel 22
+0.2 orbit
+0.4 key T
+0.1 release T
+2 location
+0.1 key One
+0.1 release One
+0.13 shot PracticeBlade
+0.9 key Two
+0.1 release Two
+0.22 shot PracticeHeavy
+1 key Three
+0.1 release Three
+1 key Four
+0.1 release Four
+10 say
+0.3 motion30
+0.1 key Five
+0.1 release Five
+0.32 shot PracticeWave
+0.7 look 65 0
+0.25 key Six
+0.1 release Six
+0.06 shot PracticeGather
+0.1 shot PracticeFocus
+0.13 shot PracticeBeam
+0.3 shot PracticeTail
+1 key Seven
+0.1 release Seven
+0.72 shot PracticeHeal
+11 say
+0.1 key Eight
+0.1 release Eight
+1 shot PracticeSurge
+1.4 key SpaceBar
+0.1 release SpaceBar
+0.75 shot PracticeWard
+0.2 say
+0.3 quit

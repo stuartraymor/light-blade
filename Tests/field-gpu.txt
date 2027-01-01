@@ -1,0 +1,30 @@
+6 travel 22
+0.35 key T
+0.15 release T
+3 gpupass
+1.5 travel 22
+1 key Up
+0 key LeftShift
+4 gpupass
+0.5 release LeftShift
+0 release Up
+0.5 travel 6
+0.4 look 180 0
+1 key Up
+1.5 gpupass
+0.5 release Up
+0.3 travel 0
+1 key B
+0.15 release B
+1.4 travel 26
+3 gpupass
+1.5 viewpoint 243290 260690 ground 0 475
+0.25 defend 1
+0.2 facefoe
+0.1 clickfoe
+0.2 key R
+0.08 release R
+0.55 pack 26
+1.2 gpupass
+1.3 pack 26
+0.5 quit

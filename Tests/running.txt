@@ -1,0 +1,11 @@
+6 travel 22
+3 location
+0 key Up
+0 fps 9 45
+0 release Up
+0.3 location
+0.5 key Down
+0 fps 9 45
+0 release Down
+0.3 location
+0.5 quit

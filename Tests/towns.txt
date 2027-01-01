@@ -1,0 +1,27 @@
+8 weather -0.9 0 0
+0.1 hour 12
+6 viewpoint 224774 22918 6880 262 560
+2 shot TownSquare
+0.5 viewpoint 224300 22600 6880 250 520
+2 shot TownStalls
+0.5 viewpoint 224700 24000 6880 100 620
+2 shot TownYard
+4 fps 10
+11 say
+0.5 travel 3
+16 shot TownRiver
+0.2 key W
+5 release W
+1.5 shot TownRiverStreet
+0.5 fps 10
+11 travel 17
+16 shot TownAlder
+0.5 travel 18
+16 shot TownFrost
+0.5 travel 19
+16 shot TownQuay
+0.5 key B
+0.2 release B
+40 nightcheck
+0.5 shot TownQuayNight
+0.6 quit

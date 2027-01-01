@@ -1,0 +1,125 @@
+6 travel 22
+0.35 key T
+0.15 release T
+1 motion30
+3 key Up
+0.7 location
+0.032 shot Step001
+0.032 shot Step002
+0.032 shot Step003
+0.032 shot Step004
+0.032 shot Step005
+0.032 shot Step006
+0.032 shot Step007
+0.032 shot Step008
+0.032 shot Step009
+0.032 shot Step010
+0.032 shot Step011
+0.032 shot Step012
+0.032 shot Step013
+0.032 shot Step014
+0.032 shot Step015
+0.032 shot Step016
+0.032 shot Step017
+0.032 shot Step018
+0.032 shot Step019
+0.032 shot Step020
+0.032 shot Step021
+0.032 shot Step022
+0.032 shot Step023
+0.032 shot Step024
+0.032 shot Step025
+0.032 shot Step026
+0.032 shot Step027
+0.032 shot Step028
+0.032 shot Step029
+0.032 shot Step030
+0.032 shot Step031
+0.032 shot Step032
+0.032 shot Step033
+0.032 shot Step034
+0.032 shot Step035
+0.032 shot Step036
+0.032 shot Step037
+0.032 shot Step038
+0.032 shot Step039
+0.032 shot Step040
+0.032 shot Step041
+0.032 shot Step042
+0.032 shot Step043
+0.032 shot Step044
+0.032 shot Step045
+0.032 location
+0.032 release Up
+1 viewpoint 189865.6 54125.8 5200 -37 420
+0.1 key Up
+0.19 release Up
+1.1 shot GateMotion
+0.1 location
+0.1 key Up
+5.20 release Up
+0.2 location
+0.1 key Down
+5.20 release Down
+0.2 location
+0.3 travel 23
+0.35 approach 23
+0.72 shot SpineMotion
+0.1 look -9 3
+0.32 shot JawMotion
+0.1 key C
+0.1 release C
+0.3 travel 0
+1 key B
+0.15 release B
+1.4 travel 26
+3 key Up
+0.7 location
+0.032 shot Road001
+0.032 shot Road002
+0.032 shot Road003
+0.032 shot Road004
+0.032 shot Road005
+0.032 shot Road006
+0.032 shot Road007
+0.032 shot Road008
+0.032 shot Road009
+0.032 shot Road010
+0.032 shot Road011
+0.032 shot Road012
+0.032 shot Road013
+0.032 shot Road014
+0.032 shot Road015
+0.032 shot Road016
+0.032 shot Road017
+0.032 shot Road018
+0.032 shot Road019
+0.032 shot Road020
+0.032 shot Road021
+0.032 shot Road022
+0.032 shot Road023
+0.032 shot Road024
+0.032 shot Road025
+0.032 shot Road026
+0.032 shot Road027
+0.032 shot Road028
+0.032 shot Road029
+0.032 shot Road030
+0.032 shot Road031
+0.032 shot Road032
+0.032 shot Road033
+0.032 shot Road034
+0.032 shot Road035
+0.032 shot Road036
+0.032 shot Road037
+0.032 shot Road038
+0.032 shot Road039
+0.032 shot Road040
+0.032 shot Road041
+0.032 shot Road042
+0.032 shot Road043
+0.032 shot Road044
+0.032 shot Road045
+0.032 location
+0.032 release Up
+0.4 quit

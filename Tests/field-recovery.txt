@@ -1,0 +1,6 @@
+6 travel 0
+0.7 watchrecovery
+1.6 nightcheck
+0.4 travel 26
+1.6 shot PerfRecovered
+0.3 quit

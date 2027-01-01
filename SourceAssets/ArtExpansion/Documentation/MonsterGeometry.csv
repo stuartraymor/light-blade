@@ -1,0 +1,160 @@
+﻿Subject,Version,Source,Vertices,Triangles,Sections,Joints,Clips,Total clip seconds,Bind lowest Y m,Bind highest Y m,Images,SHA256
+Crown Spider,Current,../Creatures/Colony/SK_CrownSpiderColonyVI.glb,130441,191804,4,23,4,5.24,0.0028,3.3046,3,20b7f0d89a9500c139d9801c58fb2bec7042142d5e287d2d810f4e578b394413
+Crown Spider,Earlier,../Creatures/Colony/SK_CrownSpiderColonyV.glb,111809,164828,4,23,4,5.24,0.0028,3.2613,3,e2b60d2de98b5eb4b06fde0ff10258caeed4325fcb19cbf668d8202399454267
+Crown Spider,Earlier,../Creatures/Colony/SK_CrownSpiderColonyIV.glb,110279,162308,4,23,4,5.24,0.0028,3.2613,3,af4c6f6f18279637a74ca8fdd1bac5d5c66c3a11cbdea00af737bb6083f4d0b4
+Giant Centipede,Current,../Creatures/Colony/SK_GiantCentipedeColonyVI.glb,168566,246560,4,93,4,5.24,0.0026,1.47,3,905ccb498b3b23ae575fa417ad08f38cf8ed1905e38e5d81866e9c5c045573f8
+Giant Centipede,Earlier,../Creatures/Colony/SK_GiantCentipedeColonyV.glb,166186,242660,4,93,4,5.24,0.0026,1.47,3,a9b9561b01b3106e42ec3a0ec525e020999d6a72643b6250dd82a2fe3eafa8a2
+Giant Centipede,Earlier,../Creatures/Colony/SK_GiantCentipedeColonyIV.glb,163459,238824,4,93,4,5.24,0.0026,1.47,3,8c1b60265acf26bee81d95f490f0ff56a37b8636ce57abf702b59e2b049aa555
+Orb Spider,Current,../Creatures/Colony/SK_OrbSpiderColonyVI.glb,93134,135810,4,23,4,5.24,0.0017,2.587,3,fd2b629557598b6e3a842be26d3cdf12b99af7250dbbe9f18e0b9286332240d2
+Orb Spider,Earlier,../Creatures/Colony/SK_OrbSpiderColonyV.glb,74392,108584,4,23,4,5.24,0.0017,2.1613,3,97d6b844750adec95d0b5eb9d41c91f1bab7475bda6a4b73b3ede415bab28c5d
+Orb Spider,Earlier,../Creatures/Colony/SK_OrbSpiderColonyIV.glb,72052,105224,4,23,4,5.24,0.0017,2.0511,3,ed2641e96eae98c30a637bd7ba4006d1cc0fcc0f079521e9d4878431f69916fd
+Stalking Spider,Current,../Creatures/Colony/SK_StalkingSpiderColonyVI.glb,159674,235870,4,23,4,5.24,0.0009,0.9156,3,572ec458521545337b9caff0eebb0a0b551cf1af947777df75364cba6d1d998f
+Stalking Spider,Earlier,../Creatures/Colony/SK_StalkingSpiderColonyV.glb,127132,188454,4,23,4,5.24,0.001,0.83,3,a8f340579017e00c001e20b6c004aac521dfc3f89bd2d578f0dd8b0980db65b7
+Stalking Spider,Earlier,../Creatures/Colony/SK_StalkingSpiderColonyIV.glb,91292,134694,4,23,4,5.24,0.001,0.83,3,da268e284b3c221deaa6f4cc0e4ec28bfd816083e36274a9ca6f5695dd6c71e8
+Fungal Prowler,Current,../Creatures/Colony/SK_FungalProwlerColonyVI.glb,128498,192352,4,29,4,5.24,0.0048,1.5227,3,1b85c07c9a209d3b58aeede16d9940a12486c8d62604ff4cb00ae2fbdc7eb5b8
+Fungal Prowler,Earlier,../Creatures/Colony/SK_FungalProwlerColonyV.glb,125642,187732,4,29,4,5.24,0.0048,1.5227,3,9376e0d1a6b05e5e0acc216326f0c5d058e94b13cdc0955c23ea9695f0a0eaeb
+Fungal Prowler,Earlier,../Creatures/Colony/SK_FungalProwlerColonyIV.glb,124814,186220,4,29,4,5.24,0.0048,1.5212,3,7a2a446551e8e27318e7cd6964d481c24949b3efd737aad4a804514424833bd7
+Mossbound Elk Horror,Current,../Creatures/Haunted/SK_MossboundElkHorrorHauntVI.glb,197297,270284,5,29,8,10.44,-0.0285,5.063,3,40d11c91be21e15ad02905f23ca2ed014650846c2a72ffa6b04526023d990338
+Mossbound Elk Horror,Earlier,../Creatures/Haunted/SK_MossboundElkHorrorHauntV.glb,140459,226292,5,29,8,10.44,-0.0285,5.1653,3,fff7fadef1502e2278609230878b948d7edcbd83e3d290007837cc0d58bc1601
+Mossbound Elk Horror,Earlier,../Creatures/Haunted/SK_MossboundElkHorrorHauntIV.glb,121881,197300,5,29,8,10.44,-0.0285,5.1653,3,ed6df59626b18b02e0fb93f65b8b9a8db35103c13d5adb2da1f2f93a704fadf5
+Vesper Flight,Current,../Creatures/Haunted/SK_VesperFlightHauntVI.glb,125127,190820,5,36,8,10.44,-0.0073,2.5513,3,c943e70b1532a9745db1c2396a781b24b7159e98dafc778fa1d96ad7b2a4c981
+Vesper Flight,Earlier,../Creatures/Haunted/SK_VesperFlightHauntV.glb,105063,175012,5,36,8,10.44,-0.0073,2.4814,3,9c3ae0dde347932a327880cb9a77cb9424ac3abf89e882b7efe9a4d3899b7369
+Vesper Flight,Earlier,../Creatures/Haunted/SK_VesperFlightHauntIV.glb,105063,175012,5,36,8,10.44,-0.0073,2.4814,3,7e15232381bc6d83bd27b0cb09205ce9e59dadb47f1b7dde3539523808605981
+Bramble Hound,Current,../Creatures/Beasts/SK_BrambleHoundBeastVI.glb,346150,402788,5,35,6,8.184,0.0041,1.3523,5,d494c763dcf373004ab8413d81e56bb2bea01ba813e64e7a90f6c84dada3f347
+Bramble Hound,Earlier,../Creatures/Beasts/SK_BrambleHoundBeastV.glb,289349,360748,5,35,6,8.184,0.0041,1.3445,5,0aaf86502c3fd9e002c5dead1c0c9d16b11770b7015f13827f08ef600240a2f5
+Bramble Hound,Earlier,../Creatures/Beasts/SK_BrambleHoundBeastIV.glb,287099,356612,5,35,6,8.184,0.0041,1.351,5,3aefe7f98f613329708758503cbe2de165fee6471d664ffda7f440aa8239cd95
+Forest Sorcerer,Current,../Creatures/Haunted/SK_ForestSorcererHauntVI.glb,127142,184452,6,29,8,10.44,-0.0989,2.3288,3,b3355e2a1b794d103d96e0680dfa5f5952631211ba09697543788fce8fad5ef5
+Forest Sorcerer,Earlier,../Creatures/Haunted/SK_ForestSorcererHauntV.glb,95782,160932,6,29,8,10.44,-0.0989,2.3288,3,787ebc1c7081f71563b59d8be6e330b9fb7f3abb3729f36059bf8bac8aa7a590
+Forest Sorcerer,Earlier,../Creatures/Haunted/SK_ForestSorcererHauntIV.glb,83278,139044,6,29,8,10.44,-0.0989,2.3288,3,8c6ced58714e7edd1aa51b211acad437eb1abc8f758a728ca22485321681d911
+Golden Rootcoil,Current,../Creatures/Wyrms/SK_GoldenRootcoilWyrmVI.glb,165152,261448,4,30,8,14.083,-0.0784,3.4455,3,45bf2460f28c678f39b1b70bd7f4f3cb93a10889289c71489cdae07f76496ac4
+Golden Rootcoil,Earlier,../Creatures/Wyrms/SK_GoldenRootcoilWyrmV.glb,164158,259604,4,30,8,14.083,-0.0784,3.4455,3,216ab94d9ea4c98e4eaca34b7aa8d3a5b907a7c3be9421d2db52828e4e0d6428
+Golden Rootcoil,Earlier,../Creatures/Wyrms/SK_GoldenRootcoilWyrmIV.glb,166588,264236,4,30,8,14.083,-0.0784,3.4455,3,dbc8f7fc7f15a9e9ed7fb1f30a470f6e3474baf78373561a6be88ef1b47f2187
+Mire Widow,Current,../Creatures/Colony/SK_MireWidowColonyVI.glb,132032,194650,4,23,4,5.24,0.002,2.2491,3,e981e30c886ef112a1858df465701d12afd38d58997ee424f9c8c5a92b2dd6cd
+Mire Widow,Earlier,../Creatures/Colony/SK_MireWidowColonyV.glb,105550,155814,4,23,4,5.24,0.002,2.2507,3,36e3e1520c64ee6d45994187a7dc978c7fae2361e065c4462b5646898f26b995
+Mire Widow,Earlier,../Creatures/Colony/SK_MireWidowColonyIV.glb,98062,144198,4,23,4,5.24,0.002,2.2507,3,4aac422494d3de5700362834f9a7914ce96f733d15b5e88f89a9fb483fd6f295
+Moss Spiderling,Current,../Creatures/Colony/SK_MossSpiderlingColonyVI.glb,131398,193150,4,23,4,5.24,0.0006,0.6178,3,2263619ca764c2402f086861592fa0e690610f954d3287472139437687a937ec
+Moss Spiderling,Earlier,../Creatures/Colony/SK_MossSpiderlingColonyV.glb,99956,147384,4,23,4,5.24,0.0006,0.5692,3,da6ae7a1458f5c048b6f41d2d22a67f7f9c2f76fd8b83aab86f2896309e223b8
+Moss Spiderling,Earlier,../Creatures/Colony/SK_MossSpiderlingColonyIV.glb,92956,136884,4,23,4,5.24,0.0006,0.5692,3,79a3a77ba0a3053522121b4f199b047f98650697a1952135bdb5ee78e9b5e47f
+Pearlback Larva,Current,../Creatures/Colony/SK_PearlbackLarvaColonyVI.glb,93629,139504,4,25,4,5.24,0.0028,0.8394,3,bbf9203fab8e41b2782e8ec186d7f5b72d16921c2c9dc993fc7652009394fbab
+Pearlback Larva,Earlier,../Creatures/Colony/SK_PearlbackLarvaColonyV.glb,91249,135604,4,25,4,5.24,0.0028,0.8394,3,b560e43c4cd4975682c618080dc15124690cc2890168dae6a68de1f8d86f6a6b
+Pearlback Larva,Earlier,../Creatures/Colony/SK_PearlbackLarvaColonyIV.glb,82177,120204,4,25,4,5.24,0.0018,0.8306,3,d89d7cffa825b4bea41b76ecaba6537bf3cdb875deec7f5ac5e8703277b712f2
+Antlered Forest Horror,Current,../Creatures/Haunted/SK_AntleredForestHorrorHauntVI.glb,154261,203124,4,29,8,10.44,-0.0206,3.5315,3,1b92870b370b65e2af66d2410ad7ef981713ff9163a5c8916b49e390e386fd6c
+Antlered Forest Horror,Earlier,../Creatures/Haunted/SK_AntleredForestHorrorHauntV.glb,97423,159132,4,29,8,10.44,-0.0206,3.6226,3,9b3fe35ffe4042d425a16d9268ff8483fc8531ea469debbf1a329c7b205dfb05
+Antlered Forest Horror,Earlier,../Creatures/Haunted/SK_AntleredForestHorrorHauntIV.glb,90493,148572,4,29,8,10.44,-0.0206,3.6226,3,c968b1de04a2bba560bbdedb44071c979d5d5bc88c809805855948310ce2a4d1
+Spineback Corpse Crawler,Current,../Creatures/Haunted/SK_SpinebackCorpseCrawlerHauntVI.glb,79853,136040,4,31,8,10.44,-0.0522,1.4738,3,a3529f0b11c668b4a6ca8e0b9afb905b8db339507f88df52f45eec5d2a8a320c
+Spineback Corpse Crawler,Earlier,../Creatures/Haunted/SK_SpinebackCorpseCrawlerHauntV.glb,78215,133448,4,31,8,10.44,-0.0522,1.4738,3,7ec0a7cadf9ac68cb09474bee3c1109d26984c61315bb4a3201228d4ce075855
+Spineback Corpse Crawler,Earlier,../Creatures/Haunted/SK_SpinebackCorpseCrawlerHauntIV.glb,76599,130700,4,31,8,10.44,-0.0522,1.4738,3,abff157f4ce06239ff6d2b63e4f0fc7092f7ef994640bd000375bdf252fc9549
+Ashen Ridgeback,Current,../Creatures/Beasts/SK_AshenRidgebackBeastVI.glb,346718,398156,5,30,6,9.354,0.005,1.7464,5,a21707ce8cc2b701207991d7ca19824ceb8b024f60d54d1087fa1060121c6266
+Ashen Ridgeback,Earlier,../Creatures/Beasts/SK_AshenRidgebackBeastV.glb,292098,355504,5,30,6,9.354,0.005,1.7395,5,984d1eb3b7d892994004cddb3a0ee5324a43e46df39b1e11ac7c5fcd27d1b5df
+Ashen Ridgeback,Earlier,../Creatures/Beasts/SK_AshenRidgebackBeastIV.glb,263334,333968,5,30,6,9.354,0.005,1.7065,5,3e5bb487504118ecbf6e2079f6fee8ae9ccf2d5cfbfef9d6a98e35ff3fcb61dc
+Lantern Imp,Current,../Creatures/Haunted/SK_LanternImpHauntVI.glb,81309,117728,5,34,8,10.44,-0.0051,1.2341,3,a66337f15a68487260d8c466696341fa199f4b837b79e71adcdf1712c2e0cdbe
+Lantern Imp,Earlier,../Creatures/Haunted/SK_LanternImpHauntV.glb,61245,101920,5,34,8,10.44,-0.0051,1.2787,3,ada0022cb159b7206701e5df1e9cbe2298804c992f47b3c7e53c2ccbf6a9a4ce
+Lantern Imp,Earlier,../Creatures/Haunted/SK_LanternImpHauntIV.glb,61245,101920,5,34,8,10.44,-0.0051,1.2787,3,3c86b46c338a98cf538f5680b494493dc65405cdd51d6753363a6f80e5cdfb01
+Lantern Spider,Current,../Creatures/Colony/SK_LanternSpiderColonyVI.glb,141830,208750,4,23,4,5.24,0.0015,1.5812,3,f7560f377c998acc7827c97e19cafdf0531d52f4c3495cc8e4f2db0300012511
+Lantern Spider,Earlier,../Creatures/Colony/SK_LanternSpiderColonyV.glb,110668,163404,4,23,4,5.24,0.0015,1.5753,3,6f7ea8224ef30f8a791de4bc99ae7ea7644a4609d77e658126acff958b7a20ba
+Lantern Spider,Earlier,../Creatures/Colony/SK_LanternSpiderColonyIV.glb,88132,129804,4,23,4,5.24,0.0015,1.5753,3,658d012ec5c58608457d6b84a22a1093e2cb36847ca313c015f53cc85c280f2a
+Lantern Warden,Current,../Creatures/Haunted/SK_LanternWardenHauntVI.glb,94426,159068,6,29,8,10.44,-0.1165,2.5224,3,ece80cbfc510ef08ab9bbe01f686cb655ec0a1523ddd743aa3a54edd0e2b91ce
+Lantern Warden,Earlier,../Creatures/Haunted/SK_LanternWardenHauntV.glb,90700,153116,5,29,8,10.44,-0.1165,2.5224,3,fb950cf3ccf13fe98c492a4b4ddcecf5eacf9d7c494bcb1787636a1114dc92c4
+Lantern Warden,Earlier,../Creatures/Haunted/SK_LanternWardenHauntIV.glb,80280,134876,5,29,8,10.44,-0.1165,2.5224,3,288708c2fe8662099aab7a60aaada3f24f08b239f8acd0f27bef2ab74a3a30dc
+Marching Axeman,Current,../Creatures/Haunted/SK_MarchingAxemanHauntVI.glb,91844,153628,6,29,8,10.44,-0.0236,2.5497,3,5d2d26247c23a37f3547e2861ffcd258a759f3dae13e0bd84d6446bb0d83afdf
+Marching Axeman,Earlier,../Creatures/Haunted/SK_MarchingAxemanHauntV.glb,88118,147676,5,29,8,10.44,-0.0236,2.6304,3,236cab68555b905252a050428ee6afb7332acbce49910a54cd1b71309b6ca4d8
+Marching Axeman,Earlier,../Creatures/Haunted/SK_MarchingAxemanHauntIV.glb,84264,140444,5,29,8,10.44,-0.0236,2.6304,3,eca807eed3433a047a0a90707213e19f4d213187cb1274d15283fc744f8ba67c
+Moorland Bull,Current,../Creatures/Beasts/SK_MoorlandBullBeastVI.glb,359372,428288,5,30,6,8.184,-0.0102,2.7491,5,4fe2a1d9785f880ad6e4bf33d71772cd0c1dd84c16bc0d50d6137e994e6d1f16
+Moorland Bull,Earlier,../Creatures/Beasts/SK_MoorlandBullBeastV.glb,297268,375652,5,30,6,8.184,-0.0102,2.7491,5,fcdee80c050119a4558d183c68fd2d75dca2834a0006f83844b6879a91154576
+Moorland Bull,Earlier,../Creatures/Beasts/SK_MoorlandBullBeastIV.glb,299603,380308,5,30,6,8.184,-0.0102,2.7491,5,a0a4d5829d163ab1a9028e1d47995d3b8a669ea35766f57d2e7ae0e1aecf3810
+Mottled Lantern Python,Current,../Creatures/Wyrms/SK_MottledLanternPythonWyrmVI.glb,151466,238604,4,30,8,14.083,-0.0338,1.4847,3,e97263537d7446b34a9be364c34099462ab7aa45eb7b031d4e9b8fc1cbcae4c0
+Mottled Lantern Python,Earlier,../Creatures/Wyrms/SK_MottledLanternPythonWyrmV.glb,150690,237196,4,30,8,14.083,-0.0338,1.4847,3,fb48e2649bdf6912e7f4a5ccf97015fd06207393d841ed08a2353456ff48e901
+Mottled Lantern Python,Earlier,../Creatures/Wyrms/SK_MottledLanternPythonWyrmIV.glb,153402,242164,4,30,8,14.083,-0.0338,1.4847,3,53ab9f7b4afb3599f0f335d0166c958f78f0291aa4530b23bc66ece5c97c28e0
+Ruin Skulker,Current,../Creatures/Haunted/SK_RuinSkulkerHauntVI.glb,81999,119024,5,34,8,10.44,-0.0066,1.3323,3,c045cc2de9730bd2be05130d4059cc27f2fa3b679e8e519846a4891ebc56a3a6
+Ruin Skulker,Earlier,../Creatures/Haunted/SK_RuinSkulkerHauntV.glb,61935,103216,5,34,8,10.44,-0.0066,1.3591,3,563b846811370faf8967dc919dcb67cac38099f73e8277518b35d476a4af9795
+Ruin Skulker,Earlier,../Creatures/Haunted/SK_RuinSkulkerHauntIV.glb,61011,101536,5,34,8,10.44,-0.0066,1.3591,3,b93cc7b36babafce75060bc1cea01f1a953edbd5aa35790a83b2cd43bc6d7bd3
+Corrupted Knight,Current,../Creatures/Haunted/SK_CorruptedKnightHauntVI.glb,132342,203618,6,29,8,10.44,-0.0245,2.7673,3,e73b00282aa1fd86d360c576a81a8b919a0fb4a8f83525f0c266dc75b0ed251f
+Corrupted Knight,Earlier,../Creatures/Haunted/SK_CorruptedKnightHauntV.glb,109416,183266,5,29,8,10.44,-0.0245,2.7673,3,544f3084be6d88558be0510b4155c81ca652f52cc77dc70a117a842c1332cde6
+Corrupted Knight,Earlier,../Creatures/Haunted/SK_CorruptedKnightHauntIV.glb,98996,165026,5,29,8,10.44,-0.0245,2.7673,3,6eb23da4a7d23d0d0589edb49aac7d5cee6d583f0504d7c21da070c3887b9284
+Veiled Ruin Wraith,Current,../Creatures/Haunted/SK_VeiledRuinWraithHauntVI.glb,144208,210984,5,29,8,10.44,-0.1603,2.6285,3,62fb15a23bc1e6b4a158977033692d60b4806079b8ada91b5c541e5c69b97e72
+Veiled Ruin Wraith,Earlier,../Creatures/Haunted/SK_VeiledRuinWraithHauntV.glb,112848,187464,5,29,8,10.44,-0.0209,2.6817,3,25bb77c9e9a664e9a52157d00b127f7503e2048c718e2e347824bd6800b6ccd3
+Veiled Ruin Wraith,Earlier,../Creatures/Haunted/SK_VeiledRuinWraithHauntIV.glb,111882,185704,5,29,8,10.44,-0.0209,2.6817,3,cb15ec043602c4d5ced1a4308c8ccadf7aa4620886d395a92e60ee4786391133
+Winged Gargoyle,Current,../Creatures/Haunted/SK_WingedGargoyleHauntVI.glb,118921,181340,5,36,8,10.44,-0.0075,2.5985,3,040fe602cc2838646ce85105e547b12e555eb3f1988d676ff7d25425e916bd73
+Winged Gargoyle,Earlier,../Creatures/Haunted/SK_WingedGargoyleHauntV.glb,98857,165532,5,36,8,10.44,-0.0075,2.5397,3,e36e1777e41c986e45ab7da8c1e74cfd83216fa27e2c60c506936b97b8a18de0
+Winged Gargoyle,Earlier,../Creatures/Haunted/SK_WingedGargoyleHauntIV.glb,98857,165532,5,36,8,10.44,-0.0075,2.5397,3,05d2388574f4870ce2a03c9f9324dea4d1f7f96274ad7b6315c6f56172b76e98
+Wolf Demon,Current,../Creatures/Beasts/SK_WolfDemonBeastVI.glb,927102,909654,13,34,9,12.84,0.0029,3.0415,6,8167179a8c036bac3a1bf6c52198ceb3c056b00d61541f2a2d4ba3e06e9a6a6d
+Wolf Demon,Earlier,../Creatures/Beasts/SK_WolfDemonBeastV.glb,886652,870558,13,34,9,12.84,0.0029,3.0415,6,d8e96a623413f59b0f286487e51c3635c983d875b945e38bf39e8660f840a864
+Wolf Demon,Earlier,../Creatures/Beasts/SK_WolfDemonBeastIV.glb,877852,863958,13,34,9,12.84,0.0029,3.0415,6,cca45bdc47ee88cb05586a86de1b8160b6078bf5deb7834c34ac6a15dbe585be
+Antlered Lord,Current,../Creatures/Haunted/SK_AntleredLordHauntVI.glb,179253,242052,6,29,8,10.44,-0.0254,4.4433,3,f4da2d50df76e7e305043a5c2d4e65ccf5fc43a3db5bbab5413af785d02ba8d3
+Antlered Lord,Earlier,../Creatures/Haunted/SK_AntleredLordHauntV.glb,122415,198060,6,29,8,10.44,-0.0254,4.4661,3,406916967aa7026555e55f7b8a91dd7aa1097fce4accb076329bbddc041ea6be
+Antlered Lord,Earlier,../Creatures/Haunted/SK_AntleredLordHauntIV.glb,114635,185964,6,29,8,10.44,-0.0254,4.4661,3,31c65cc849a8fdeb3a0573cbc84badc90d21f7e7bebeef4d499f4a4a568c06e1
+Moonlit Spider,Current,../Creatures/Colony/SK_MoonlitSpiderColonyVI.glb,120407,176232,4,23,4,5.24,0.0022,2.1237,3,31f0bea8c4037567c601c04d0ac8c983ce63e89cb6bc5fa89fd1ac7ba3077374
+Moonlit Spider,Earlier,../Creatures/Colony/SK_MoonlitSpiderColonyV.glb,100015,147126,4,23,4,5.24,0.0021,2.0364,3,e542638755a0dc7656eaf3b6c071a2ac1c7cb2e9c121d145714de0d5b6512fbb
+Moonlit Spider,Earlier,../Creatures/Colony/SK_MoonlitSpiderColonyIV.glb,100015,147126,4,23,4,5.24,0.0021,2.0364,3,efa1e4e859f88b27989500b4625056f67ca2b7a73ee628a17afdb877b741b8fc
+Skull Hound,Current,../Creatures/Beasts/SK_SkullHoundBeastVI.glb,133612,223236,5,30,6,8.184,0.0045,1.3697,5,70d57709451feb9173eef616eefd611374b485ade06ceebd3aa19cb8c2402481
+Skull Hound,Earlier,../Creatures/Beasts/SK_SkullHoundBeastV.glb,128919,218412,5,30,6,8.184,0.0045,1.3697,5,e2dd9ced9ab11473609c40a39775425dcddd997c01a5ee3c64d2b46240061dcc
+Skull Hound,Earlier,../Creatures/Beasts/SK_SkullHoundBeastIV.glb,123519,209580,5,30,6,8.184,0.0045,1.3697,5,13b45a40db6e93f2f9dd2d866161f1f86c86841be1368e8d39e88b3185c70491
+Coal Whelp,Current,../Creatures/Beasts/SK_CoalWhelpBeastVI.glb,349992,404304,5,35,6,8.184,0.0037,1.1535,5,25d5f83953d3ee344fd4e2915262dbaa0f37705e541054cd54aeb62e3b9bd243
+Coal Whelp,Earlier,../Creatures/Beasts/SK_CoalWhelpBeastV.glb,297755,366380,5,35,6,8.184,0.0037,1.1621,5,7121658fdcf53676003c3bfa3686b02cfd70968ac1d16900b20e72d96f8bd624
+Coal Whelp,Earlier,../Creatures/Beasts/SK_CoalWhelpBeastIV.glb,266129,339436,5,35,6,8.184,0.0037,1.1611,5,72e4068297060f3be6ee0cadbeda8819843e746e99c5232ba2c24207449a4d81
+Ossuary Hound,Current,../Creatures/Beasts/SK_OssuaryHoundBeastVI.glb,141199,235952,5,30,6,8.184,0.0052,1.77,5,7536a8e6a688564b6e7d53ac7dfae7feeb30662b9a59627c67023014e84a301f
+Ossuary Hound,Earlier,../Creatures/Beasts/SK_OssuaryHoundBeastV.glb,135842,229740,5,30,6,8.184,0.0052,1.77,5,625a64958836c5753b68a96108bd50eafd14446a836ac0d7b02b20684baa4619
+Ossuary Hound,Earlier,../Creatures/Beasts/SK_OssuaryHoundBeastIV.glb,135396,228956,5,30,6,8.184,0.0052,1.77,5,f791ad862d8f73465007d086cb1fb55921c9c48d368ff3abb81c5249f6204a6f
+Thornback Cat,Current,../Creatures/Beasts/SK_ThornbackCatBeastVI.glb,336533,381424,5,35,6,8.184,0.0043,1.2489,5,99da7afe1af80aaab8e48e51a319276a520ead92e19982799e6e41a9675304ba
+Thornback Cat,Earlier,../Creatures/Beasts/SK_ThornbackCatBeastV.glb,281704,338344,5,35,6,8.184,0.0043,1.2459,5,dbb916b584fdb98c838443098c8108f5115baeb8e0a87a3baa40dd0aa54b607d
+Thornback Cat,Earlier,../Creatures/Beasts/SK_ThornbackCatBeastIV.glb,254339,319592,5,35,6,8.184,0.0043,1.2456,5,af41fbd24edecd9a1ba1ce8b9c74a265d27925ea8bb66629f44e3f90fde616bf
+Horned Rootcoil,Current,../Creatures/Wyrms/SK_HornedRootcoilWyrmVI.glb,172797,275366,5,30,8,14.083,-0.0572,4.4875,3,6fbe0ae01d9f324fe716705902de3b2277b549c6b1e3bab0930154c611df48d6
+Horned Rootcoil,Earlier,../Creatures/Wyrms/SK_HornedRootcoilWyrmV.glb,171778,273472,5,30,8,14.083,-0.0572,4.4875,3,a508597e0517e7c705545efe5a9b42b20acf51b04cbe25ec3b6726153e6feb2f
+Horned Rootcoil,Earlier,../Creatures/Wyrms/SK_HornedRootcoilWyrmIV.glb,170428,270696,5,30,8,14.083,-0.0572,4.8505,3,e472a97040c34764823c482b8dfd06bfd3e313110b060a7080155c8ec3fd7777
+Obsidian Rootcoil,Current,../Creatures/Wyrms/SK_ObsidianRootcoilWyrmVI.glb,140407,227668,4,30,8,14.083,-0.0521,2.6169,3,ecc027b3d5aa11cdf12e88fa1a8d96a2f37f20f5455988eff4a319579370bca6
+Obsidian Rootcoil,Earlier,../Creatures/Wyrms/SK_ObsidianRootcoilWyrmV.glb,138537,224072,4,30,8,14.083,-0.0521,2.6189,3,6673cc2a271a40b89a1967bdf8f1c39294d22965b2a14381eb35a3303a132744
+Obsidian Rootcoil,Earlier,../Creatures/Wyrms/SK_ObsidianRootcoilWyrmIV.glb,140265,227376,4,30,8,14.083,-0.0521,2.6779,3,e61619278f6eb0faf1073113fb179187dddeba30a9fc02379dbbabe5ef40c4a8
+Bronze Tree Constrictor,Current,../Creatures/Wyrms/SK_BronzeTreeConstrictorWyrmVI.glb,147391,235628,4,30,8,14.083,-0.41,3.5976,3,41f6ebe546dd538ce3491e82c733e5c2550402e4e2532443973df8a836164243
+Bronze Tree Constrictor,Earlier,../Creatures/Wyrms/SK_BronzeTreeConstrictorWyrmV.glb,146619,234228,4,30,8,14.083,-0.41,3.6242,3,97cef36c24e4bb9001dd7e6bf49e9aff5ec738749c885632c390d42695ca527b
+Bronze Tree Constrictor,Earlier,../Creatures/Wyrms/SK_BronzeTreeConstrictorWyrmIV.glb,150463,241156,4,30,8,14.083,-0.41,3.6297,3,a7cd48af52d1a8e0815f1fbddd64bb5e0d4cbbf22585095034019c1df28f30ab
+Emerald Viper,Current,../Creatures/Wyrms/SK_EmeraldViperWyrmVI.glb,200594,311728,4,30,8,14.083,-0.0849,2.4425,3,c194c3ce42f397d92901bc91cfa65cae6d0a52c414e155790b2d0897282e577c
+Emerald Viper,Earlier,../Creatures/Wyrms/SK_EmeraldViperWyrmV.glb,199760,310204,4,30,8,14.083,-0.0849,2.4425,3,a71f29c6aec848380578ea32c2d2859866c3ab637bedbf9da07fed17fa3ad796
+Emerald Viper,Earlier,../Creatures/Wyrms/SK_EmeraldViperWyrmIV.glb,199308,308996,4,30,8,14.083,-0.0849,2.4425,3,0eaa9d1495b37a3a00c1b9d4a62a748866be335c309f171c9f813b365105d87d
+Demon,Current,../Creatures/Wyrms/SK_AbyssalDemonWyrmVI.glb,119435,214772,5,20,8,12.25,0.0048,4.4036,3,4ab6640ac1e9a7c5535f0a18818a4c2f46844b8aac080c0ca98d7c901aa6aebf
+Demon,Earlier,../Creatures/Wyrms/SK_AbyssalDemonWyrmV.glb,119247,214396,5,20,8,12.25,0.0048,4.4036,3,c0099fae0941364891ced6c93c5d1b36f30c75eb39225d5c7694a4df7af4445c
+Demon,Earlier,../Creatures/Wyrms/SK_AbyssalDemonWyrmIV.glb,118355,212612,5,20,8,12.25,0.0048,4.4036,3,e9533e4dd36ac2f1cc56a72110b6e3297f8a24c8d6966a4c4feda4791f01c9da
+Dragon,Current,../Creatures/Wyrms/SK_DragonWyrmVI.glb,216448,348054,5,42,8,14.083,-0.0766,5.7703,3,a35d1e69b94212bdf8dc87c5ed094fb71e2217523dcd05513d15a7ad1b33c220
+Dragon,Earlier,../Creatures/Wyrms/SK_DragonWyrmV.glb,213583,342468,5,42,8,14.083,-0.0766,5.7676,3,c8d5cc97d93aa549d996381671f7954e9b718215e398e93f43d810dd85c14be9
+Dragon,Earlier,../Creatures/Wyrms/SK_DragonWyrmIV.glb,213141,341584,5,42,8,14.083,-0.0766,5.8575,3,1d34237cd0a09103cbd3071c8ee45f5b8feac8aa831b1825fea63045b35995b2
+Horned Demon,Current,../Creatures/Wyrms/SK_HornedDemonWyrmVI.glb,101398,184360,5,25,8,12.25,0.0038,3.7274,3,3a8505fab090d3d909a360639ca6d7f51fc69121353b273317c1797cc6d87b22
+Horned Demon,Earlier,../Creatures/Wyrms/SK_HornedDemonWyrmV.glb,102648,186868,5,25,8,12.25,0.0038,3.7274,3,078df23f2bccc45cf502fe9ce73141a6e75d61ac82de270f4c752f98a85606a5
+Horned Demon,Earlier,../Creatures/Wyrms/SK_HornedDemonWyrmIV.glb,101594,184752,5,25,8,12.25,0.0038,3.7274,3,2321d5bc126ff4aaf415d898297104f21fd023cefb3acdf5ea47730b3fb21a0b
+Chained Pale Ghoul,Current,../Creatures/Haunted/SK_ChainedPaleGhoulHauntVI.glb,91540,154788,5,29,8,10.44,-0.0095,1.8389,3,c8c75bf25216fad09bfa3b485da25591d34e8caeb120ad3fa5bacae54bfbb95c
+Chained Pale Ghoul,Earlier,../Creatures/Haunted/SK_ChainedPaleGhoulHauntV.glb,89902,152196,5,29,8,10.44,-0.0095,1.8389,3,5366386fe121e2d0ce7af05dcde238cfd155f4dacc50a8a0353b9dffc50b8699
+Chained Pale Ghoul,Earlier,../Creatures/Haunted/SK_ChainedPaleGhoulHauntIV.glb,89120,150788,5,29,8,10.44,-0.0095,1.8389,3,bb227ae4e3550e92d2e748fbfc9ed6c6628bb65ae169a9dd41a1e3b954e60473
+Graveyard Revenant,Current,../Creatures/Haunted/SK_GraveyardRevenantHauntVI.glb,111517,169052,4,29,8,10.44,-0.0083,2.1078,3,e103432dc9e4d298a7b43dfa02f00599a4c1cece81f30d9dde825fcfcf3c2759
+Graveyard Revenant,Earlier,../Creatures/Haunted/SK_GraveyardRevenantHauntV.glb,90679,152060,4,29,8,10.44,-0.0083,2.155,3,a974e26481b559053e0a7f2a4a0c06e585bcdf25a4a7cd60566500efeb3655e4
+Graveyard Revenant,Earlier,../Creatures/Haunted/SK_GraveyardRevenantHauntIV.glb,99933,166508,4,29,8,10.44,-0.0083,2.155,3,7e408036137f933bc295405ea1cfd96649f145a52e2fa2262f4c3efe566d7a86
+Hooded Scythe Revenant,Current,../Creatures/Haunted/SK_HoodedScytheRevenantHauntVI.glb,104737,160496,5,29,8,10.44,-0.0109,2.5305,3,201db9adef8ae94f69ec2439489899f64f85040f4c4457c1ce468e55dd6351b1
+Hooded Scythe Revenant,Earlier,../Creatures/Haunted/SK_HoodedScytheRevenantHauntV.glb,83899,143504,5,29,8,10.44,-0.0109,2.5814,3,aa6f19fc51220c5a243ce339fdf5bc4538f198309030be8bba1ecf2d88683c33
+Hooded Scythe Revenant,Earlier,../Creatures/Haunted/SK_HoodedScytheRevenantHauntIV.glb,111211,184724,5,29,8,10.44,-0.0109,2.7481,3,3610818735ba26916a7fab870286483ddb8bf65ea072de1c7c809df1adfbf0a6
+Antlered Horror,Current,../Creatures/Haunted/SK_AntleredHorrorHauntVI.glb,168444,223628,5,29,8,10.44,-0.0248,3.3256,3,e9a602f22424d15be4bed850949cd0e779777b3fe0be9914cf8c2b5f3cf9ba93
+Antlered Horror,Earlier,../Creatures/Haunted/SK_AntleredHorrorHauntV.glb,111606,179636,5,29,8,10.44,-0.0248,3.3809,3,d0d4116a914d003cd9a052205b145745ebf67f8e6e5dba3c9361ebb63f883d39
+Antlered Horror,Earlier,../Creatures/Haunted/SK_AntleredHorrorHauntIV.glb,95730,155444,5,29,8,10.44,-0.0248,3.3809,3,15d0a40328d1bf1ef662f4a82989022801712ad9cd21a46ae3d568f233c0f49b
+Skull Crawler,Current,../Creatures/Beasts/SK_SkullCrawlerBeastVI.glb,130291,218136,5,30,6,8.184,0.0052,1.3514,5,3ec89e578a3ab46c6cd4901e61054fc2f883e380133a8da4f3e22dbe85e54957
+Skull Crawler,Earlier,../Creatures/Beasts/SK_SkullCrawlerBeastV.glb,123930,209892,5,30,6,8.184,0.0052,1.3514,5,29809f80dd3a33e14bb3c0469165cc3e9296741039bc9ca1bda786e6526056e1
+Skull Crawler,Earlier,../Creatures/Beasts/SK_SkullCrawlerBeastIV.glb,121680,205760,5,30,6,8.184,0.0052,1.3514,5,8bae5a3810126336ff5fdc1ad1809a1405922d98070e6ad05b61e01f3a36c982
+Spiked Spider,Current,../Creatures/Colony/SK_SpikedSpiderColonyVI.glb,128627,188490,4,23,4,5.24,0.0021,2.2187,3,aa0d8d6cc0816b08cc3e816f44ed7137d4ecc877df93643eb03bf0d162547f66
+Spiked Spider,Earlier,../Creatures/Colony/SK_SpikedSpiderColonyV.glb,108275,158934,4,23,4,5.24,0.0019,2.2417,3,188f98400c531765cfaf677ea4271113907264767337bf143d2b93682dda7763
+Spiked Spider,Earlier,../Creatures/Colony/SK_SpikedSpiderColonyIV.glb,105935,155574,4,23,4,5.24,0.0019,1.9885,3,8ed77d353e0899f5bc5c902de809679ceb640f58a949e759cfeb35599beeb002
+Briar Boar,Current,../Creatures/Beasts/SK_BriarBoarBeastVI.glb,357588,423248,5,30,6,8.184,-0.0078,1.873,5,16eca7e90b770e2d7abde3bb45b08ed5e1c4b418e270aa107be3a13988ae80ba
+Briar Boar,Earlier,../Creatures/Beasts/SK_BriarBoarBeastV.glb,300829,381296,5,30,6,8.184,-0.0078,1.8678,5,95570ef8fdc3600ba023f67b7a28c60374f83208b39d64fdd6ce658006acad43
+Briar Boar,Earlier,../Creatures/Beasts/SK_BriarBoarBeastIV.glb,298489,377264,5,30,6,8.184,-0.0078,1.8678,5,79d803e0e079192e3d8c0037e8295b9a20ac728e6fb46c527e3ee08d49a248c9
+Horned Toad,Current,../Creatures/Beasts/SK_HornedToadBeastVI.glb,177576,303104,4,23,6,8.184,0.0015,0.6796,5,08a42b0e58caa0ad221b27e067d68eccadb121b344638140e32740eb12191df7
+Horned Toad,Earlier,../Creatures/Beasts/SK_HornedToadBeastV.glb,155294,269692,4,23,6,8.184,0.0015,0.6796,5,3668be6e339c47e3d03150171c0b707c8323196fa3cac7d288882e23b23d5f46
+Horned Toad,Earlier,../Creatures/Beasts/SK_HornedToadBeastIV.glb,154410,267964,4,23,6,8.184,0.0015,0.6796,5,dc75167effe819a7db31070e40b19fcbfef6fada5a763aefd8f37c091c4be727
+Ironhide Monitor,Current,../Creatures/Beasts/SK_IronhideMonitorBeastVI.glb,227210,390344,4,35,6,8.184,0.003,1.2895,5,30e5f4f0eaf9a11ba9a5e62089a37da3792ec8f957365e540ca01acc69e30d92
+Ironhide Monitor,Earlier,../Creatures/Beasts/SK_IronhideMonitorBeastV.glb,210057,367172,4,35,6,8.184,0.003,1.2895,5,de412ffd8c611549c0d8b0049a4d1c2d48046ef8ece595fa2f81e5b093519f9b
+Ironhide Monitor,Earlier,../Creatures/Beasts/SK_IronhideMonitorBeastIV.glb,197381,344772,4,35,6,8.184,0.003,1.2895,5,8999f47849a05e2e37afbe30031d16196ceac9fa9b05a01104013bc568eada51
+Ram Chimera,Current,../Creatures/Wyrms/SK_RamChimeraWyrmVI.glb,186661,322812,5,19,8,12.25,0.0044,3.3954,3,247894fa8376389a62926f223bcd3b2cf6bd64b8027ae54c257a637da70c2f32
+Ram Chimera,Earlier,../Creatures/Wyrms/SK_RamChimeraWyrmV.glb,186501,322516,5,19,8,12.25,0.0044,3.3954,3,3eee9911780930431144a954b14091c94b0dfc396582dfa71a04305e2eccefaf
+Ram Chimera,Earlier,../Creatures/Wyrms/SK_RamChimeraWyrmIV.glb,186811,323136,5,19,8,12.25,0.0044,3.3954,3,69842b7339085cef77e9b980fa719fc13d7c785a28865d4df7dfb08ac3210104
+Root Spriggan,Current,../Creatures/Colony/SK_RootSprigganColonyVI.glb,112364,159894,4,14,4,5.57,0.002,2.6128,3,e58fb18650df2146ce6aa87432b1b54b4456097c8a536792f0637d3757c8ebdd
+Root Spriggan,Earlier,../Creatures/Colony/SK_RootSprigganColonyV.glb,108208,154226,4,14,4,5.57,0.002,2.533,3,b66e31985af153d3b0a16090f4e124a80bbb70a628f4a8c067cbef66c329e159
+Root Spriggan,Earlier,../Creatures/Colony/SK_RootSprigganColonyIV.glb,104356,148706,4,14,4,5.57,0.002,2.2083,3,1286b5b544c47c74f99535a47466d1c260e2cc521952e81f43eb3bbd13ba52f3
+Spore Crawler,Current,../Creatures/Colony/SK_SporeCrawlerColonyVI.glb,134886,201402,4,31,4,5.24,0.0071,2.3344,3,42b230583292b7f193cf8b75161a66cb21f987ddd3af055cf860fde6f69a9f7b
+Spore Crawler,Earlier,../Creatures/Colony/SK_SporeCrawlerColonyV.glb,132030,196782,4,31,4,5.24,0.0071,2.3344,3,4300307554b45f33fd3f89281360c171b69b4a7c5d185e04f4db8c50c86a4433
+Spore Crawler,Earlier,../Creatures/Colony/SK_SporeCrawlerColonyIV.glb,132030,196782,4,31,4,5.24,0.0071,2.3344,3,0541b2504cc0d740fc10a975c640841f9e2314aae0f27bb8ef51defd8cbdc333
+Timber Golem,Current,../Creatures/Colony/SK_TimberGolemColonyVI.glb,136722,193858,4,14,4,5.57,0.002,3.4914,3,cec3984a47ad583267af2a814b188da56cbfe24ec7618dc6d7d54a1b7363d4ef
+Timber Golem,Earlier,../Creatures/Colony/SK_TimberGolemColonyV.glb,132566,188190,4,14,4,5.57,0.002,3.5104,3,c1926b8f624548630a107cf01552bf56a2c347932773cf77423605164b4040ef
+Timber Golem,Earlier,../Creatures/Colony/SK_TimberGolemColonyIV.glb,132566,188190,4,14,4,5.57,0.002,3.5272,3,f97c221fe672b070fc6f317128fe211bae155b3792c454134c7f27e567815fcd

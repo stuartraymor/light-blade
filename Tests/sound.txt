@@ -1,0 +1,15 @@
+6 travel 0
+12 location
+1 travel 21
+25 location
+0.3 travel 0
+0.8 key B
+0.15 release B
+2 nightcheck
+8 travel 21
+45 location
+0.3 viewpoint 128500 326000 ground 0 435
+45 location
+0.3 viewpoint 138350 258150 ground -36 435
+25 location
+1 quit

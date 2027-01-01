@@ -1,0 +1,26 @@
+14 viewpoint 224980 22920 6880 200 560
+2 shot BuildHaven
+4 fps 10
+11 travel 3
+16 shot BuildRiver
+0.2 key W
+5 release W
+1.5 shot BuildRiverStreet
+0.5 travel 4
+16 shot BuildRidge
+0.5 travel 7
+16 shot BuildFen
+0.5 travel 8
+16 shot BuildBay
+0.5 travel 6
+16 shot BuildVale
+0.5 travel 17
+16 shot BuildAlder
+0.5 travel 18
+16 shot BuildFrost
+0.5 travel 19
+16 shot BuildQuay
+0.5 key B
+0.2 release B
+40 shot BuildQuayNight
+0.6 quit

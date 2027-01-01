@@ -1,0 +1,27 @@
+6 travel 0
+0.6 key B
+0.12 release B
+1.4 travel 27
+2 nightcheck
+0.15 shot PerfMoor
+0.35 fps 3
+0.3 portrait 34 445 86 68
+0.5 shot PerfHound
+0.3 portrait 16 204 92 75
+0.5 shot PerfHoundFace
+0.2 playercam
+0.3 defend 1
+0.2 facefoe
+0.15 clickfoe
+0.2 key R
+0.08 release R
+0.1 key Up
+0.1 waitnear 365
+0 release Up
+0.08 shot PerfFirstContact
+0.25 shot PerfClash
+0.2 pack 27
+0.2 fps 3
+0.1 pack 27
+0.2 shot PerfGroup
+0.2 quit

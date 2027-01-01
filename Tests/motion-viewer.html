@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Light Blade · Motion review</title>
+<style>
+*{box-sizing:border-box}body{margin:2em auto;padding:0 18px;max-width:1316px;background:#101415;color:#eee9d9;font:16px/1.45 system-ui}
+header,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+h1{margin:0;font:normal 1.9em Georgia}p{color:#c1c8c2}a,output{color:#e8cd91}
+button,select{color:#f5e8c6;background:#232724;border:1px solid #8b7754;border-radius:4px;padding:8px 14px;font:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:2px solid white}button[aria-pressed=true],button:hover{background:#4b402e}
+img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;margin:16px 0;background:black}
+body.compare{max-width:2400px}
+main{display:flex;gap:10px;margin-top:14px}figure{margin:0;flex:1;min-width:0}
+figcaption{color:#e8cd91}figure img{margin:5px 0 15px}
+@media(max-width:850px){main{flex-direction:column}}
+input{flex:1;min-width:120px;accent-color:#e8cd91}output{min-width:5em;text-align:right;font-variant-numeric:tabular-nums}
+</style></head><body>
+<header><h1>Light Blade · Motion review</h1><nav aria-label="Location">
+<button id="vale" aria-pressed="true">Golden Vale</button><button id="road" aria-pressed="false">Hollowpine Road</button></nav></header>
+<main>
+<figure id="older" hidden><figcaption id="before-label"></figcaption>
+<a id="before-full" target="_blank" rel="noopener"><img id="before-frame" alt="Earlier gameplay"></a></figure>
+<figure><figcaption id="after-label"></figcaption>
+<a id="after-full" target="_blank" rel="noopener"><img id="frame" src="Step001.png" alt="Golden Vale gameplay"></a></figure>
+</main>
+<nav aria-label="Playback">
+<button id="toggle">Play</button><button id="prev" aria-label="Previous frame">‹</button>
+<input id="scrub" type="range" min="1" max="45" value="1" aria-label="Frame">
+<button id="next" aria-label="Next frame">›</button><output id="counter">01 / 45</output>
+<select id="speed" aria-label="Playback speed"><option value="30">1×</option><option value="15">½×</option><option value="7.5">¼×</option></select>
+</nav>
+<p>Each sequence contains 45 original 1280 × 720 frames at a fixed simulation rate of 30 Hz.
+Use the slider or arrow keys to inspect individual frames. Playback speed depends on the browser.
+For measured gameplay performance, use the field benchmark.</p>
+<p><a href="changes.csv">Frame changes</a> · <a href="motion.log">Unreal run log</a> · <a id="original" href="Step001.png">Full-size frame</a></p>
+<script>
+const el = id => document.getElementById(id)
+const prior=new URLSearchParams(location.search).get('before')
+const comparing=prior && /^[a-zA-Z0-9_-]+$/.test(prior)
+let frames=[], previous=[], cursor=0, playing=false, last=0
+if(comparing){
+  document.body.classList.add('compare')
+  el('older').hidden=false
+  el('before-label').textContent='Before · '+prior
+  el('after-label').textContent='After · '+location.pathname.split('/').slice(-2)[0]
+}
+function paint(n){
+  cursor=(n+frames.length)%frames.length
+  el('after-full').href=el('original').href=el('frame').src=frames[cursor].src
+  if(comparing) el('before-full').href=el('before-frame').src=previous[cursor].src
+  el('scrub').value=cursor+1
+  el('counter').value=String(cursor+1).padStart(2,'0')+' / 45'
+}
+function play(on){
+  playing=on
+  el('toggle').textContent=on?'Pause':'Play'
+  last=performance.now()
+}
+function route(name){
+  play(false)
+  el('vale').setAttribute('aria-pressed',name==='Step')
+  el('road').setAttribute('aria-pressed',name==='Road')
+  el('frame').alt=(name==='Step'?'Golden Vale':'Hollowpine Road')+' gameplay'
+  function load(path){return Array.from({length:45},(_,i)=>{
+    const im=new Image()
+    im.src=path+name+String(i+1).padStart(3,'0')+'.png'
+    return im
+  })}
+  frames=load('')
+  if(comparing) previous=load('../'+prior+'/')
+  paint(cursor)
+}
+function step(offset){play(false);paint(cursor+offset)}
+function tick(now){
+  if(playing){
+    const period=1000/Number(el('speed').value)
+    const next=(cursor+1)%frames.length
+    if(now-last>=period && frames[next].complete && (!comparing || previous[next].complete)){
+      paint(cursor+1)
+      last=now-(now-last)%period
+    }
+  }
+  requestAnimationFrame(tick)
+}
+el('scrub').oninput=event=>{play(false);paint(Number(event.target.value)-1)}
+el('prev').onclick=()=>step(-1)
+el('next').onclick=()=>step(1)
+el('toggle').onclick=()=>play(!playing)
+el('vale').onclick=()=>route('Step')
+el('road').onclick=()=>route('Road')
+document.onkeydown=event=>{
+  if(event.target.matches('input,select')) return
+  if(event.key==='ArrowRight'||event.key==='ArrowLeft'){
+    event.preventDefault()
+    step(event.key==='ArrowRight'?1:-1)
+  }
+}
+route('Step')
+requestAnimationFrame(tick)
+</script></body></html>
