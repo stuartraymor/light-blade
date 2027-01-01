@@ -42,7 +42,8 @@ function Same {
   }
   $true
 }
-function Uninstall { $P = Start-Process "$App\unins000.exe" -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES' -PassThru; $P.WaitForExit(); for ($i = 0; $i -lt 40 -and (Test-Path "$App\unins000.exe"); $i++) { Start-Sleep -Milliseconds 250 } ; $P.ExitCode }
+# The uninstaller goes on as a copy of itself after the first program ends.
+function Uninstall { $P = Start-Process "$App\unins000.exe" -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES' -PassThru; $P.WaitForExit(); for ($i = 0; $i -lt 60 -and ((Test-Path "$App\unins000.exe") -or (Test-Path "$App\LightBlade\Saved\Logs")); $i++) { Start-Sleep -Milliseconds 250 } ; $P.ExitCode }
 $Key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6B1E7C52-5B0C-4D0E-9C64-2E1F3A9D7B41}_is1'
 $Menu = Join-Path ([Environment]::GetFolderPath('Programs')) 'Light Blade.lnk'; $Desk = Join-Path ([Environment]::GetFolderPath('Desktop')) 'Light Blade.lnk'
 

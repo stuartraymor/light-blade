@@ -81,9 +81,6 @@ Name: "{autoprograms}\Light Blade"; Filename: "{app}\Play Light Blade.bat"; Work
 Name: "{autoprograms}\Light Blade (faster)"; Filename: "{app}\Play faster.bat"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Fewer details, for a slower PC"; Flags: runminimized
 Name: "{autodesktop}\Light Blade"; Filename: "{app}\Play Light Blade.bat"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Play Light Blade"; Flags: runminimized; Check: WantsDesktop
 
-[Run]
-Filename: "{app}\Play Light Blade.bat"; WorkingDir: "{app}"; Description: "Play Light Blade now"; Flags: postinstall nowait skipifsilent shellexec runminimized
-
 [Code]
 const
   GameExe = '\LightBlade\Binaries\Win64\LightBlade.exe';
@@ -96,7 +93,7 @@ var
   PartsFolder: String;
   Page: TOutputProgressWizardPage;
   PauseButton: TNewButton;
-  DesktopCheck: TNewCheckBox;
+  DesktopCheck, PlayCheck: TNewCheckBox;
   SpaceLabel: TNewStaticText;
   Stopping, Ready: Boolean;
   TotalBytes, DoneBytes, RunStartBytes: Int64;
@@ -221,13 +218,21 @@ end;
 procedure ShowSpace(Sender: TObject);
 var
   Free, Need: Int64;
+  I: Integer;
+  Left: Int64;
   Line: String;
 begin
   Need := BytesNeeded(RemoveBackslashUnlessRoot(WizardForm.DirEdit.Text));
   if PartsBesideSetup then
     Line := 'No download needed.'
-  else
-    Line := 'Download: ' + Bytes(TotalBytes) + '.';
+  else begin
+    Left := TotalBytes;
+    for I := 0 to GetArrayLength(PartName) - 1 do
+      if SizeOnDisk(RemoveBackslashUnlessRoot(WizardForm.DirEdit.Text) + KeepFolder + '\' + PartName[I]) = PartSize[I] then Left := Left - PartSize[I];
+    Line := 'Download: ' + Bytes(TotalBytes);
+    if Left < TotalBytes then Line := Line + ', ' + Bytes(Left) + ' still to go';
+    Line := Line + '.';
+  end;
   Line := Line + '  Free space needed: ' + Bytes(Need);
   if FreeBytes(WizardForm.DirEdit.Text, Free) then Line := Line + ' (this drive has ' + Bytes(Free) + ').';
   SpaceLabel.Caption := Line + #13#10 + 'Plays on 64-bit Windows 10 or 11 with a DirectX 12 graphics card and 16 GB of memory.';
@@ -312,6 +317,13 @@ begin
   SpaceLabel.SetBounds(0, DesktopCheck.Top + DesktopCheck.Height + ScaleY(10), Width, ScaleY(36));
   F.DirEdit.OnChange := @ShowSpace;
 
+  { Setup's own list for this does not draw well over a picture. }
+  PlayCheck := TNewCheckBox.Create(F);
+  PlayCheck.Parent := F.FinishedPage;
+  PlayCheck.Caption := 'Play Light Blade now';
+  PlayCheck.Checked := True;
+  PlayCheck.SetBounds(Left, Head + ScaleY(84), Width, ScaleY(18));
+
   Page := CreateOutputProgressPage('Downloading Light Blade', '');
   PauseButton := TNewButton.Create(F);
   PauseButton.Parent := Page.Surface;
@@ -335,7 +347,7 @@ begin
   F.FinishedHeadingLabel.SetBounds(Left, Head, Width, ScaleY(28));
   F.FinishedLabel.AutoSize := False;
   F.FinishedLabel.SetBounds(Left, Head + ScaleY(36), Width, ScaleY(36));
-  F.RunList.SetBounds(Left, Head + ScaleY(82), Width, ScaleY(32));
+  F.NextButton.Left := F.CancelButton.Left + F.CancelButton.Width - F.NextButton.Width;
 end;
 
 procedure CurPageChanged(CurPageID: Integer);
@@ -544,6 +556,7 @@ begin
   end;
   Ready := Result;
   if not Result then begin
+    if Stopping then WizardForm.PageNameLabel.Caption := 'Download paused';
     WizardForm.NextButton.Caption := 'Continue';
     ShowSpace(nil);
   end;
@@ -583,7 +596,11 @@ begin
 end;
 
 procedure CurStepChanged(CurStep: TSetupStep);
+var
+  Code: Integer;
 begin
+  if (CurStep = ssDone) and not WizardSilent and PlayCheck.Checked then
+    ShellExec('', ExpandConstant('{app}\Play Light Blade.bat'), '', ExpandConstant('{app}'), SW_SHOWMINNOACTIVE, ewNoWait, Code);
   if CurStep = ssPostInstall then begin
     DelTree(ExpandConstant('{app}') + KeepFolder, True, True, True);
     InstallWindowsParts;
