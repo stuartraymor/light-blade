@@ -82,7 +82,10 @@ Check 'the installed game is untouched' (Same)
 Write-Host '--- While the game is running'
 $Lock = [IO.File]::Open("$App\LightBlade\Binaries\Win64\LightBlade.exe", 'Open', 'Read', 'Read')
 Check 'setup refuses' ((Run-Setup $Setup 'running') -ne 0)
+Check 'and says why' ((Get-Content "$Out\running.txt" -Raw) -match 'Light Blade is running')
 $Lock.Close()
+
+Check 'no script errors in any log' (-not (Select-String -Path "$Out\*.txt" -Pattern 'Exception message' -Quiet))
 
 Write-Host '--- Uninstall'
 Check 'it ends well' ((Uninstall) -eq 0)

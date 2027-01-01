@@ -342,7 +342,7 @@ procedure CurPageChanged(CurPageID: Integer);
 begin
   if CurPageID = wpSelectDir then begin
     ShowSpace(nil);
-    if GameIsHere then begin
+    if FileExists(RemoveBackslashUnlessRoot(WizardDirValue) + GameExe) then begin
       WizardForm.PageNameLabel.Caption := 'Ready to update';
       WizardForm.NextButton.Caption := 'Update';
     end else
@@ -481,8 +481,8 @@ begin
     end;
     while not GetPart(Folder, I, Error) do begin
       if Stopping then Exit;
-      if SuppressibleMsgBox('The download stopped. Please check your internet connection.' + #13#10#13#10 + 'What is already downloaded is kept.' + #13#10#13#10 +
-        Error, mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY then Exit;
+      if SuppressibleMsgBox('The download stopped. Please check your internet connection, then choose Retry.' + #13#10#13#10 +
+        'What is already downloaded is kept.', mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY then Exit;
       RunStart := GetTickCount; RunStartBytes := DoneBytes;
     end;
     DoneBytes := DoneBytes + PartSize[I];
