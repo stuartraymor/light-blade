@@ -5,7 +5,7 @@ $ErrorActionPreference = 'Stop'
 $Here = $PSScriptRoot; $Root = Split-Path $Here; $Out = Join-Path $Here 'out'
 $App = Join-Path $env:LOCALAPPDATA 'Programs\Light Blade'
 if (Test-Path -LiteralPath $App) { throw "Light Blade is installed in $App. This test is only for a clean PC." }
-$Work = Join-Path $env:TEMP 'lightblade-test'
+$Work = Join-Path $env:LOCALAPPDATA 'lightblade-test'   # not TEMP, which can be a short 8.3 path
 if (Test-Path $Work) { Remove-Item -Recurse -Force $Work }
 $Game = "$Work\game"; $Parts = "$Work\parts"
 New-Item -ItemType Directory -Force $Out, $Parts, "$Game\LightBlade\Binaries\Win64", "$Game\LightBlade\Content\Paks", "$Game\LightBlade\SourceAssets\world\empty folder", "$Game\Engine\Extras" | Out-Null
@@ -29,6 +29,7 @@ function Start-Server([int]$Rate) { Start-Process python -ArgumentList "`"$Here\
 function Run-Setup([string]$Exe, [string]$Log) {
   $P = Start-Process $Exe -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', "/LOG=`"$Out\$Log.txt`"" -PassThru
   if (-not $P.WaitForExit(180000)) { $P.Kill(); throw "$Log took too long" }
+  if ($P.ExitCode) { Get-Content "$Out\$Log.txt" -Tail 25 | ForEach-Object { Write-Host "  | $_" } }
   $P.ExitCode
 }
 function Same {
@@ -99,6 +100,7 @@ public static class Win {
   static string Text(IntPtr h) { var s = new StringBuilder(300); GetWindowText(h, s, 300); return s.ToString(); }
   static string Class(IntPtr h) { var s = new StringBuilder(300); GetClassName(h, s, 300); return s.ToString(); }
   public static IntPtr Form() { IntPtr f = IntPtr.Zero; EnumWindows((h, l) => { if (IsWindowVisible(h) && Class(h) == "TWizardForm") f = h; return true; }, IntPtr.Zero); return f; }
+  public static string Texts() { var s = new StringBuilder(); EnumChildWindows(Form(), (h, l) => { if (IsWindowVisible(h)) s.Append(Class(h) + "=" + Text(h) + "; "); return true; }, IntPtr.Zero); return s.ToString(); }
   public static bool Click(string text) { bool ok = false; EnumChildWindows(Form(), (h, l) => { if (!ok && IsWindowVisible(h) && Text(h).Replace("&", "") == text) { PostMessage(h, 0xF5, IntPtr.Zero, IntPtr.Zero); ok = true; } return true; }, IntPtr.Zero); return ok; }
   public static void Shot(string file) { R r; var f = Form(); SetForegroundWindow(f); System.Threading.Thread.Sleep(500); GetWindowRect(f, out r); using (var b = new Bitmap(r.Rt - r.L, r.B - r.T)) { using (var g = Graphics.FromImage(b)) g.CopyFromScreen(r.L, r.T, 0, 0, b.Size); b.Save(file); } }
 }
@@ -108,6 +110,7 @@ $Server = Start-Server 1200000; Start-Sleep 2
 $Person = Start-Process $Setup -ArgumentList "/LOG=`"$Out\pages.txt`"" -PassThru
 for ($i = 0; $i -lt 80 -and [Win]::Form() -eq [IntPtr]::Zero; $i++) { Start-Sleep -Milliseconds 250 }
 Start-Sleep 2; [Win]::Shot("$Out\1-start.png")
+Write-Host "Window: $([Win]::Form()), $([Win]::Texts())"
 Check 'Install is there' (Wait-Click 'Install' 5)
 Start-Sleep 6; [Win]::Shot("$Out\2-download.png")
 Check 'Pause works' (Wait-Click 'Pause' 5)
@@ -124,5 +127,6 @@ if (-not $Person.HasExited) { Start-Sleep 3 }; if (-not $Person.HasExited) { Sto
 Stop-Process $Server
 Check 'every file is there and unchanged' (Same)
 if (Test-Path "$App\unins000.exe") { Uninstall | Out-Null }
+if ($script:Failed -and (Test-Path "$Out\pages.txt")) { Get-Content "$Out\pages.txt" -Tail 25 | ForEach-Object { Write-Host "  | $_" } }
 if ($script:Failed) { Write-Host "$($script:Failed) checks failed."; exit 1 }
 Write-Host 'All checks passed.'
