@@ -10,6 +10,6 @@ public class LightBlade : ModuleRules
 		PublicIncludePaths.Add(ModuleDirectory);
 		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "ProceduralMeshComponent" });
 		if (Target.bBuildEditor) PrivateDependencyModuleNames.AddRange(new string[] { "Landscape" });
-		PrivateDependencyModuleNames.AddRange(new string[] { "ApplicationCore", "ImageCore", "Json", "RenderCore", "RHI" }); // DBTestScript.cpp
+		PrivateDependencyModuleNames.AddRange(new string[] { "ApplicationCore", "ImageCore", "Json", "RenderCore", "RHI", "Slate", "SlateCore" }); // DBTestScript.cpp
 	}
 }
