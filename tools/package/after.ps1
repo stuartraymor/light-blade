@@ -43,6 +43,13 @@ foreach ($File in Get-ChildItem -LiteralPath (Join-Path $Root 'tools\package\fil
   [IO.File]::WriteAllText((Join-Path $Staged $File.Name), $Text, (New-Object Text.ASCIIEncoding))
 }
 
+# LightBlade.exe opened by itself reads the same start line from this file.
+$Play = [IO.File]::ReadAllText((Join-Path $Staged 'Play Light Blade.bat'))
+if ($Play -notmatch '(?m)^set "LOOK=(.+)"') { throw 'Play Light Blade.bat has no LOOK line.' }
+$Look = $Matches[1].Trim()
+if ($Play -notmatch '(?m)^set "DETAIL=(.+)"') { throw 'Play Light Blade.bat has no DETAIL line.' }
+[IO.File]::WriteAllText((Join-Path $Game 'DefaultStart.txt'), "/Game/LightBlade/World/Frontier $Look -fullscreen -NoSplash -ExecCmds=`"$($Matches[1].Trim()),t.MaxFPS 60`"", (New-Object Text.ASCIIEncoding))
+
 # Only a copy packed with package-great-card.bat can trace light, so only that one gets these launchers.
 $Words['@ART@'] = $Art
 if ($Great) {
@@ -54,6 +61,21 @@ if ($Great) {
     [IO.File]::WriteAllText((Join-Path $Staged $File.Name), $Text, (New-Object Text.ASCIIEncoding))
   }
 }
+
+# The build tool writes the engine's folder, with the Windows user name in it, into the program. Same length, neutral name.
+$Exe = Join-Path $Game 'Binaries\Win64\LightBlade.exe'
+$User = [IO.Path]::GetFileName($env:USERPROFILE)
+$Latin = [Text.Encoding]::GetEncoding(28591)
+$Code = $Latin.GetString([IO.File]::ReadAllBytes($Exe))
+$Length = $Code.Length
+foreach ($Slash in '\', '/') {
+  $Code = $Code.Replace("Users$Slash$User$Slash", "Users$Slash$('x' * $User.Length)$Slash")
+  $Old = $Latin.GetString([Text.Encoding]::Unicode.GetBytes("Users$Slash$User$Slash"))
+  $Code = $Code.Replace($Old, $Latin.GetString([Text.Encoding]::Unicode.GetBytes("Users$Slash$('x' * $User.Length)$Slash")))
+}
+if ($Code.Length -ne $Length) { throw 'The program changed its length.' }
+[IO.File]::WriteAllBytes($Exe, $Latin.GetBytes($Code))
+$Code = $null
 
 # Go on with the journey: the saves that were played last, of the copy before this one or of the project.
 $Done = Join-Path $Pack 'Playable'

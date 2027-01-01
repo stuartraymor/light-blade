@@ -7,7 +7,7 @@ LIGHT BLADE
    Beautiful mode.
    "Play in a window" shows the same picture in a small window.
    "Play faster" has fewer details, if the game does not run smoothly.
-   Do not start LightBlade.exe itself. It opens an old test path, not the world.
+   LightBlade.exe opens the same game as "Play Light Blade".
 
 3. The first start takes a few minutes, and the first walk through each place
    can stutter while the graphics card prepares itself. That gets better.

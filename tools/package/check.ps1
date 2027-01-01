@@ -20,7 +20,7 @@ $Line = '/Game/LightBlade/World/Frontier ' + $Look.Replace('-FieldPreview -Villa
 $Run = Start-Process -FilePath $Exe -ArgumentList $Line -PassThru
 if (-not $Run.WaitForExit(900000)) { $Run.Kill(); Write-Host "The packed game did not finish in 15 minutes. Read $Log."; exit 1 }
 if (-not (Test-Path -LiteralPath $Log)) { Write-Host 'The packed game wrote no log.'; exit 1 }
-$Bad = Select-String -LiteralPath $Log -Pattern 'Fatal error', 'Invalid world raster', 'Cannot read', 'Interface picture missing', 'Interface lettering missing', 'Ensure condition failed', 'FAIL:', 'Failed to find object', 'keeps its old look', 'no model ', 'Default Material will be used', 'missing: [a-z]'
+$Bad = Select-String -LiteralPath $Log -Pattern 'Fatal error', 'Invalid world raster', 'Cannot read', 'Interface picture missing', 'Interface lettering missing', 'Ensure condition failed', 'FAIL:', 'Failed to find object', 'keeps its old look', 'no model ', 'Default Material will be used', 'missing: (?!none)[a-z]'
 $Bad | Select-Object -First 30 | ForEach-Object { Write-Host $_.Line }
 $Ended = Select-String -LiteralPath $Log -Pattern 'shot PackageNight' -SimpleMatch -Quiet
 if (-not $Ended) { Write-Host "The script did not reach its end. Read $Log."; exit 1 }
