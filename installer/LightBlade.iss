@@ -635,6 +635,9 @@ begin
     DelTree(Saved + '\Crashes', True, True, True);
   end else
     DelTree(Saved, True, True, True);
+  { The game leaves a small settings file here. }
+  DelTree(App + '\Engine\Saved', True, True, True);
+  RemoveDir(App + '\Engine');
   RemoveDir(App + '\LightBlade');
   RemoveDir(App);
 end;

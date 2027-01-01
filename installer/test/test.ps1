@@ -89,10 +89,12 @@ $Lock.Close()
 Check 'no script errors in any log' (-not (Select-String -Path "$Out\*.txt" -Pattern 'Exception message' -Quiet))
 
 Write-Host '--- Uninstall'
+New-Item -ItemType Directory -Force "$App\Engine\Saved\Config\Windows" | Out-Null; Set-Content "$App\Engine\Saved\Config\Windows\Manifest.ini" '[x]'
 Check 'it ends well' ((Uninstall) -eq 0)
 $Left = @(Get-ChildItem -Recurse -File $App -ErrorAction SilentlyContinue | ForEach-Object FullName)
 Check 'only the saved journey is left' ($Left.Count -eq 1 -and $Left[0] -like '*journey.sav')
 if ($Left.Count -ne 1) { $Left | Write-Host }
+Check 'the Engine folder is gone' (-not (Test-Path "$App\Engine"))
 Check 'shortcuts and the settings entry are gone' (-not (Test-Path $Menu) -and -not (Test-Path $Desk) -and -not (Test-Path $Key))
 Remove-Item -Recurse -Force $App
 }
