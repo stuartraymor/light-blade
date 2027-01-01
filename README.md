@@ -38,3 +38,7 @@ Arrow keys walk, Shift sprints, the mouse looks. Left click attacks, right click
 [Developer guide](DEVELOPING.md) · [World](FRONTIER.md) · [Forest](FOREST_HANDOFF.md) · [Graphics](GRAPHICS.md) · [Bestiary](BESTIARY.md) · [Sound](SOUND.md) · [Contributing](CONTRIBUTING.md)
 
 Some links in the notes point to models and pictures that are only in the full project.
+
+## Credits
+
+Light Blade uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2027, Epic Games, Inc. All rights reserved.

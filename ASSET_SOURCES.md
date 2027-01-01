@@ -8,7 +8,7 @@ The files themselves are not in this repository. They are in the full project an
 
 | Asset | In the released game? | Why |
 |---|---|---|
-| `SourceAssets/UI/places.jpg`, the pictures in the travel menu | Yes | Looks like crops of the project's reference pictures. Some of those are noted as made with an image generator; for the rest there is no note. |
+| `SourceAssets/UI/places.jpg`, the pictures in the travel menu | Yes | Looks like crops of the project's reference pictures, which Stuart Raymor generated with Google Gemini. |
 | `SourceAssets/UI/worldmap.jpg`, the painted map | Yes | No note on how it was made. |
 | `SourceAssets/UI/interface.png`, `lettering.png`, the icons and frames | Yes | No note. Colours were measured from the interface reference pictures; whether any part was cut from them is not written down. |
 | `SourceAssets/audio` (39 older sounds and 4 pieces of music) | Yes, as a fallback | No note on their origin. |
@@ -39,8 +39,8 @@ The files themselves are not in this repository. They are in the full project an
 | `SourceAssets/UI/lettering.*`, Barlow font | Barlow, text in `SourceAssets/UI/Barlow-OFL.txt` | SIL Open Font License 1.1 |
 | `SourceAssets/fonts` | Cinzel and Alegreya Sans, texts beside them | SIL Open Font License 1.1 |
 | `Previews/Frontier-Swordswoman.png`, a portrait the game reads | Picture of the swordswoman model; the model is part of the supplied samples | Unknown |
-| `Reference Art`: monster portraits | Their notes say: made with an image generator from the project's reference pictures | Own generated pictures; not in the game files |
-| `Reference Art`: everything else | No note | Unknown. Not shipped, except as described for `places.jpg` |
+| `Reference Art`: monster portraits | Their notes say: made with an image generator from the project's reference pictures | Generated with Google Gemini by Stuart Raymor; not in the game files |
+| `Reference Art`: everything else | Generated with Google Gemini by Stuart Raymor | Generated pictures. Not shipped, except the controls picture and as described for `places.jpg` |
 | Unreal Engine 5.9 parts in the packed game | Epic Games | Unreal Engine EULA |
 
 ## Sound
