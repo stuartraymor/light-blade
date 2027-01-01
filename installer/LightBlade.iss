@@ -96,7 +96,6 @@ var
   PauseButton: TNewButton;
   DesktopCheck: TNewCheckBox;
   SpaceLabel: TNewStaticText;
-  Backs: array of String;
   Stopping, Ready: Boolean;
   TotalBytes, DoneBytes, RunStartBytes: Int64;
   RunStart, LastShown, LastBack: DWORD;
@@ -131,12 +130,32 @@ begin
   Result := DesktopCheck.Checked;
 end;
 
+function Small(const N: Int64): Integer;
+begin
+  Result := StrToInt(IntToStr(N));
+end;
+
+{ A number with one decimal, from ten times that number. }
+function Tenths(const N: Int64): String;
+begin
+  Result := IntToStr(N / 10) + '.' + IntToStr(N mod 10);
+end;
+
 function Bytes(const N: Int64): String;
 begin
   if N >= 1073741824 then
-    Result := Format('%.1f GB', [N / 1073741824.0])
+    Result := Tenths(N * 10 / 1073741824) + ' GB'
   else
-    Result := Format('%d MB', [N / 1048576]);
+    Result := IntToStr(N / 1048576) + ' MB';
+end;
+
+function FoundSize(const F: TFindRec): Int64;
+var
+  High: Int64;
+begin
+  High := F.SizeHigh;
+  Result := F.SizeLow;
+  Result := Result + High * 65536 * 65536;
 end;
 
 function SizeOnDisk(const Name: String): Int64;
@@ -145,7 +164,7 @@ var
 begin
   Result := -1;
   if FindFirst(Name, F) then begin
-    Result := F.Size;
+    Result := FoundSize(F);
     FindClose(F);
   end;
 end;
@@ -160,7 +179,7 @@ begin
   if FindFirst(Folder + '\LightBlade\Content\Paks\*', F) then
     try
       repeat
-        if F.Attributes and FILE_ATTRIBUTE_DIRECTORY = 0 then Result := Result + F.Size;
+        if F.Attributes and FILE_ATTRIBUTE_DIRECTORY = 0 then Result := Result + FoundSize(F);
       until not FindNext(F);
     finally
       FindClose(F);
@@ -252,7 +271,6 @@ var
   Left, Width, Head, Body, Bottom: Integer;
 begin
   FillParts;
-  Backs := ['back-gate.png', 'back-street.png', 'back-moor.png', 'back-forest.png'];
   F := WizardForm;
   Left := ScaleX(40);
   Width := F.ClientWidth - 2 * Left;
@@ -340,18 +358,18 @@ begin
   Now_ := GetTickCount;
   if Now_ - LastShown < 400 then Exit;
   LastShown := Now_;
-  Page.SetProgress(Bytes_ * 1000 / TotalBytes, 1000);
+  Page.SetProgress(Small(Bytes_ * 1000 / TotalBytes), 1000);
   Rest := '';
   Passed := Now_ - RunStart;
   if (Passed > 3000) and (Bytes_ > RunStartBytes) then begin
     Speed := (Bytes_ - RunStartBytes) * 1000 / Passed;
     if Speed > 0 then begin
       Seconds := (TotalBytes - Bytes_) / Speed;
-      Rest := Format('%.1f MB a second', [Speed / 1048576.0]);
+      Rest := Tenths(Speed * 10 / 1048576) + ' MB a second';
       if Seconds >= 5400 then
-        Rest := Rest + Format(', about %d hours left', [(Seconds + 1800) / 3600])
+        Rest := Rest + ', about ' + IntToStr((Seconds + 1800) / 3600) + ' hours left'
       else if Seconds >= 90 then
-        Rest := Rest + Format(', about %d minutes left', [(Seconds + 30) / 60])
+        Rest := Rest + ', about ' + IntToStr((Seconds + 30) / 60) + ' minutes left'
       else
         Rest := Rest + ', about a minute left';
     end;
@@ -359,8 +377,13 @@ begin
   Page.SetText(Bytes(Bytes_) + ' of ' + Bytes(TotalBytes), Rest);
   if Now_ - LastBack > 25000 then begin
     LastBack := Now_;
-    BackNumber := (BackNumber + 1) mod GetArrayLength(Backs);
-    ShowBack(Backs[BackNumber]);
+    BackNumber := (BackNumber + 1) mod 4;
+    case BackNumber of
+      0: ShowBack('back-gate.png');
+      1: ShowBack('back-street.png');
+      2: ShowBack('back-moor.png');
+      3: ShowBack('back-forest.png');
+    end;
   end;
 end;
 
