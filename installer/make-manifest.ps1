@@ -7,7 +7,7 @@ if (-not $BaseUrl) { $BaseUrl = "https://github.com/stuartraymor/light-blade/rel
 $Files = @(Get-ChildItem -LiteralPath $Parts -Filter 'LightBlade-win64.7z.*' | Sort-Object Name)
 if (-not $Files) { throw "No LightBlade-win64.7z parts in $Parts" }
 # LightBlade.iss includes this file twice: first for the definitions, then for the list inside its code.
-$Lines = @('; Written by make-manifest.ps1. Do not edit by hand.', '#ifndef GameVersion', "#define GameVersion `"$Version`"", "#define BaseUrl `"$BaseUrl`"",
+$Lines = @('#ifndef GameVersion', '; Written by make-manifest.ps1. Do not edit by hand.', "#define GameVersion `"$Version`"", "#define BaseUrl `"$BaseUrl`"",
   "#define UnpackedBytes `"$UnpackedBytes`"", '#else', 'procedure FillParts;', 'begin')
 foreach ($File in $Files) {
   $Hash = (Get-FileHash -LiteralPath $File.FullName -Algorithm SHA256).Hash.ToLower()
