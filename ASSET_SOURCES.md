@@ -11,7 +11,7 @@ Apart from the front page's in-game pictures in `.github/images`, the files them
 | `SourceAssets/UI/places.jpg`, the pictures in the travel menu | Yes | Looks like crops of the project's reference pictures, which Stuart Raymor generated with Google Gemini. |
 | `SourceAssets/UI/worldmap.jpg`, the painted map | Yes | No note on how it was made. |
 | `SourceAssets/UI/interface.png`, `lettering.png`, the icons and frames | Yes | No note. Colours were measured from the interface reference pictures; whether any part was cut from them is not written down. |
-| `SourceAssets/audio` (39 older sounds and 4 pieces of music) | Yes, as a fallback | No note on their origin. |
+| `SourceAssets/audio` (39 older sounds and 4 pieces of music) | No, left out of the public game | No note on their origin. |
 | `SourceAssets/samples` (town pieces, swordswoman, blacksmith, guild hall, monsters, fire sword) | Partly | Recorded only as "supplied Light Blade art". Maker and licence unknown. |
 | `SourceAssets/models/snake.glb`, `spider.glb` and others without a build script | Partly | No note. |
 | MuseScore General soundfont | Its sound is in the music | MIT licence asks that its notice is kept. The names are in the sound table below, but the full licence text is not in the project. |
@@ -40,7 +40,7 @@ Apart from the front page's in-game pictures in `.github/images`, the files them
 | `SourceAssets/fonts` | Cinzel and Alegreya Sans, texts beside them | SIL Open Font License 1.1 |
 | `Previews/Frontier-Swordswoman.png`, a portrait the game reads | Picture of the swordswoman model; the model is part of the supplied samples | Unknown |
 | `Reference Art`: monster portraits | Their notes say: made with an image generator from the project's reference pictures | Generated with Google Gemini by Stuart Raymor; not in the game files |
-| `Reference Art`: everything else | Generated with Google Gemini by Stuart Raymor | Generated pictures. Not shipped, except the controls picture and as described for `places.jpg` |
+| `Reference Art`: everything else | Generated with Google Gemini by Stuart Raymor | Generated pictures. Not shipped, except as described for `places.jpg` |
 | Unreal Engine 5.9 parts in the packed game | Epic Games | Unreal Engine EULA |
 
 ## Sound
