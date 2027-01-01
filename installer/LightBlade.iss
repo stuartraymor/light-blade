@@ -451,8 +451,8 @@ begin
     end;
     while not GetPart(Folder, I, Error) do begin
       if Stopping then Exit;
-      if SuppressibleMsgBox('The download stopped. Please check your internet connection.' + #13#10#13#10 + 'What is already downloaded is kept.' +
-        #13#10#13#10 + Error, mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY then Exit;
+      if SuppressibleMsgBox('The download stopped. Please check your internet connection.' + #13#10#13#10 + 'What is already downloaded is kept.' + #13#10#13#10 +
+        Error, mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY then Exit;
       RunStart := GetTickCount; RunStartBytes := DoneBytes;
     end;
     DoneBytes := DoneBytes + PartSize[I];
@@ -487,8 +487,8 @@ begin
     if SuppressibleMsgBox('Light Blade is running. Please close it first, then choose Retry.', mbError, MB_RETRYCANCEL, IDCANCEL) <> IDRETRY then Exit;
   Need := BytesNeeded(Folder);
   if FreeBytes(Folder, Free) and (Free < Need) then begin
-    SuppressibleMsgBox('There is not enough room on this drive. Light Blade needs ' + Bytes(Need) + ' while it installs, and ' + Bytes(Free) + ' is free.' +
-      #13#10#13#10 + 'Please make room, or choose a folder on another drive.', mbError, MB_OK, IDOK);
+    SuppressibleMsgBox('There is not enough room on this drive. Light Blade needs ' + Bytes(Need) + ' while it installs, and ' + Bytes(Free) + ' is free.' + #13#10#13#10 +
+      'Please make room, or choose a folder on another drive.', mbError, MB_OK, IDOK);
     Exit;
   end;
   Stopping := False;
