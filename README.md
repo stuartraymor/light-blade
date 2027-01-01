@@ -1,6 +1,40 @@
-# Light Blade
+<p align="center">
+  <img src=".github/images/banner.jpg" alt="Light Blade: a hooded swordsman on a meadow path at sunset" width="100%">
+</p>
 
-A dark fantasy adventure for Windows, made with C++ and Unreal Engine 5.9. Walk an open world with a hooded swordsman: lit towns full of people, houses you can enter, a deep forest that turns black at night, bandit camps, packs of monsters, and three bosses in their own ruins.
+<p align="center">
+  <b>A dark fantasy adventure for Windows.</b><br>
+  Walk an open world with a hooded swordsman: lit towns full of people, houses you can enter,<br>
+  a deep forest that turns black at night, bandit camps, packs of monsters, and three bosses in their own ruins.
+</p>
+
+<p align="center">
+  <b>The first playable version is being packed.</b> It will appear on the <a href="https://github.com/stuartraymor/light-blade/releases">releases page</a>.
+</p>
+
+| | |
+|---|---|
+| ![A paved town street hung with flags](.github/images/town.jpg) | ![A lamplit gate in the forest at night](.github/images/gate-at-night.jpg) |
+| ![The deep forest by day, with huge roots across the path](.github/images/deep-forest.jpg) | ![Creatures with glowing eyes waiting on the moor at night](.github/images/moor-at-night.jpg) |
+| ![The training square of Hearthhaven](.github/images/hearthhaven.jpg) | ![A boss waiting in a flooded cathedral](.github/images/boss.jpg) |
+
+All pictures are from the game.
+
+## Controls
+
+| Keys | What they do |
+|---|---|
+| Arrow keys, Shift | Walk, sprint |
+| Mouse | Look around |
+| Left click, right click, Space | Attack, defend, shield |
+| 1 to 4 | Sword moves |
+| 5 to 8, 9 | Magic, change the element |
+| Q, W, E, R | Healing, focus, stamina, ward |
+| G | Talk |
+| M | Map |
+| H | Go home |
+| B | Rest in town |
+| F5 | Settings |
 
 ## What is here, and what is not
 
@@ -18,10 +52,6 @@ No licence has been chosen for the code yet. Until there is one, all rights are 
 
 `run-combat-tests.bat` checks the combat rules without Unreal and needs only this repository and the C++ tools.
 If Unreal is somewhere unusual, set `LIGHTBLADE_UE` to its folder.
-
-## Controls
-
-Arrow keys walk, Shift sprints, the mouse looks. Left click attacks, right click defends, Space shields. 1 to 4 are sword moves, 5 to 8 magic, 9 changes the element. Q, W, E and R use supplies. G talks, M opens the map, H goes home, B rests in town, F5 opens the settings.
 
 ## Finding your way around
 

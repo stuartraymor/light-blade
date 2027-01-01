@@ -2,7 +2,7 @@
 
 Collected on 1 January 2027 from the notes inside the project (`SOURCES.md` files, `SOUND.md`, font licences, and the headers of the build scripts). "Unknown" means that the project holds no note about it; it does not mean that the asset is free. Nobody has checked the older entries against their original pages.
 
-The files themselves are not in this repository. They are in the full project and, in packed form, in the released game.
+Apart from the front page's in-game pictures in `.github/images`, the files themselves are not in this repository. They are in the full project and, in packed form, in the released game.
 
 ## To settle before or soon after a public release
 

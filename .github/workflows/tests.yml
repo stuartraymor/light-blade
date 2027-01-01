@@ -1,0 +1,16 @@
+name: Combat tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run the combat and arrow-key tests
+        shell: cmd
+        run: run-combat-tests.bat
