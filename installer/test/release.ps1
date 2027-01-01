@@ -14,7 +14,7 @@ Write-Host "Setup: $((Get-Item $Setup).Length) bytes, $((Get-FileHash $Setup).Ha
 # As on a PC that never had the Visual C++ parts: remove them, packages first, so that setup must install its own copy.
 $Runtime = 'HKLM:\SOFTWARE\Microsoft\VisualStudio\14.0\VC\Runtimes\x64'
 $Dll = "$env:SystemRoot\System32\vcruntime140.dll"
-function Get-Parts { Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -match '^Microsoft Visual C\+\+ (2015|2017|2019|2022|v14).*x64' } }
+function Get-Parts { Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -match '^Microsoft Visual C\+\+ .*x64' -and $_.DisplayName -notmatch ' (2005|2008|2010|2012|2013) ' } }
 foreach ($Part in @(Get-Parts | Where-Object { $_.PSObject.Properties['BundleCachePath'] })) {
     $P = Start-Process $Part.BundleCachePath -ArgumentList '/uninstall', '/quiet', '/norestart' -PassThru -Wait
     Write-Host "Removed $($Part.DisplayName): $($P.ExitCode)"
@@ -23,6 +23,10 @@ foreach ($Part in @(Get-Parts | Where-Object PSChildName -like '{*}')) {
     $P = Start-Process msiexec.exe -ArgumentList '/x', $Part.PSChildName, '/qn', '/norestart', 'IGNOREDEPENDENCIES=ALL' -PassThru -Wait
     Write-Host "Removed $($Part.DisplayName): $($P.ExitCode)"
 }
+if (Test-Path $Dll) { Write-Host "Still there: $Dll $((Get-Item $Dll).VersionInfo.FileVersion)" }
+if (Test-Path $Runtime) { Write-Host "Still there: $((Get-ItemProperty $Runtime | Select-Object Installed, Version, Bld | Out-String).Trim())" }
+Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue |
+    Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -match 'Visual C\+\+|Runtime' } | ForEach-Object { Write-Host "Listed: $($_.DisplayName) $($_.PSChildName)" }
 Check 'the PC starts without the Visual C++ parts' (-not (Test-Path $Dll) -and -not (Test-Path $Runtime))
 
 $Clock = [Diagnostics.Stopwatch]::StartNew()
