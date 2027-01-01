@@ -1,6 +1,9 @@
 # Builds the setup file around a small stand-in game and tries it out on this PC: install with a broken connection,
 # start, update from files beside it, damaged files, a running game, uninstall. Leaves pictures of every page in test\out.
 # Made for a throwaway Windows machine; it refuses to run where Light Blade is installed.
+#   test.ps1 files    only the installs, without looking
+#   test.ps1 pages    only the pages
+param([string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 $Here = $PSScriptRoot; $Root = Split-Path $Here; $Out = Join-Path $Here 'out'
 $App = Join-Path $env:LOCALAPPDATA 'Programs\Light Blade'
@@ -43,6 +46,7 @@ function Uninstall { $P = Start-Process "$App\unins000.exe" -ArgumentList '/VERY
 $Key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\{6B1E7C52-5B0C-4D0E-9C64-2E1F3A9D7B41}_is1'
 $Menu = Join-Path ([Environment]::GetFolderPath('Programs')) 'Light Blade.lnk'; $Desk = Join-Path ([Environment]::GetFolderPath('Desktop')) 'Light Blade.lnk'
 
+if ($Part -ne 'pages') {
 Write-Host '--- First install, with a connection that breaks once'
 $Server = Start-Server 0; Start-Sleep 2
 Check 'setup ends well' ((Run-Setup $Setup 'install') -eq 0)
@@ -87,7 +91,9 @@ Check 'only the saved journey is left' ($Left.Count -eq 1 -and $Left[0] -like '*
 if ($Left.Count -ne 1) { $Left | Write-Host }
 Check 'shortcuts and the settings entry are gone' (-not (Test-Path $Menu) -and -not (Test-Path $Desk) -and -not (Test-Path $Key))
 Remove-Item -Recurse -Force $App
+}
 
+if ($Part -ne 'files') {
 Write-Host '--- The pages, as a person sees them'
 Add-Type -ReferencedAssemblies System.Drawing -TypeDefinition @'
 using System; using System.Text; using System.Drawing; using System.Runtime.InteropServices;
@@ -102,7 +108,9 @@ public static class Win {
   public static IntPtr Form() { IntPtr f = IntPtr.Zero; EnumWindows((h, l) => { if (IsWindowVisible(h) && Class(h) == "TWizardForm") f = h; return true; }, IntPtr.Zero); return f; }
   public static string Texts() { var s = new StringBuilder(); EnumChildWindows(Form(), (h, l) => { if (IsWindowVisible(h)) s.Append(Class(h) + "=" + Text(h) + "; "); return true; }, IntPtr.Zero); return s.ToString(); }
   public static bool Click(string text) { bool ok = false; EnumChildWindows(Form(), (h, l) => { if (!ok && IsWindowVisible(h) && Text(h).Replace("&", "") == text) { PostMessage(h, 0xF5, IntPtr.Zero, IntPtr.Zero); ok = true; } return true; }, IntPtr.Zero); return ok; }
-  public static void Shot(string file) { R r; var f = Form(); SetForegroundWindow(f); System.Threading.Thread.Sleep(500); GetWindowRect(f, out r); using (var b = new Bitmap(r.Rt - r.L, r.B - r.T)) { using (var g = Graphics.FromImage(b)) g.CopyFromScreen(r.L, r.T, 0, 0, b.Size); b.Save(file); } }
+  public static void Shot(string file) { R r; var f = Form(); SetForegroundWindow(f); System.Threading.Thread.Sleep(500); GetWindowRect(f, out r); using (var b = new Bitmap(r.Rt - r.L, r.B - r.T)) { using (var g = Graphics.FromImage(b)) g.CopyFromScreen(r.L, r.T, 0, 0, b.Size); b.Save(file); if (System.Environment.GetEnvironmentVariable("GITHUB_ACTIONS") == "true") Log(b, file); } }
+  // In GitHub's run each picture also goes into the log, small, so it can be seen there without a download.
+  static void Log(Bitmap b, string file) { using (var m = new System.IO.MemoryStream()) { b.Save(m, System.Drawing.Imaging.ImageFormat.Jpeg); Console.WriteLine("picture " + System.IO.Path.GetFileName(file) + " " + Convert.ToBase64String(m.ToArray())); } }
 }
 '@
 function Wait-Click([string]$Text, [int]$Seconds) { for ($i = 0; $i -lt $Seconds * 4; $i++) { if ([Win]::Click($Text)) { return $true }; Start-Sleep -Milliseconds 250 }; $false }
@@ -112,6 +120,7 @@ for ($i = 0; $i -lt 80 -and [Win]::Form() -eq [IntPtr]::Zero; $i++) { Start-Slee
 Start-Sleep 2; [Win]::Shot("$Out\1-start.png")
 Write-Host "Window: $([Win]::Form()), $([Win]::Texts())"
 Check 'Install is there' (Wait-Click 'Install' 5)
+if ($script:Failed) { Stop-Process $Person, $Server -Force; exit 1 }
 Start-Sleep 6; [Win]::Shot("$Out\2-download.png")
 Check 'Pause works' (Wait-Click 'Pause' 5)
 Start-Sleep 3; [Win]::Shot("$Out\3-paused.png")
@@ -127,6 +136,7 @@ if (-not $Person.HasExited) { Start-Sleep 3 }; if (-not $Person.HasExited) { Sto
 Stop-Process $Server
 Check 'every file is there and unchanged' (Same)
 if (Test-Path "$App\unins000.exe") { Uninstall | Out-Null }
+}
 if ($script:Failed -and (Test-Path "$Out\pages.txt")) { Get-Content "$Out\pages.txt" -Tail 25 | ForEach-Object { Write-Host "  | $_" } }
 if ($script:Failed) { Write-Host "$($script:Failed) checks failed."; exit 1 }
 Write-Host 'All checks passed.'

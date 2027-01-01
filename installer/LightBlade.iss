@@ -33,6 +33,8 @@ SetupLogging=yes
 CloseApplications=no
 DirExistsWarning=no
 DisableWelcomePage=yes
+; Also shown for an update: its button starts the download.
+DisableDirPage=no
 DisableProgramGroupPage=yes
 DisableReadyPage=yes
 ShowLanguageDialog=no
@@ -340,6 +342,11 @@ procedure CurPageChanged(CurPageID: Integer);
 begin
   if CurPageID = wpSelectDir then begin
     ShowSpace(nil);
+    if GameIsHere then begin
+      WizardForm.PageNameLabel.Caption := 'Ready to update';
+      WizardForm.NextButton.Caption := 'Update';
+    end else
+      WizardForm.NextButton.Caption := 'Install';
     WizardForm.ActiveControl := WizardForm.NextButton;
   end else if CurPageID = wpFinished then begin
     ShowBack('back-sunset.png');
@@ -540,6 +547,12 @@ begin
     WizardForm.NextButton.Caption := 'Continue';
     ShowSpace(nil);
   end;
+end;
+
+{ Nothing is removed or unpacked unless every part is there and checked. }
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+begin
+  if Ready then Result := '' else Result := 'The game files are not complete. Please start Setup again.';
 end;
 
 { --- After unpacking --- }
