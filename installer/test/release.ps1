@@ -23,10 +23,13 @@ foreach ($Part in @(Get-Parts | Where-Object PSChildName -like '{*}')) {
     $P = Start-Process msiexec.exe -ArgumentList '/x', $Part.PSChildName, '/qn', '/norestart', 'IGNOREDEPENDENCIES=ALL' -PassThru -Wait
     Write-Host "Removed $($Part.DisplayName): $($P.ExitCode)"
 }
-if (Test-Path $Dll) { Write-Host "Still there: $Dll $((Get-Item $Dll).VersionInfo.FileVersion)" }
-if (Test-Path $Runtime) { Write-Host "Still there: $((Get-ItemProperty $Runtime | Select-Object Installed, Version, Bld | Out-String).Trim())" }
-Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue |
-    Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -match 'Visual C\+\+|Runtime' } | ForEach-Object { Write-Host "Listed: $($_.DisplayName) $($_.PSChildName)" }
+# GitHub's machine keeps the files and the registry key even when the packages are gone. Files in use can be renamed.
+foreach ($Name in 'vcruntime140', 'vcruntime140_1', 'msvcp140', 'msvcp140_1', 'msvcp140_2', 'msvcp140_atomic_wait', 'msvcp140_codecvt_ids', 'concrt140', 'vcomp140') {
+    $File = "$env:SystemRoot\System32\$Name.dll"
+    if (Test-Path $File) { Write-Host "Left behind: $Name.dll"; Rename-Item $File "$Name.dll.before" }
+}
+if (Test-Path $Runtime) { Write-Host 'Left behind: registry key'; Remove-Item $Runtime -Recurse }
+Get-Parts | ForEach-Object { Write-Host "Still listed: $($_.DisplayName)" }
 Check 'the PC starts without the Visual C++ parts' (-not (Test-Path $Dll) -and -not (Test-Path $Runtime))
 
 $Clock = [Diagnostics.Stopwatch]::StartNew()
