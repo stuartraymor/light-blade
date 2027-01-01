@@ -11,9 +11,19 @@ $Setup = Join-Path $env:LOCALAPPDATA 'LightBlade-Setup.exe'
 Invoke-WebRequest -UseBasicParsing 'https://github.com/stuartraymor/light-blade/releases/latest/download/LightBlade-Setup.exe' -OutFile $Setup
 Write-Host "Setup: $((Get-Item $Setup).Length) bytes, $((Get-FileHash $Setup).Hash)"
 
-# As on a PC that never had the Visual C++ parts, so that setup installs its own copy.
+# As on a PC that never had the Visual C++ parts: remove them, packages first, so that setup must install its own copy.
 $Runtime = 'HKLM:\SOFTWARE\Microsoft\VisualStudio\14.0\VC\Runtimes\x64'
-if (Test-Path $Runtime) { Set-ItemProperty $Runtime Installed 0 }
+$Dll = "$env:SystemRoot\System32\vcruntime140.dll"
+function Get-Parts { Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.PSObject.Properties['DisplayName'] -and $_.DisplayName -match '^Microsoft Visual C\+\+ (2015|2017|2019|2022|v14).*x64' } }
+foreach ($Part in @(Get-Parts | Where-Object { $_.PSObject.Properties['BundleCachePath'] })) {
+    $P = Start-Process $Part.BundleCachePath -ArgumentList '/uninstall', '/quiet', '/norestart' -PassThru -Wait
+    Write-Host "Removed $($Part.DisplayName): $($P.ExitCode)"
+}
+foreach ($Part in @(Get-Parts | Where-Object PSChildName -like '{*}')) {
+    $P = Start-Process msiexec.exe -ArgumentList '/x', $Part.PSChildName, '/qn', '/norestart', 'IGNOREDEPENDENCIES=ALL' -PassThru -Wait
+    Write-Host "Removed $($Part.DisplayName): $($P.ExitCode)"
+}
+Check 'the PC starts without the Visual C++ parts' (-not (Test-Path $Dll) -and -not (Test-Path $Runtime))
 
 $Clock = [Diagnostics.Stopwatch]::StartNew()
 $P = Start-Process $Setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', "/LOG=`"$Out\release.txt`"" -PassThru
@@ -30,7 +40,7 @@ Check 'the whole game is there' ("$Bytes" -eq $Listed)
 Check 'the downloads are cleared away' (-not (Test-Path "$App\Setup downloads"))
 Check 'no script errors' ($Log -notmatch 'Exception message')
 Write-Host "Windows parts: $([regex]::Match($Log, 'Windows parts: -?\d+').Value)"
-Check 'the Visual C++ parts are installed' ($Log -match 'Windows parts: (0|1638|3010)\b' -and (Get-ItemProperty $Runtime).Installed -eq 1)
+Check 'the Visual C++ parts are installed' ($Log -match 'Windows parts: (0|3010)\b' -and (Test-Path $Dll) -and (Get-ItemProperty $Runtime -ErrorAction SilentlyContinue).Installed -eq 1)
 
 # GitHub's machine has no graphics card, so the game runs without a picture here. It must load its world and stay up.
 $Game = Start-Process "$App\LightBlade.exe" -ArgumentList '-nullrhi', '-nosound', '-unattended' -PassThru
