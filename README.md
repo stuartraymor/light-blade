@@ -10,7 +10,9 @@
 
 <p align="center">
   <a href="https://stuartraymor.github.io/light-blade/"><b>Visit the website</b></a><br><br>
-  <b>The first playable version is being packed.</b> It will appear on the <a href="https://github.com/stuartraymor/light-blade/releases">releases page</a>.
+  <a href="https://github.com/stuartraymor/light-blade/releases/latest/download/LightBlade-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-c8873a?style=for-the-badge" alt="Download for Windows" height="42"></a><br>
+  <sub>About 4 GB to download, 9 GB free while installing. Windows 10 or 11 (64-bit), DirectX 12 graphics card, 16 GB of memory.<br>
+  Windows may warn that the setup file isn't signed: choose <b>More info</b>, then <b>Run anyway</b>. <a href="https://github.com/stuartraymor/light-blade/releases/latest">All files and notes</a></sub>
 </p>
 
 | | |
