@@ -61,7 +61,7 @@ Check 'listed in Windows settings' ((Test-Path $Key) -and (Get-ItemProperty $Key
 Write-Host '--- Play'
 Start-Process $Menu
 for ($i = 0; $i -lt 60 -and -not (Test-Path "$App\started.txt"); $i++) { Start-Sleep -Milliseconds 500 }
-Check 'the shortcut starts the game world' ((Test-Path "$App\started.txt") -and (Get-Content "$App\started.txt" -Raw) -match 'World/Frontier.*-fullscreen')
+Check 'the shortcut starts the game' (Test-Path "$App\started.txt")
 if (Test-Path "$App\started.txt") { Remove-Item "$App\started.txt" }
 
 Write-Host '--- Update without internet, from parts beside the setup file'

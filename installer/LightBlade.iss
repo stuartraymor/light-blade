@@ -76,10 +76,10 @@ Type: filesandordirs; Name: "{app}\LightBlade\SourceAssets"; Check: GameIsHere
 Type: filesandordirs; Name: "{app}\Engine"; Check: GameIsHere
 
 [Icons]
-; The launchers are small command files that read the screen size. Minimised, their window stays out of sight.
-Name: "{autoprograms}\Light Blade"; Filename: "{app}\Play Light Blade.bat"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Play Light Blade"; Flags: runminimized
+; The faster launcher is a small command file. Minimised, its window stays out of sight.
+Name: "{autoprograms}\Light Blade"; Filename: "{app}\LightBlade.exe"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Play Light Blade"
 Name: "{autoprograms}\Light Blade (faster)"; Filename: "{app}\Play faster.bat"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Fewer details, for a slower PC"; Flags: runminimized
-Name: "{autodesktop}\Light Blade"; Filename: "{app}\Play Light Blade.bat"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Play Light Blade"; Flags: runminimized; Check: WantsDesktop
+Name: "{autodesktop}\Light Blade"; Filename: "{app}\LightBlade.exe"; WorkingDir: "{app}"; IconFilename: "{app}\LightBlade.ico"; Comment: "Play Light Blade"; Check: WantsDesktop
 
 [Code]
 const
@@ -600,7 +600,7 @@ var
   Code: Integer;
 begin
   if (CurStep = ssDone) and not WizardSilent and PlayCheck.Checked then
-    ShellExec('', ExpandConstant('{app}\Play Light Blade.bat'), '', ExpandConstant('{app}'), SW_SHOWMINNOACTIVE, ewNoWait, Code);
+    ShellExec('', ExpandConstant('{app}\LightBlade.exe'), '', ExpandConstant('{app}'), SW_SHOWNORMAL, ewNoWait, Code);
   if CurStep = ssPostInstall then begin
     DelTree(ExpandConstant('{app}') + KeepFolder, True, True, True);
     InstallWindowsParts;
